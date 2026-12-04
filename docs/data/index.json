@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:17:56Z",
+ "updated": "2026-12-04T09:40:57Z",
  "new_window_hours": 48,
  "categories": [
   {
@@ -7,27 +7,27 @@
    "name": "SATA HDD 4TB+",
    "metric": "price_per_tb",
    "kind": "hdd",
-   "active": 128,
+   "active": 131,
    "deals": 3,
-   "new": 38
+   "new": 48
   },
   {
    "id": "mini-pc",
    "name": "Mini-pc's",
    "metric": "price_per_score",
    "kind": "minipc",
-   "active": 150,
-   "deals": 18,
-   "new": 39
+   "active": 148,
+   "deals": 17,
+   "new": 44
   },
   {
    "id": "ram-ddr4",
    "name": "RAM DDR4",
    "metric": "price",
    "kind": "algemeen",
-   "active": 46,
-   "deals": 4,
-   "new": 23
+   "active": 47,
+   "deals": 3,
+   "new": 26
   }
  ]
 }
