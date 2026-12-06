@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:20:47Z",
+ "updated": "2026-12-06T11:53:29Z",
  "new_window_hours": 48,
  "categories": [
   {
@@ -9,15 +9,15 @@
    "kind": "hdd",
    "active": 120,
    "deals": 4,
-   "new": 34
+   "new": 29
   },
   {
    "id": "mini-pc",
    "name": "Mini-pc's",
    "metric": "price_per_score",
    "kind": "minipc",
-   "active": 157,
-   "deals": 16,
+   "active": 158,
+   "deals": 18,
    "new": 35
   },
   {
@@ -25,9 +25,9 @@
    "name": "RAM DDR4",
    "metric": "price",
    "kind": "algemeen",
-   "active": 48,
+   "active": 50,
    "deals": 4,
-   "new": 20
+   "new": 22
   }
  ]
 }
