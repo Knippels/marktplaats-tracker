@@ -234,6 +234,14 @@ def update_category(cat: dict, fresh: list[dict], complete: bool, out_dir: Path,
     return result
 
 
+def archived_entry(cat: dict, out_dir: Path) -> dict:
+    """Gearchiveerd tabblad: niet scrapen, bewaarde gegevens laten staan en alleen in de index zetten."""
+    data = load_json(out_dir / f"{cat['id']}.json", {"listings": {}})
+    active = sum(1 for v in data.get("listings", {}).values() if v.get("active"))
+    return {"id": cat["id"], "name": cat["name"], "metric": cat.get("metric", "price"),
+            "kind": kind_of(cat), "active": active, "deals": 0, "new": 0, "archived": True}
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config.yml")
@@ -251,6 +259,10 @@ def main(argv: list[str] | None = None) -> int:
     for cat in cfg["categories"]:
         if not re.fullmatch(r"[a-z0-9-]+", cat["id"]):
             raise SystemExit(f"Ongeldige categorie-id: {cat['id']!r}")
+        if cat.get("archived"):
+            print(f"Categorie {cat['name']} is gearchiveerd: overgeslagen", flush=True)
+            index.append(archived_entry(cat, out_dir))
+            continue
         print(f"Categorie {cat['name']}", flush=True)
         fresh, complete = scrape_category(cat, cfg, session)
         any_ok = any_ok or complete or bool(fresh)

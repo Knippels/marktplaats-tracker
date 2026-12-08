@@ -6,8 +6,10 @@
 # Nieuwe zoekterm toevoegen = nieuw blok onder `categories:` kopiëren en aanpassen.
 #
 # Velden per categorie:
-#   kind            hdd (schijven), minipc (mini-pc's met Proxmox/Jellyfin-score) of enclosure (DAS/NAS)
-#                   — bepaalt welke kolommen de tabel toont
+#   kind            hdd (schijven), nvme (M.2 SSD's), minipc (mini-pc's met Proxmox/Jellyfin-score),
+#                   enclosure (DAS/NAS) of algemeen — bepaalt welke kolommen de tabel toont
+#   archived        (optioneel) true = tabblad verborgen: de scraper slaat het over, de bewaarde gegevens blijven staan.
+#                   Zet de regel weg of op false om het tabblad terug te zetten (ook via "Tabbladen beheren" op de pagina)
 #   id              unieke korte naam (alleen a-z, 0-9 en -), wordt de bestandsnaam
 #   name            naam op de pagina
 #   queries         één of meer zoekopdrachten op Marktplaats (resultaten worden samengevoegd)
@@ -54,6 +56,7 @@ categories:
 
   - id: mini-pc
     name: "Mini-pc's"
+    archived: true     # gearchiveerd: niet meer gescrapet, wel terug te zetten
     kind: minipc       # tabel: merk, model, score, processor + generatie, RAM, opslag
     queries:
       - "lenovo tiny"
@@ -84,6 +87,32 @@ categories:
     max_price: 800
     metric: price_per_score   # deals = goedkoopste 25% in euro per scorepunt
     deal_percentile: 25
+
+  - id: nvme-m2
+    name: "NVMe M.2"
+    kind: nvme         # tabel: merk, capaciteit, interface (PCIe-generatie), formaat, DRAM, prijs per TB
+    queries:
+      - "nvme m.2"
+      - "nvme ssd"
+      - "m.2 ssd"
+      - "ssd m2 nvme 1tb"
+      - "nvme 2tb"
+      - "nvme 512gb"
+      - "samsung 980 pro"
+      - "samsung 990 pro"
+      - "wd black sn850x"
+      - "wd sn770"
+      - "kingston nv2"
+      - "crucial p3"
+      - "m.2 2230"
+    include: '(nvme|m\.?2|pcie)'
+    # uitgesloten: behuizingen/adapters/koelers, externe en USB-schijven, 2,5"/HDD, Apple-SSD's, WiFi-kaarten, gezocht/defect
+    exclude: '\b(gezocht|defect\w*|kapot|behuizing|enclosure|adapter|converter|riser|heatsink|koeler|koelblok|cooler|externe?|external|usb|thunderbolt|2[.,]5\s?(inch|"|'')|hdd|macbook|imac|moederbord|motherboard|ps5|steam\s?deck|wi-?fi|wifi|e-?key)\b'
+    min_tb: 0.25
+    min_price: 10
+    max_price: 400
+    metric: price_per_tb
+    deal_percentile: 25   # tot er echte prijzen zijn: goedkoopste 25% per TB
 
   - id: ram-ddr4
     name: "RAM DDR4"

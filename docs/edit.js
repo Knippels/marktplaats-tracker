@@ -9,6 +9,7 @@ const Edit = (() => {
   /* Welke velden per soort aanpasbaar zijn */
   const FIELDS = {
     minipc: [["price", "Prijs (€)", "num"], ["score", "Score (0–10)", "num"], ["cpu", "Processor", "text"], ["ram_gb", "RAM (GB)", "num"], ["storage", "Opslag", "text"], ["model", "Model", "text"], ["brand", "Merk", "text"]],
+    nvme: [["price", "Prijs (€)", "num"], ["size_tb", "Capaciteit (TB)", "num"], ["interface", "Interface (bijv. PCIe 4.0 of M.2 SATA)", "text"], ["form_factor", "Formaat (2280, 2242, 2230, 22110)", "text"], ["brand", "Merk", "text"]],
     hdd: [["size_tb", "Grootte (TB)", "num"], ["qty", "Aantal", "num"], ["price_each", "Prijs per stuk (€)", "num"], ["brand", "Merk", "text"], ["type", "Type", "text"]],
     enclosure: [["price", "Prijs (€)", "num"], ["bays", "Aantal bays", "num"], ["storage", "Meegeleverde opslag", "text"], ["brand", "Merk", "text"]],
     algemeen: [["price", "Prijs (€)", "num"], ["brand", "Merk", "text"]],
@@ -27,6 +28,11 @@ const Edit = (() => {
       if ("price_each" in o) i.per_piece = "handmatig";
       if (i.price_each != null) i.price_total = round2(i.price_each * (i.qty || 1));
       if (["size_tb", "qty", "price_each"].some((k) => k in o)) i.metric = i.price_each != null && i.size_tb ? round2(i.price_each / i.size_tb) : null;
+    } else if (cat.kind === "nvme") {
+      if (["price", "size_tb"].some((k) => k in o)) {
+        i.price_each = i.price_total = i.price ?? null;
+        i.metric = i.price != null && i.size_tb ? round2(i.price / i.size_tb) : null;
+      }
     } else if (["price", "score"].some((k) => k in o)) {
       if ("score" in o) { i.score_manual = true; i.score_orig = item.score; }
       if (cat.metric === "price_per_score") i.metric = i.price != null && i.score > 0 ? round2(i.price / i.score) : null;

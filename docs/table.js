@@ -53,6 +53,23 @@ const DealTable = (() => {
   }
   const priceCell = (i) => el("span", {}, fmtPrice(i), i.highest_bid ? el("span", { class: "sub-num", title: "Hoogste bod" }, `bod ${fmtEur.format(i.highest_bid)}`) : null);
 
+  /* Kolom met de deal-score (0 tot 10), voor elke soort */
+  const dscoreCol = () => ({ id: "dscore", label: "Score", num: true, firstDesc: true, sort: (i) => i.dscore,
+    cell: (i) => (i.dscore == null ? dashNode() : el("button", { type: "button", class: `dscore ${i.dscore >= 7 ? "good" : i.dscore >= 4 ? "mid" : "low"}`, "data-tip": "dscore", "data-id": i.id, "aria-label": `Score ${f1(i.dscore)} van 10, uitleg` }, f1(i.dscore))) });
+  const IFACE_ORDER = { "PCIe 5.0": 5, "PCIe 4.0": 4, "PCIe 3.0": 3, NVMe: 2, "M.2 SATA": 1 };
+  function ifaceCell(i) {
+    if (!i.interface) return el("span", { class: "muted", title: "Niet vermeld in de advertentie" }, "onbekend");
+    const warn = i.interface === "M.2 SATA";
+    return el("span", { class: "tag" + (warn ? " warn" : ""), title: warn ? "M.2 SATA: werkt alleen in een slot dat SATA ondersteunt en is veel trager dan NVMe" : "" }, i.interface);
+  }
+  function formatCell(i) {
+    if (!i.form_factor) return el("span", { class: "muted", title: "Niet vermeld in de advertentie" }, "onbekend");
+    const warn = i.form_factor === "22110";
+    return el("span", { class: "tag" + (warn ? " warn" : ""), title: warn ? "22110 is extra lang en past niet in elk slot" : "" }, i.form_factor);
+  }
+  const dramCell = (i) => (i.dram === true ? el("span", { class: "tag ok", title: "Met DRAM-cache" }, "ja") : i.dram === false ? el("span", { class: "tag", title: "Zonder DRAM-cache: trager bij langdurig schrijven" }, "nee") : el("span", { class: "muted", title: "Niet vermeld en model niet bekend" }, "onbekend"));
+  const sizeCell = (i) => (i.size_tb == null ? dashNode() : num(i.size_tb < 1 ? Math.round(i.size_tb * 1000) : i.size_tb, i.size_tb < 1 ? " GB" : " TB"));
+
   function columnsFor(cat) {
     const T = (v) => ({ t: "text", v, ph: "Zoek…" });
     const common = {
@@ -62,8 +79,19 @@ const DealTable = (() => {
       city: { id: "city", label: "Plaats", sort: (i) => i.city, cell: (i) => i.city || dash, filter: T((i) => i.city) },
       seen: { id: "seen", label: "Online sinds", sort: (i) => i.first_seen, cell: (i) => fmtDate.format(new Date(i.first_seen)) },
     };
+    if (cat.kind === "nvme") {
+      return [common.title, dscoreCol(), { ...common.brand, hide: true },
+        { ...common.type, label: "Model", hide: true },
+        { id: "size", label: "Capaciteit", num: true, sort: (i) => i.size_tb, cell: sizeCell, filter: { t: "min", v: (i) => i.size_tb, ph: "vanaf TB" } },
+        { id: "interface", label: "Interface", firstDesc: true, sort: (i) => IFACE_ORDER[i.interface] || 0, cell: ifaceCell, filter: T((i) => i.interface) },
+        { id: "format", label: "Formaat", firstDesc: true, sort: (i) => ({ 2280: 5, 2242: 4, 2260: 3, 2230: 2, 22110: 1 })[i.form_factor] || 0, cell: formatCell, filter: T((i) => i.form_factor) },
+        { id: "dram", label: "DRAM", firstDesc: true, sort: (i) => (i.dram === true ? 2 : i.dram === false ? 0 : 1), cell: dramCell },
+        { id: "price", label: "Prijs", num: true, sort: (i) => i.price, cell: priceCell, filter: { t: "max", v: (i) => i.price, ph: "tot €" } },
+        { id: "metric", label: "€/TB", num: true, sort: (i) => i.metric, cell: metricCell(cat), filter: { t: "max", v: (i) => i.metric, ph: "tot €" } },
+        { ...common.city, hide: true }, { ...common.seen, hide: true }];
+    }
     if (cat.kind === "hdd") {
-      return [common.title, common.brand,
+      return [common.title, dscoreCol(), common.brand,
         { ...common.type, hide: true },
         { id: "size", label: "Grootte", num: true, sort: (i) => i.size_tb, cell: (i) => num(i.size_tb, " TB"), filter: { t: "min", v: (i) => i.size_tb, ph: "vanaf TB" } },
         { id: "qty", label: "Aantal", num: true, sort: (i) => i.qty, cell: (i) => (i.sold_separately ? el("span", { title: "Meerdere beschikbaar, los te koop" }, `${i.qty} (los)`) : num(i.qty)), filter: { t: "min", v: (i) => i.qty, ph: "vanaf" } },
@@ -73,10 +101,10 @@ const DealTable = (() => {
         { ...common.city, hide: true }, { ...common.seen, hide: true }];
     }
     if (cat.kind === "minipc") {
-      return [common.title,
+      return [common.title, dscoreCol(),
         { ...common.brand, hide: true },
         { id: "model", label: "Model", hide: true, sort: (i) => i.model, cell: (i) => i.model || dash, filter: T((i) => i.model) },
-        { id: "score", label: "Score", num: true, sort: (i) => i.score, cell: scoreCell, filter: { t: "min", v: (i) => i.score, ph: "vanaf" } },
+        { id: "score", label: "Geschikt", num: true, sort: (i) => i.score, cell: scoreCell, filter: { t: "min", v: (i) => i.score, ph: "vanaf" } },
         { id: "cpu", label: "Processor", sort: (i) => genNum(i) ?? -1, cell: cpuCell, filter: { t: "text", v: (i) => `${i.cpu || ""} ${i.cpu_gen || ""}`, ph: "bijv. i5" } },
         { id: "ram", label: "RAM", num: true, sort: (i) => i.ram_gb, filter: { t: "min", v: (i) => i.ram_gb, ph: "vanaf GB" },
           cell: (i) => el("span", {}, i.ram_gb == null ? el("span", { class: "muted" }, "niet vermeld") : i.ram_gb === 0 ? "geen" : `${num(i.ram_gb)} GB`, i.ram_max ? el("span", { class: "sub-num" }, `max ${i.ram_max} GB`) : null) },
@@ -88,10 +116,10 @@ const DealTable = (() => {
         { ...common.city, hide: true }, { ...common.seen, hide: true }];
     }
     if (cat.kind === "algemeen") {
-      return [common.title, { id: "price", label: "Prijs", num: true, sort: (i) => i.price, cell: priceCell, filter: { t: "max", v: (i) => i.price, ph: "tot €" } },
+      return [common.title, dscoreCol(), { id: "price", label: "Prijs", num: true, sort: (i) => i.price, cell: priceCell, filter: { t: "max", v: (i) => i.price, ph: "tot €" } },
         common.city, common.seen];
     }
-    return [common.title, { ...common.brand, hide: true }, { ...common.type, hide: true },
+    return [common.title, dscoreCol(), { ...common.brand, hide: true }, { ...common.type, hide: true },
       { id: "bays", label: "Bays", num: true, sort: (i) => i.bays, cell: (i) => num(i.bays), filter: { t: "min", v: (i) => i.bays, ph: "vanaf" } },
       { id: "conns", label: "Aansluitingen", sort: (i) => (i.connections || []).join(" "), filter: { t: "text", v: (i) => (i.connections || []).join(" "), ph: "bijv. 10GbE" },
         cell: (i) => ((i.connections || []).length ? el("span", { class: "conns" }, ...i.connections.map((c) => el("span", { class: "conn" }, c))) : dash) },
@@ -143,8 +171,8 @@ const DealTable = (() => {
       order.unshift("title");
       return { order, hidden: (p.hidden || []).filter((id) => byId[id] && id !== "title") };
     }
-    const defSort = cat.kind === "minipc" ? { id: "score", asc: false }
-      : byId.metric ? { id: "metric", asc: true } : { id: "seen", asc: false };
+    const defSort = { id: "dscore", asc: false };       // beste deal bovenaan
+    const hard = () => ctx.view.hard;
     const st = { sort: defSort, only: "all", q: "", f: {}, open: new Set(), sel: new Set(), showGone: false,
       prefs: normPrefs(storeJSON(prefKey, null)) };
 
@@ -153,14 +181,14 @@ const DealTable = (() => {
     const visibleCols = () => st.prefs.order.filter((id) => !st.prefs.hidden.includes(id)).map((id) => byId[id]);
     const savePrefs = () => storeSet(prefKey, JSON.stringify(st.prefs));
     let itemById = new Map(items.map((i) => [i.id, i]));
-    const searchText = (i) => `${i.title} ${i.brand || ""} ${i.type || ""} ${i.model || ""} ${i.city || ""} ${i.cpu || ""} ${(i.connections || []).join(" ")}`.toLowerCase();
+    const searchText = (i) => `${i.title} ${i.brand || ""} ${i.type || ""} ${i.model || ""} ${i.city || ""} ${i.cpu || ""} ${i.interface || ""} ${i.form_factor || ""} ${(i.connections || []).join(" ")}`.toLowerCase();
 
     function passes(i) {
       const fav = UserState.isFav(i.id);
       if (!st.showGone && !i.active && !(st.only === "fav" && fav)) return false;
       if (hideRes() && i.reserved && !fav) return false;
       if (hideSeen() && UserState.isSeen(i.id) && !fav) return false;
-      if (st.only === "deal" && !i.deal) return false;
+      if (!Score.passesHard(i, hard())) return false;
       if (st.only === "new" && !i.isNew) return false;
       if (st.only === "fav" && !fav) return false;
       if (st.q && !searchText(i).includes(st.q)) return false;
@@ -186,7 +214,7 @@ const DealTable = (() => {
         return st.sort.asc ? r : -r;
       });
     }
-    const activeFilterCount = () => visibleCols().filter((c) => c.filter && (st.f[c.id] ?? "") !== "").length + (st.q ? 1 : 0);
+    const activeFilterCount = () => visibleCols().filter((c) => c.filter && (st.f[c.id] ?? "") !== "").length + (st.q ? 1 : 0) + Score.hardCount(hard());
 
     /* ---- onderdelen van een rij ---- */
     function titleBlock(i) {
@@ -194,7 +222,6 @@ const DealTable = (() => {
         ctx.isUnseen(i) && i.active ? el("span", { class: "dot", title: "Nieuw sinds je laatste bezoek" }) : null,
         el("span", { class: "t-text", title: i.title }, i.title),
         el("span", { class: "row-badges" },
-          i.deal ? el("span", { class: "badge deal" }, "deal") : null,
           i.isNew ? el("span", { class: "badge new" }, "nieuw") : null,
           i.price_drop ? el("span", { class: "badge drop", title: "Prijs verlaagd" }, "prijs lager") : null,
           i.edited ? el("span", { class: "badge", title: "Je hebt gegevens van deze advertentie zelf aangepast" }, "aangepast") : null,
@@ -210,7 +237,7 @@ const DealTable = (() => {
           title: seen ? "Gezien, niet interessant (tik om te wissen)" : "Gezien, niet interessant", "aria-label": "Gezien, niet interessant" }, icon("check")));
     }
     function rowClass(i) {
-      return ["row", i.active ? "" : "gone", i.reserved ? "reserved" : "", i.deal ? "is-deal" : "", i.isNew ? "is-new" : "",
+      return ["row", i.active ? "" : "gone", i.reserved ? "reserved" : "", i.isNew ? "is-new" : "",
         UserState.isSeen(i.id) ? "is-seen" : "", UserState.isFav(i.id) ? "is-fav" : ""].filter(Boolean).join(" ");
     }
     function checkbox(i) {
@@ -259,13 +286,14 @@ const DealTable = (() => {
     let tbody = null, cardsBox = null, chipBtns = [], qInput = null, sortSel = null;
 
     function buildTop() {
-      const chipDefs = [["all", "Alle"], ["deal", "Deals"], ["new", "Nieuw"], ["fav", "Interessant"]];
+      const chipDefs = [["all", "Alle"], ["new", "Nieuw"], ["fav", "Interessant"]];
       chipBtns = chipDefs.map(([k, label]) => el("button", { type: "button", class: "chip" + (k === "fav" ? " fav" : ""), "data-only": k, "aria-pressed": String(k === st.only) },
         label, el("span", { class: "n" })));
       qInput = el("input", { type: "search", class: "q", placeholder: "Zoek in titel, merk, plaats…", "aria-label": "Zoeken", value: st.q });
       sortSel = el("select", { class: "sortsel", "aria-label": "Sorteren op" });
       const popWrap = el("div", { class: "tb-btns" },
-        el("button", { type: "button", class: "btn only-narrow", "data-pop": "filters" }, btnLabel("filter", "Filters")),
+        el("button", { type: "button", class: "btn", "data-pop": "filters" }, btnLabel("filter", "Filters"), el("span", { class: "n-badge", "data-filter-n": "1", hidden: true })),
+        el("button", { type: "button", class: "btn", "data-act": "weights" }, btnLabel("weights", "Weging")),
         el("button", { type: "button", class: "btn", "data-act": "bulk" }, btnLabel("check", "Bulk")),
         el("button", { type: "button", class: "btn", "data-pop": "cols" }, btnLabel("columns", "Kolommen")),
         el("button", { type: "button", class: "btn", "data-pop": "view" }, btnLabel("tune", "Weergave")));
@@ -279,6 +307,7 @@ const DealTable = (() => {
       popWrap.addEventListener("click", (e) => { const b = e.target.closest("[data-pop]"); if (b) togglePop(b); });
       top.addEventListener("click", (e) => {
         if (e.target.closest('[data-act="sortdir"]')) { st.sort.asc = !st.sort.asc; renderFull(); }
+      if (e.target.closest('[data-act="weights"]')) { closePop(); ctx.openWeights(); }
       if (e.target.closest('[data-act="bulk"]')) { closePop(); Edit.openBulk({ cat, items, visibleIds: () => items.filter(passes).map((i) => i.id) }); }
       });
     }
@@ -357,27 +386,70 @@ const DealTable = (() => {
     document.addEventListener("click", outside);
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePop(); });
 
-    /* ---- filters op een smal scherm ---- */
+    /* ---- filters: eisen (harde grenzen) en per-kolom-filters ---- */
+    const IFACES = ["PCIe 5.0", "PCIe 4.0", "PCIe 3.0", "NVMe", "M.2 SATA"], FORMATS = ["2280", "2242", "2230", "22110"];
+    const hasCap = cat.kind === "nvme" || cat.kind === "hdd";
+    function changed() { ctx.onViewChange(); renderRows(); }
+    function hardChips() {
+      const h = hard(), out = [];
+      if (h.maxPrice != null) out.push([`Tot ${fmtEur.format(h.maxPrice)}`, () => { h.maxPrice = null; }]);
+      if (h.minTb != null) out.push([`Vanaf ${h.minTb < 1 ? Math.round(h.minTb * 1000) + " GB" : num(h.minTb) + " TB"}`, () => { h.minTb = null; }]);
+      if (h.iface.length) out.push([`Interface: ${h.iface.join(", ")}`, () => { h.iface = []; }]);
+      if (h.fmt.length) out.push([`Formaat: ${h.fmt.join(", ")}`, () => { h.fmt = []; }]);
+      if (h.onlyNew) out.push(["Alleen nieuw", () => { h.onlyNew = false; }]);
+      return out;
+    }
     function openFilterDialog() {
-      const fields = visibleCols().filter((c) => c.filter);
-      const dlg = el("dialog", { class: "sheet" },
-        el("form", { method: "dialog", class: "dlg" },
-          el("h2", {}, "Filters"),
-          fields.map((c) => el("label", { class: "fld" }, `${c.label}${c.filter.t === "min" ? " (vanaf)" : c.filter.t === "max" ? " (tot)" : ""}`,
-            el("input", { type: "search", inputmode: c.filter.t === "text" ? "text" : "decimal", value: st.f[c.id] || "", placeholder: c.filter.ph, "data-f": c.id }))),
+      const h = hard();
+      const toggle = (arr, v) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
+      const chip = (kind, v, on) => el("button", { type: "button", class: "chip" + (on ? " on" : ""), "data-hc": kind, "data-v": v, "aria-pressed": String(on) }, v);
+      const dlg = el("dialog", { class: "sheet" });
+      const draw = () => {
+        const cols = visibleCols().filter((c) => c.filter);
+        dlg.replaceChildren(el("form", { method: "dialog", class: "dlg" },
+          el("div", { class: "dlg-top" }, el("h2", {}, "Filters"), el("button", { type: "button", class: "icon-btn", "data-x": "1", title: "Sluiten", "aria-label": "Sluiten" }, icon("close"))),
+          el("p", { class: "muted small" }, "Dit zijn je eisen: wat hier niet aan voldoet verdwijnt uit de lijst en uit de beste deal. Met Weging bepaal je juist wat zwaarder telt."),
+          el("label", { class: "fld" }, `Hoogste prijs${cat.kind === "hdd" ? " per stuk" : ""} (€)`, el("input", { type: "text", inputmode: "decimal", "data-h": "maxPrice", value: h.maxPrice ?? "", placeholder: "geen" })),
+          hasCap ? el("label", { class: "fld" }, "Minimale capaciteit (TB)", el("input", { type: "text", inputmode: "decimal", "data-h": "minTb", value: h.minTb ?? "", placeholder: "geen" }),
+            cat.kind === "nvme" ? el("span", { class: "chips" }, [[0.5, "500 GB"], [1, "1 TB"], [2, "2 TB"]].map(([v, l]) => el("button", { type: "button", class: "chip" + (h.minTb === v ? " on" : ""), "data-mintb": v, "aria-pressed": String(h.minTb === v) }, `Vanaf ${l}`))) : null) : null,
+          cat.kind === "nvme" ? el("fieldset", { class: "kinds" }, el("legend", {}, "Interface"), el("span", { class: "chips" }, IFACES.map((v) => chip("iface", v, h.iface.includes(v))))) : null,
+          cat.kind === "nvme" ? el("fieldset", { class: "kinds" }, el("legend", {}, "Formaat"), el("span", { class: "chips" }, FORMATS.map((v) => chip("fmt", v, h.fmt.includes(v))))) : null,
+          el("label", { class: "check" }, el("input", { type: "checkbox", "data-h": "onlyNew", checked: h.onlyNew }), "Alleen nieuw (laatste 48 uur)"),
+          cols.length ? el("details", { class: "morefilters" }, el("summary", {}, "Per kolom filteren"),
+            cols.map((c) => el("label", { class: "fld" }, `${c.label}${c.filter.t === "min" ? " (vanaf)" : c.filter.t === "max" ? " (tot)" : ""}`,
+              el("input", { type: "search", inputmode: c.filter.t === "text" ? "text" : "decimal", value: st.f[c.id] || "", placeholder: c.filter.ph, "data-f": c.id })))) : null,
           el("div", { class: "dlg-btns" },
-            el("button", { type: "button", class: "btn", "data-act": "clearf" }, btnLabel("close", "Filters wissen")),
-            el("button", { class: "btn primary", value: "ok" }, "Klaar"))));
-      dlg.addEventListener("input", (e) => { if (e.target.dataset.f) { st.f[e.target.dataset.f] = e.target.value.trim(); renderRows(); } });
+            el("button", { type: "button", class: "btn", "data-act": "clearf" }, btnLabel("close", "Alles wissen")),
+            el("button", { type: "button", class: "btn primary", "data-x": "1" }, "Klaar"))));
+      };
+      const num2 = (v) => { const t = String(v).trim().replace(",", "."); return t === "" || Number.isNaN(Number(t)) ? null : Number(t); };
+      dlg.addEventListener("input", (e) => {
+        const t = e.target;
+        if (t.dataset.f) { st.f[t.dataset.f] = t.value.trim(); renderRows(); }
+        else if (t.dataset.h === "onlyNew") { h.onlyNew = t.checked; changed(); }
+        else if (t.dataset.h) { h[t.dataset.h] = num2(t.value); changed(); }
+      });
       dlg.addEventListener("click", (e) => {
-        if (e.target.closest('[data-act="clearf"]')) { st.f = {}; dlg.querySelectorAll("input").forEach((x) => { x.value = ""; }); renderRows(); }
+        if (e.target.closest("[data-x]")) { dlg.close(); return; }
+        const hc = e.target.closest("[data-hc]"), mt = e.target.closest("[data-mintb]");
+        if (hc) { h[hc.dataset.hc] = toggle(h[hc.dataset.hc], hc.dataset.v); changed(); draw(); return; }
+        if (mt) { const v = Number(mt.dataset.mintb); h.minTb = h.minTb === v ? null : v; changed(); draw(); return; }
+        if (e.target.closest('[data-act="clearf"]')) { Object.assign(h, Score.EMPTY_HARD()); st.f = {}; changed(); draw(); }
       });
       dlg.addEventListener("close", () => dlg.remove());
+      draw();
       document.body.append(dlg);
       dlg.showModal();
     }
 
     /* ---- tabel (breed scherm) ---- */
+    function weightChip(c) {
+      const w = ctx.weightFor(c.id);
+      if (!w) return null;
+      return el("button", { type: "button", class: "wchip" + (w.w === 0 ? " off" : ""), "data-weight": c.id,
+        title: w.w === 0 ? "Telt niet mee in de score. Tik om de weging aan te passen." : `Telt voor ${Math.round(w.share * 100)}% mee in de score (gewicht ${w.w} van 5). Tik om aan te passen.`,
+        "aria-label": `${c.label}: gewicht ${w.w} van 5, tik om de weging aan te passen` }, `×${w.w}`);
+    }
     function headCell(c) {
       const movable = c.id !== "title";
       const sortedHere = st.sort.id === c.id;
@@ -385,14 +457,9 @@ const DealTable = (() => {
         "aria-sort": sortedHere ? (st.sort.asc ? "ascending" : "descending") : "none" },
         el("button", { type: "button", class: "th-btn", title: movable ? "Klik om te sorteren, sleep om te verplaatsen" : "Klik om te sorteren" },
           movable ? el("span", { class: "grip" }, icon("drag", 14)) : null,
-          c.label, sortedHere ? el("span", { class: "arrow" }, st.sort.asc ? "↑" : "↓") : null));
+          c.label, sortedHere ? el("span", { class: "arrow" }, st.sort.asc ? "↑" : "↓") : null),
+        weightChip(c));
       return th;
-    }
-    function filterCell(c) {
-      if (!c.filter) return el("td", { class: "f-empty" });
-      const inp = el("input", { type: "search", class: "fi" + (c.num ? " num" : ""), placeholder: c.filter.ph, "data-f": c.id,
-        inputmode: c.filter.t === "text" ? "text" : "decimal", value: st.f[c.id] || "", "aria-label": `Filter ${c.label}` });
-      return el("td", {}, inp);
     }
     function renderFull() {
       fillSortSel();
@@ -403,8 +470,7 @@ const DealTable = (() => {
       } else {
         const vc = visibleCols();
         const thead = el("thead", {},
-          el("tr", { class: "hrow" }, el("th", { class: "c-sel" }), vc.map(headCell), el("th", { class: "c-act" })),
-          el("tr", { class: "frow" }, el("td", {}), vc.map(filterCell), el("td", {})));
+          el("tr", { class: "hrow" }, el("th", { class: "c-sel" }), vc.map(headCell), el("th", { class: "c-act" })));
         tbody = el("tbody");
         cardsBox = null;
         view.replaceChildren(el("div", { class: "table-scroll" }, el("table", { class: "list" }, thead, tbody)));
@@ -416,13 +482,13 @@ const DealTable = (() => {
     let dragFrom = null;
     function wireTable(thead) {
       thead.addEventListener("click", (e) => {
+        if (e.target.closest("[data-weight]")) { e.stopPropagation(); ctx.openWeights(); return; }
         const th = e.target.closest("th[data-id]");
         if (!th || !e.target.closest(".th-btn")) return;
         const id = th.dataset.id;
-        st.sort = st.sort.id === id ? { id, asc: !st.sort.asc } : { id, asc: !(byId[id].num && id !== "price" && id !== "metric" && id !== "each") && id !== "seen" && id !== "score" };
+        st.sort = st.sort.id === id ? { id, asc: !st.sort.asc } : { id, asc: !byId[id].firstDesc && !(byId[id].num && id !== "price" && id !== "metric" && id !== "each") && id !== "seen" && id !== "score" };
         renderFull();
       });
-      thead.addEventListener("input", (e) => { const id = e.target.dataset.f; if (id) { st.f[id] = e.target.value.trim(); renderRows(); } });
       thead.addEventListener("dragstart", (e) => { const th = e.target.closest("th[data-id]"); if (!th) return; dragFrom = th.dataset.id; e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("text/plain", dragFrom); });
       thead.addEventListener("dragover", (e) => { const th = e.target.closest("th[data-id]"); if (th && dragFrom && th.dataset.id !== "title") { e.preventDefault(); th.classList.add("drop"); } });
       thead.addEventListener("dragleave", (e) => { const th = e.target.closest("th[data-id]"); if (th) th.classList.remove("drop"); });
@@ -459,12 +525,18 @@ const DealTable = (() => {
 
     function updateChips(rowsShown) {
       const act = items.filter((i) => i.active);
-      const counts = { all: act.length, deal: act.filter((i) => i.deal).length, new: act.filter((i) => i.isNew).length, fav: items.filter((i) => UserState.isFav(i.id)).length };
+      const counts = { all: act.length, new: act.filter((i) => i.isNew).length, fav: items.filter((i) => UserState.isFav(i.id)).length };
       chipBtns.forEach((b) => { b.querySelector(".n").textContent = counts[b.dataset.only] || ""; });
       const nf = activeFilterCount();
-      const parts = [el("span", {}, `${rowsShown} van ${act.length} advertenties`, nf ? ` · ${nf} filter${nf > 1 ? "s" : ""} actief` : "")];
+      const nb = top.querySelector("[data-filter-n]");
+      if (nb) { nb.textContent = String(nf); nb.hidden = !nf; }
+      const hidden = act.length - rowsShown;
+      const parts = [el("span", {}, `${rowsShown} van ${act.length} advertenties`, nf && hidden > 0 ? ` · ${hidden} verborgen door je filters` : "")];
+      hardChips().forEach(([label, clear]) => parts.push(el("button", { type: "button", class: "fchip", "data-clear-hard": label, title: "Filter weghalen", "aria-label": `${label}, filter weghalen` },
+        label, el("span", { "aria-hidden": "true" }, " ✕"))));
       if (nf) parts.push(el("button", { type: "button", class: "btn small", "data-act": "clearf" }, btnLabel("close", "Filters wissen")));
       sumLine.replaceChildren(...parts);
+      sumLine._clears = Object.fromEntries(hardChips());
     }
 
     function renderRows() {
@@ -533,7 +605,9 @@ const DealTable = (() => {
       renderBar();
     });
     sumLine.addEventListener("click", (e) => {
-      if (e.target.closest('[data-act="clearf"]')) { st.f = {}; st.q = ""; qInput.value = ""; renderFull(); }
+      if (e.target.closest('[data-act="clearf"]')) { Object.assign(hard(), Score.EMPTY_HARD()); st.f = {}; st.q = ""; qInput.value = ""; ctx.onViewChange(); renderFull(); return; }
+      const c = e.target.closest("[data-clear-hard]");
+      if (c && sumLine._clears[c.dataset.clearHard]) { sumLine._clears[c.dataset.clearHard](); ctx.onViewChange(); renderRows(); }
     });
 
     Explain.attach(view, (id) => (itemById.has(id) ? { item: itemById.get(id), cat, ctx } : null));
@@ -600,6 +674,8 @@ const DealTable = (() => {
     buildTop();
     renderFull();
     NARROW.addEventListener("change", () => { if (document.body.contains(host)) renderFull(); });
+    ctx.api = { setOnly(k) { st.only = k; chipBtns.forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.only === k))); renderRows(); host.scrollIntoView({ behavior: "smooth", block: "start" }); },
+      openFilters: openFilterDialog };
     UserState.onChange(() => {
       if (!document.body.contains(host)) return;
       items = ctx.rebuild();
@@ -609,5 +685,5 @@ const DealTable = (() => {
     });
   }
 
-  return { mount };
+  return { mount: (host, cat, items, ctx) => { mount(host, cat, items, ctx); return ctx.api; } };
 })();

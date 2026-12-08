@@ -312,9 +312,106 @@ def extract_enclosure(title: str, desc: str, price: float | None, attrs: dict | 
     }
 
 
+# ================================================================ NVMe / M.2
+NVME_BRANDS = [
+    (r"samsung|\b(?:970|980|990)\s?(?:evo|pro)", "Samsung"),
+    (r"western\s?digital|\bwd\b|\bwd[_\s-]?black|\bsn\d{3}", "WD"),
+    (r"sandisk", "SanDisk"), (r"kingston|\bnv[123]\b|\bkc\d{4}|\bfury", "Kingston"),
+    (r"crucial|\bp[1-5]\s?plus\b|\bp\d\b", "Crucial"),
+    (r"sk\s?hynix|\bhynix|\bp41\b|\bpc\d{3}", "SK hynix"),
+    (r"corsair|\bmp\d{3}", "Corsair"), (r"seagate|firecuda", "Seagate"),
+    (r"lexar", "Lexar"), (r"kioxia|toshiba", "Kioxia"), (r"sabrent", "Sabrent"),
+    (r"intel", "Intel"), (r"micron", "Micron"), (r"patriot", "Patriot"),
+    (r"adata|xpg", "ADATA"), (r"gigabyte|aorus", "Gigabyte"), (r"\bmsi\b", "MSI"),
+    (r"\bpny\b", "PNY"), (r"transcend", "Transcend"), (r"teamgroup|team\s?group", "TeamGroup"),
+]
+# Bekende modellen: (regex, PCIe-generatie, heeft DRAM). DRAM None = niet zeker.
+NVME_MODELS = [
+    (r"990\s?pro", "5.0", None), (r"990\s?evo", "4.0", False),
+    (r"980\s?pro", "4.0", True), (r"\b980\b", "3.0", False),
+    (r"970\s?evo\s?plus", "3.0", True), (r"970\s?(?:evo|pro)", "3.0", True),
+    (r"sn850x?", "4.0", True), (r"sn770", "4.0", False), (r"sn580", "4.0", False),
+    (r"sn750", "3.0", True), (r"sn570", "3.0", False), (r"sn550", "3.0", False), (r"sn530", "3.0", False),
+    (r"\bnv3\b", "4.0", False), (r"\bnv2\b", "4.0", False), (r"\bnv1\b", "3.0", False),
+    (r"kc3000", "4.0", True), (r"fury\s?renegade", "4.0", True), (r"\ba2000\b", "3.0", False),
+    (r"p3\s?plus", "4.0", False), (r"\bp3\b", "3.0", False), (r"\bp5\s?plus\b", "4.0", True),
+    (r"\bp2\b", "3.0", False), (r"\bp1\b", "3.0", False),
+    (r"firecuda\s?530", "4.0", True), (r"firecuda\s?520", "4.0", True),
+    (r"mp600", "4.0", True), (r"mp510", "3.0", True), (r"\bp41\b", "4.0", True),
+    (r"\bpc711\b", "4.0", False), (r"\bpc801\b", "4.0", True),
+]
+NVME_FORMATS = [(r"22\s?x?\s?110|\b22110\b", "22110"), (r"22\s?x?\s?80|\b2280\b", "2280"),
+                (r"22\s?x?\s?60|\b2260\b", "2260"), (r"22\s?x?\s?42|\b2242\b", "2242"),
+                (r"22\s?x?\s?30|\b2230\b", "2230")]
+NVME_GB = {128: 0.128, 256: 0.256, 500: 0.5, 512: 0.512, 1000: 1.0, 1024: 1.0,
+           2000: 2.0, 2048: 2.0, 4000: 4.0, 4096: 4.0, 8000: 8.0, 8192: 8.0}
+
+
+def nvme_size(text: str) -> float | None:
+    """Capaciteit in TB uit '1TB', '1 tb', '0,5TB', '512GB', '2000 gb'. RAM-achtige waarden (<128 GB) tellen niet."""
+    found = []
+    for m in re.finditer(r"(?<![\d.,])(\d{1,4}(?:[.,]\d)?)\s?(tb|tib|gb|gib)\b", text, re.I):
+        n = float(m.group(1).replace(",", "."))
+        if m.group(2).lower().startswith("t"):
+            if 0.125 <= n <= 8:
+                found.append(n)
+        elif int(n) == n and int(n) in NVME_GB:
+            found.append(NVME_GB[int(n)])
+    return max(found) if found else None
+
+
+def extract_nvme(title: str, desc: str, price: float | None, attrs: dict | None = None) -> dict:
+    title, desc = _norm(title), _norm(desc)
+    text = f"{title} {desc}"
+    attrs = attrs or {}
+    brand = _first(NVME_BRANDS, title) or _first(NVME_BRANDS, desc) or attrs.get("brand")
+
+    gen, dram, model = None, None, None
+    for pat, g, d in NVME_MODELS:
+        m = re.search(pat, title, re.I) or re.search(pat, desc, re.I)
+        if m:
+            gen, dram, model = g, d, m.group(0).upper().replace("  ", " ")
+            break
+    if re.search(r"dram[\s-]?(?:less|loos|vrij|free)|zonder\s?dram|no\s?dram", text, re.I):
+        dram = False
+    elif re.search(r"\bdram\b", text, re.I) and dram is None:
+        dram = True
+
+    g = re.search(r"pci[e]?[\s-]?(?:express)?\s?(?:gen\s?)?([3-5])(?:[.,]0)?\b|\bgen\s?([3-5])\s?x\s?[24]|\bgen\s?([3-5])\b", text, re.I)
+    if g:
+        gen = f"{next(x for x in g.groups() if x)}.0"
+    is_sata = bool(re.search(r"m\.?2\s?sata|sata\s?m\.?2|\bngff\b|m\.?2\s?\(?sata|sata\s?ssd", text, re.I)) \
+        and not re.search(r"nvme|pci[e]?", text, re.I)
+    if is_sata:
+        interface = "M.2 SATA"
+    elif gen:
+        interface = f"PCIe {gen}"
+    elif re.search(r"nvme|pci[e]?", text, re.I):
+        interface = "NVMe"
+    else:
+        interface = None
+
+    form = _first(NVME_FORMATS, title) or _first(NVME_FORMATS, desc)
+    size = nvme_size(title) or nvme_size(desc)
+    pe = round(price, 2) if price is not None else None
+    return {
+        "brand": brand,
+        "type": model,
+        "size_tb": size,
+        "interface": interface,
+        "form_factor": form,
+        "dram": dram,
+        "price_each": pe,
+        "price_total": pe,
+        "price_per_tb": round(price / size, 2) if price is not None and size else None,
+    }
+
+
 def extract(kind: str, title: str, desc: str, price: float | None, attrs: dict | None = None) -> dict:
     if kind == "hdd":
         return extract_hdd(title, desc, price, attrs)
+    if kind == "nvme":
+        return extract_nvme(title, desc, price, attrs)
     if kind == "algemeen":
         # Eigen zoekopdracht zonder vaste kolommen: alleen de prijs telt.
         return {"brand": (attrs or {}).get("brand"), "price_each": price, "price_total": price}

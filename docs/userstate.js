@@ -141,6 +141,16 @@ const UserState = (() => {
     touch();
   }
 
+  /* Instellingen per tabblad (bijvoorbeeld de weging van kolommen). Ze liggen in dezelfde state.json,
+     onder een sleutel die met "cfg:" begint, en worden dus ook gesynchroniseerd. */
+  const cfgKey = (k) => `cfg:${k}`;
+  function setConfig(k, c) {
+    const next = { s: 0, f: 0, t: Date.now() };
+    if (c) next.c = c;
+    items[cfgKey(k)] = next;
+    touch();
+  }
+
   window.addEventListener("beforeunload", () => { if (timer) { clearTimeout(timer); sync(); } });
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") sync(); });
 
@@ -153,6 +163,8 @@ const UserState = (() => {
     getToken: () => token(),
     getRaw: (id) => (items[id] ? JSON.parse(JSON.stringify(items[id])) : null),
     override: (id) => items[id]?.o || null,
+    getConfig: (k) => items[cfgKey(k)]?.c || null,
+    setConfig,
     patch, restore, setOverride,
     status: () => ({ status, statusMsg, hasToken: Boolean(token()) }),
     setToken: (t) => { ls.set(LS_TOKEN, t ? t.trim() : null); sync(); },

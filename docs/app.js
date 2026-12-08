@@ -47,10 +47,11 @@ function refreshCategories(selectId) {
   if (selectId) { location.hash = selectId; return; }
   show(state.current || location.hash.slice(1), true);
 }
+const visibleTabs = () => state.categories.filter((c) => !c.archived || c.id === state.current);
 function renderTabs() {
   document.getElementById("tabs").replaceChildren(
-    ...state.categories.map((c) => el("button", { class: "tab", role: "tab", "data-id": c.id, "aria-selected": String(c.id === state.current) },
-      c.name, c.new ? el("span", { class: "badge new", title: "nieuw" }, String(c.new)) : null, c.pending ? el("span", { class: "badge", title: "wordt aangemaakt" }, "…") : null)),
+    ...visibleTabs().map((c) => el("button", { class: "tab" + (c.archived ? " archived" : ""), role: "tab", "data-id": c.id, "aria-selected": String(c.id === state.current) },
+      c.name, c.archived ? el("span", { class: "badge", title: "gearchiveerd" }, "archief") : null, c.pending ? el("span", { class: "badge", title: "wordt aangemaakt" }, "…") : null)),
     el("button", { class: "tab add", type: "button", "data-add": "1", title: "Nieuw tabblad", "aria-label": "Nieuw tabblad" }, icon("add", 16)));
 }
 function onTabClick(e) {
@@ -64,26 +65,30 @@ function newTab() {
   ConfigEditor.openNew(state.categories, tabsChanged);
 }
 function manageTabs() {
-  ConfigEditor.openManage({ categories: () => state.categories, onChange: tabsChanged, openSync });
+  ConfigEditor.openManage({ categories: () => state.categories, onChange: tabsChanged, openSync, onView: (id) => { location.hash = id; } });
 }
 
 async function show(id, force) {
   const cats = state.categories;
   if (!cats.length) return;
-  if (!cats.some((c) => c.id === id)) id = cats[0].id;
+  if (!cats.some((c) => c.id === id)) id = (cats.find((c) => !c.archived) || cats[0]).id;
   if (!force && state.current === id && document.querySelector(".cat-head")) return;
+  const before = state.current;
   state.current = id;
+  if (before !== id) renderTabs();      // een bekeken archieftabblad verschijnt alleen zolang je er bent
   for (const b of document.querySelectorAll(".tab[data-id]")) b.setAttribute("aria-selected", String(b.dataset.id === id));
   const meta = cats.find((c) => c.id === id);
   if (meta.pending) { renderPending(meta); return; }
   try {
     if (!state.cache[id]) state.cache[id] = await getJSON(`data/${id}.json`);
   } catch {
-    if (state.current === id) document.getElementById("main").replaceChildren(el("p", { class: "muted" }, "De gegevens van dit tabblad konden niet worden geladen."));
+    if (state.current === id) document.getElementById("main").replaceChildren(el("p", { class: "muted" }, meta.archived
+      ? "Dit gearchiveerde tabblad heeft nog geen bewaarde gegevens. Zet het terug om het te vullen."
+      : "De gegevens van dit tabblad konden niet worden geladen."));
     return;
   }
   if (state.current !== id) return;
-  renderCategory(state.cache[id]);
+  renderCategory(state.cache[id], meta);
 }
 
 function renderPending(meta) {
@@ -100,49 +105,69 @@ function median(vals) {
   return s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2;
 }
 
-function renderCategory(cat) {
+function renderCategory(cat, meta) {
   const main = document.getElementById("main");
   const visitKey = `lastVisit:${cat.id}`;
   const lastVisit = storeGet(visitKey);
   storeSet(visitKey, cat.updated);
   const isUnseen = (it) => Boolean(lastVisit && it.first_seen > lastVisit);
 
+  /* Gedeelde stand van dit tabblad: harde eisen (filters) en de weging. Tabel en antwoordkaarten lezen allebei hieruit. */
+  const view = { hard: Score.normHard(storeJSON(`hard:${cat.id}`, null)) };
+  const saveHard = () => storeSet(`hard:${cat.id}`, JSON.stringify(view.hard));
+  const savedWeights = () => (UserState.getConfig(`w:${cat.id}`) || {}).w || null;
+  let scoreInfo = null;
+
   const windowH = state.index.new_window_hours || 48;
   const cutoff = new Date(new Date(cat.updated).getTime() - windowH * 3600e3).toISOString().replace(".000", "");
-  const build = () => Object.entries(cat.listings).map(([id, v]) => Edit.apply(cat, { id, ...v, isNew: v.active && v.first_seen >= cutoff }));
+  const build = () => {
+    const list = Object.entries(cat.listings).map(([id, v]) => Edit.apply(cat, { id, ...v, isNew: v.active && v.first_seen >= cutoff }));
+    scoreInfo = Score.annotate(list, cat, savedWeights());
+    return list;
+  };
   const items = build();
-  const active = items.filter((i) => i.active);
-  const fresh = active.filter((i) => i.isNew);
-  const deals = active.filter((i) => i.deal);
-  const vals = active.map((i) => i.metric).filter((v) => v !== null && v !== undefined).sort((a, b) => a - b);
-  const med = median(vals);
+  const market = () => median(items.filter((i) => i.active && !i.reserved).map((i) => i.metric).filter((v) => v != null));
+  const med = market();
 
-  const kpis = el("section", { class: "kpis" },
-    kpi("Actief", active.length), kpi(`Nieuw (${windowH} u)`, fresh.length), kpi("Deals", deals.length),
-    cat.metric !== "price" || vals.length ? kpi(`Mediaan ${metricLabel(cat)}`, fmtMetric(cat, med)) : null,
-    cat.metric !== "price" || vals.length ? kpi(`Laagste ${metricLabel(cat)}`, fmtMetric(cat, vals[0])) : null);
-
-  const dealNote = cat.deal_threshold === null || cat.deal_threshold === undefined ? ""
-    : `Deal = ${metricLabel(cat)} van ${fmtMetric(cat, cat.deal_threshold)} of lager (${cat.deal_rule}).`;
+  const dealNote = cat.queries && cat.queries.length ? `Zoekt op ${cat.queries.length} zoekopdracht${cat.queries.length > 1 ? "en" : ""}.` : "";
   const head = el("div", { class: "cat-head" },
-    el("div", {}, el("h2", {}, cat.name), el("p", { class: "muted small" }, dealNote,
-      cat.queries && cat.queries.length ? ` Zoekt op ${cat.queries.length} zoekopdracht${cat.queries.length > 1 ? "en" : ""}.` : "")),
+    el("div", {}, el("h2", {}, cat.name), el("p", { class: "muted small" }, dealNote)),
     el("button", { type: "button", class: "btn", onclick: () => ConfigEditor.hasToken() ? ConfigEditor.edit(cat.id, () => state.categories, tabsChanged) : manageTabs() },
       btnLabel("edit", "Tabblad bewerken")));
+  const banner = meta && meta.archived ? el("div", { class: "banner" },
+    el("span", {}, "Dit tabblad is gearchiveerd. De gegevens zijn van de laatste run voor het archiveren; er komen geen nieuwe bij."),
+    el("button", { type: "button", class: "btn small", onclick: () => ConfigEditor.hasToken() ? ConfigEditor.setArchived(meta, false, tabsChanged) : manageTabs() }, btnLabel("unarchive", "Terugzetten"))) : null;
 
+  const answerHost = el("section", { class: "answer", "aria-label": "Het antwoord van vandaag" });
   const tableHost = el("div", { class: "table-host" });
   const chartBlock = el("section", { class: "block" },
     el("div", { class: "block-head" }, el("h2", {}, "Prijsverloop"), el("span", { class: "hint" }, `${metricLabel(cat)} van actieve advertenties per dag`)),
     el("div", { class: "chart-box" }, el("canvas")),
     el("p", { class: "muted chart-empty", hidden: true }, "Nog niet genoeg historie. Na een paar dagen verschijnt hier de grafiek."));
 
-  main.replaceChildren(head, kpis, el("section", { class: "block table-block" }, tableHost), chartBlock);
-  DealTable.mount(tableHost, cat, items, { median: med, isUnseen, onViewChange: () => {}, rebuild: build, original: (id) => cat.listings[id] });
-  renderChart(chartBlock, cat);
-}
+  main.replaceChildren(...[head, banner, answerHost, el("section", { class: "block table-block" }, tableHost), chartBlock].filter(Boolean));
 
-function kpi(label, value) {
-  return el("div", { class: "kpi" }, el("div", { class: "label" }, label), el("div", { class: "value" }, String(value)));
+  let api = null;
+  const paintAnswer = () => {
+    if (!document.body.contains(answerHost)) return false;
+    const list = build();
+    Answer.render(answerHost, { cat, items: list, view, median: market(), isUnseen, scoreInfo,
+      openWeights: openWeights, openFilters: () => api && api.openFilters(), showFavs: () => api && api.setOnly("fav") });
+    return true;
+  };
+  const openWeights = () => Answer.openWeights({ cat, items: build(), view, saved: savedWeights(),
+    save: (w) => UserState.setConfig(`w:${cat.id}`, w ? { w } : null) });
+  const onViewChange = () => { saveHard(); paintAnswer(); };
+
+  api = DealTable.mount(tableHost, cat, items, { median: med, isUnseen, view, onViewChange, rebuild: build, original: (id) => cat.listings[id],
+    weightFor: (colId) => {
+      const c = Score.criteriaFor(cat).find((x) => x.col === colId);
+      return c && scoreInfo ? { id: c.id, w: scoreInfo.weights[c.id], share: scoreInfo.share[c.id] } : null;
+    },
+    openWeights });
+  paintAnswer();
+  UserState.onChange(() => paintAnswer());
+  renderChart(chartBlock, cat);
 }
 
 function renderChart(block, cat) {
