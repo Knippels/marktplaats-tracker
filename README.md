@@ -1,10 +1,18 @@
 # Marktplaats-tracker
 
-Houdt Marktplaats.nl bij voor homelab-onderdelen (SATA-schijven 4TB+ en mini-pc's) en publiceert een
+Houdt Marktplaats.nl bij voor homelab-onderdelen (SATA-schijven 4TB+, NVMe M.2 en eerder ook mini-pc's) en publiceert een
 overzichtspagina op GitHub Pages: **https://knippels.github.io/marktplaats-tracker/**
 
 Per zoekcategorie toont de pagina:
-- **Tabel (bovenaan)** met deals (groen) en nieuwe advertenties (blauwe rand) gemarkeerd, en snelfilters
+- **Het antwoord bovenaan**: drie kaarten. *Beste deal vandaag* (één score van 0 tot 10 met uitleg per onderdeel),
+  *Je favorieten* (laatste prijsverandering) en *Nieuw dat bij je favorieten past* (met "Lijkt op… / Maar…").
+  De score is een gewogen gemiddelde (`docs/score.js`). Je stelt per kolom een gewicht van 0 tot 5 in via **Weging**
+  (of de ×-chips in de kolomkoppen); de weging staat per tabblad in `state.json` en wordt gesynchroniseerd.
+  Prijsscores zijn relatief ten opzichte van de advertenties van vandaag. Onbekende waarden tellen als 5.
+- **Filters** zijn harde eisen (max. prijs, min. capaciteit, interface, formaat, alleen nieuw): wat er niet aan voldoet
+  verdwijnt uit lijst én beste deal. De zoektermen van de scraper pas je aan via "Tabblad bewerken".
+- **Tabel** met nieuwe advertenties (blauwe rand) gemarkeerd, gesorteerd op score
+  - NVMe: merk, model, capaciteit, interface (PCIe 3.0/4.0/5.0, M.2 SATA), formaat (2230/2242/2280/22110), DRAM, prijs, €/TB
   - schijven: merk, type, grootte, aantal, prijs per stuk, totaal, €/TB
   - mini-pc's: merk, model, score, processor + generatie, RAM (en maximum), opslag, prijs, € per scorepunt
 - **Mini-pc-score (0–10) voor Proxmox + Jellyfin** (`scraper/minipc.py`, modellen in `scraper/minipc_models.yml`):
@@ -77,3 +85,18 @@ python -m http.server -d docs  # http://localhost:8000
   opgehaald (max. 70 per categorie per run). Staat er "per stuk" of "nog 5 aanwezig", dan is de vraagprijs de prijs per stuk;
   is een totaalprijs onwaarschijnlijk laag (< €4/TB), dan wordt prijs per stuk aangenomen (≈ in de tabel).
 - €/TB voor schijven = prijs per stuk / grootte per schijf.
+
+
+## Tabbladen archiveren
+Zet `archived: true` in het blok van een categorie in `config.yml` (of gebruik "Tabbladen beheren" → archiveer-knop).
+De scraper slaat die categorie over, de bewaarde gegevens blijven staan, het tabblad verdwijnt uit de tabbalk en staat
+onder "Gearchiveerd" met *Bekijken* en *Terugzetten*. Er blijft altijd minstens één zichtbaar tabblad. Standaard is
+`mini-pc` gearchiveerd.
+
+## NVMe-extractie
+`scraper/extract.py::extract_nvme` leest capaciteit, interface, formaat en DRAM uit titel en omschrijving; bekende modellen
+(980 Pro, SN850X, NV2, …) vullen PCIe-generatie en DRAM aan als de advertentie ze niet noemt. Dit is heuristiek:
+gokt het verkeerd, corrigeer dan via "Gegevens aanpassen" en breid `NVME_MODELS` uit.
+
+## Tests
+`python -m pytest -q tests` en `node --test tests/js/*.test.js`.

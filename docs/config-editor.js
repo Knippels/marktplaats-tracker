@@ -11,11 +11,12 @@ const ConfigEditor = (() => {
   const KINDS = [
     ["algemeen", "Algemeen", "Alles waar je op prijs wilt vergelijken"],
     ["hdd", "Harde schijven", "Prijs per TB, grootte en aantal"],
+    ["nvme", "NVMe M.2 (SSD's)", "Prijs per TB, capaciteit, interface, formaat, DRAM"],
     ["minipc", "Mini-pc's", "Score voor Proxmox en Jellyfin, RAM, opslag"],
     ["enclosure", "Behuizingen (DAS/NAS)", "Bays, aansluitingen, meegeleverde opslag"],
   ];
-  const METRIC_FOR = { algemeen: "price", hdd: "price_per_tb", minipc: "price_per_score", enclosure: "price" };
-  const PENDING = "pendingTabs", DELETED = "deletedTabs";
+  const METRIC_FOR = { algemeen: "price", hdd: "price_per_tb", nvme: "price_per_tb", minipc: "price_per_score", enclosure: "price" };
+  const PENDING = "pendingTabs", DELETED = "deletedTabs", ARCHIVED = "archivedTabs";
 
   /* ---- tekst-hulpjes ---- */
   const b64decode = (b64) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, "")), (c) => c.charCodeAt(0)));
@@ -78,6 +79,7 @@ const ConfigEditor = (() => {
     max_price: scalar(blockLines, "max_price"),
     deal_max: scalar(blockLines, "deal_max"),
     metric: scalar(blockLines, "metric"),
+    archived: scalar(blockLines, "archived") === "true",
   });
 
   /* Zet of verwijder één eenvoudige regel (`    key: waarde`) in een blok. */
@@ -114,6 +116,7 @@ const ConfigEditor = (() => {
     const lines = [`  - id: ${f.id}`, `    name: ${q(f.name)}`, `    kind: ${f.kind}`];
     setQueries(lines, f.queries);
     if (f.exclude.length) addExclude(lines, f.exclude);
+    if (f.kind === "nvme") { lines.splice(lines.findIndex((l) => /^    queries:/.test(l)), 0, `    include: ${q("(nvme|m\\.?2|pcie)")}`); lines.push("    min_tb: 0.25"); }
     if (f.min_price !== "") lines.push(`    min_price: ${f.min_price}`);
     if (f.max_price !== "") lines.push(`    max_price: ${f.max_price}`);
     lines.push(`    metric: ${METRIC_FOR[f.kind]}`);
@@ -121,8 +124,35 @@ const ConfigEditor = (() => {
     return lines;
   }
 
+  const b0 = (blocks, id) => blocks.find((x) => x.id === id);
+  /* Hoeveel tabbladen blijven zichtbaar als we dit blok weghalen of archiveren? */
+  const visibleLeft = (lines, blocks, id) => blocks.filter((b) => b.id !== id && scalar(lines.slice(b.from, b.to), "archived") !== "true").length;
+
   /* ---- wijzigingen als functie op de tekst ---- */
   const mutations = {
+    archive(id) {
+      return (text) => {
+        const { lines, blocks } = split(text);
+        const b = blocks.find((x) => x.id === id);
+        if (!b) throw new Error("Dit tabblad staat niet meer in config.yml. Ververs de pagina.");
+        if (!visibleLeft(lines, blocks, id)) throw new Error("Het laatste zichtbare tabblad kun je niet archiveren.");
+        const sub = lines.slice(b.from, b.to);
+        setLine(sub, "archived", "true");
+        lines.splice(b.from, b.to - b.from, ...sub);
+        return lines.join("\n").replace(/\n*$/, "\n");
+      };
+    },
+    unarchive(id) {
+      return (text) => {
+        const { lines, blocks } = split(text);
+        const b = blocks.find((x) => x.id === id);
+        if (!b) throw new Error("Dit tabblad staat niet meer in config.yml. Ververs de pagina.");
+        const sub = lines.slice(b.from, b.to);
+        setLine(sub, "archived", "");
+        lines.splice(b.from, b.to - b.from, ...sub);
+        return lines.join("\n").replace(/\n*$/, "\n");
+      };
+    },
     add(f) {
       return (text) => {
         const { lines, blocks } = split(text);
@@ -154,7 +184,7 @@ const ConfigEditor = (() => {
         const { lines, blocks } = split(text);
         const n = blocks.findIndex((x) => x.id === id);
         if (n < 0) throw new Error("Dit tabblad staat niet meer in config.yml. Ververs de pagina.");
-        if (blocks.length === 1) throw new Error("Het laatste tabblad kun je niet verwijderen.");
+        if (blocks.length === 1 || !visibleLeft(lines, blocks, id) && scalar(lines.slice(b0(blocks, id).from, b0(blocks, id).to), "archived") !== "true") throw new Error("Het laatste zichtbare tabblad kun je niet verwijderen.");
         const b = blocks[n];
         let to = b.to;
         while (to < lines.length && lines[to].trim() === "" && n + 1 < blocks.length) to++;
@@ -200,6 +230,8 @@ const ConfigEditor = (() => {
   const deleted = () => storeJSON(DELETED, []);
   const setPending = (v) => storeSet(PENDING, JSON.stringify(v));
   const setDeleted = (v) => storeSet(DELETED, JSON.stringify(v));
+  const archOv = () => storeJSON(ARCHIVED, {});
+  const setArchOv = (v) => storeSet(ARCHIVED, JSON.stringify(v));
 
   /* Combineert de index van de scraper met wat de bezoeker net heeft gewijzigd. */
   function overlay(categories) {
@@ -207,7 +239,11 @@ const ConfigEditor = (() => {
     setPending(pending().filter((p) => !ids.has(p.id)));
     setDeleted(deleted().filter((id) => ids.has(id)));
     const gone = new Set(deleted());
-    return [...categories.filter((c) => !gone.has(c.id)), ...pending().map((p) => ({ id: p.id, name: p.name, kind: p.kind, pending: true }))];
+    const ov = archOv();
+    for (const c of categories) if (c.id in ov && ov[c.id] === Boolean(c.archived)) delete ov[c.id];   // de scraper heeft het ingehaald
+    setArchOv(ov);
+    return [...categories.filter((c) => !gone.has(c.id)).map((c) => ({ ...c, archived: c.id in ov ? ov[c.id] : Boolean(c.archived) })),
+      ...pending().map((p) => ({ id: p.id, name: p.name, kind: p.kind, pending: true }))];
   }
 
   /* ---- formulier ---- */
@@ -339,8 +375,29 @@ const ConfigEditor = (() => {
     }
   }
 
+  async function setArchived(cat, flag, onDone) {
+    try {
+      const res = await commit(flag ? mutations.archive(cat.id) : mutations.unarchive(cat.id),
+        `config: tabblad ${cat.name} ${flag ? "gearchiveerd" : "teruggezet"} (via pagina)`);
+      setArchOv({ ...archOv(), [cat.id]: flag });
+      onDone(flag ? undefined : cat.id);
+      toast(flag ? `Tabblad "${cat.name}" gearchiveerd. Je vindt het terug onder Tabbladen beheren.` : `Tabblad "${cat.name}" staat weer in de tabbalk. De scraper vult het bij de volgende run bij.`, {
+        undo: res.changed ? async () => {
+          try {
+            await restore(res.previous, `config: tabblad ${cat.name} ${flag ? "weer teruggezet" : "weer gearchiveerd"} (via pagina)`);
+            setArchOv({ ...archOv(), [cat.id]: !flag });
+            onDone();
+            toast("Ongedaan gemaakt.");
+          } catch (x) { toast(x.message, { error: true }); }
+        } : null,
+      });
+    } catch (x) {
+      toast(x.message === "NO_TOKEN" ? "Er is geen GitHub-token ingesteld." : x.message, { error: true });
+    }
+  }
+
   /* ---- beheerscherm ---- */
-  async function openManage({ categories, onChange, openSync }) {
+  async function openManage({ categories, onChange, openSync, onView }) {
     if (!token()) {
       const dlg = el("dialog", { class: "sheet" }, el("div", { class: "dlg" },
         el("h2", {}, "Eerst een GitHub-token instellen"),
@@ -356,7 +413,9 @@ const ConfigEditor = (() => {
     }
     const dlg = el("dialog", { class: "sheet" });
     const draw = () => {
-      const list = categories();
+      const all = categories();
+      const list = all.filter((c) => !c.archived), gone = all.filter((c) => c.archived);
+      const last = list.length < 2;
       dlg.replaceChildren(el("div", { class: "dlg" },
         el("div", { class: "dlg-top" }, el("h2", {}, "Tabbladen"),
           el("button", { type: "button", class: "icon-btn", "data-x": "1", title: "Sluiten", "aria-label": "Sluiten" }, icon("close"))),
@@ -364,15 +423,29 @@ const ConfigEditor = (() => {
           el("span", { class: "tl-name" }, c.name, c.pending ? el("span", { class: "badge new" }, "wordt aangemaakt") : null),
           el("span", { class: "tl-btns" },
             el("button", { type: "button", class: "icon-btn", "data-edit": c.id, title: `${c.name} bewerken`, "aria-label": `${c.name} bewerken`, disabled: c.pending }, icon("edit")),
-            el("button", { type: "button", class: "icon-btn", "data-del": c.id, title: `${c.name} verwijderen`, "aria-label": `${c.name} verwijderen`, disabled: list.length < 2 }, icon("trash")))))),
+            el("button", { type: "button", class: "icon-btn", "data-arch": c.id, title: last ? "Het laatste zichtbare tabblad kun je niet archiveren" : `${c.name} archiveren (verbergen, later terug te zetten)`, "aria-label": `${c.name} archiveren`, disabled: c.pending || last }, icon("archive")),
+            el("button", { type: "button", class: "icon-btn", "data-del": c.id, title: `${c.name} verwijderen`, "aria-label": `${c.name} verwijderen`, disabled: last }, icon("trash")))))),
+        gone.length ? el("div", { class: "arch-box" },
+          el("h3", {}, `Gearchiveerd (${gone.length})`),
+          el("p", { class: "muted small" }, "Deze tabbladen zijn verborgen en worden niet meer gescrapet. Hun gegevens blijven bewaard."),
+          el("ul", { class: "tablist" }, gone.map((c) => el("li", {},
+            el("span", { class: "tl-name" }, c.name, el("span", { class: "muted small" }, `${c.active ?? 0} advertenties bij de laatste run`)),
+            el("span", { class: "tl-btns" },
+              el("button", { type: "button", class: "btn small", "data-view": c.id }, "Bekijken"),
+              el("button", { type: "button", class: "btn small", "data-unarch": c.id }, btnLabel("unarchive", "Terugzetten"))))))) : null,
         el("div", { class: "dlg-btns" }, el("button", { type: "button", class: "btn primary", "data-new": "1" }, btnLabel("add", "Nieuw tabblad")))));
     };
     dlg.addEventListener("click", async (e) => {
       if (e.target.closest("[data-x]")) { dlg.close(); return; }
       if (e.target.closest("[data-new]")) { dlg.close(); openForm({ categories: categories(), onSaved: onChange }); return; }
+      const find = (id) => categories().find((x) => x.id === id);
       const ed = e.target.closest("[data-edit]"), del = e.target.closest("[data-del]");
+      const ar = e.target.closest("[data-arch]"), un = e.target.closest("[data-unarch]"), vw = e.target.closest("[data-view]");
       if (ed) await editById(ed.dataset.edit, categories, onChange, dlg);
-      if (del) { const c = categories().find((x) => x.id === del.dataset.del); if (c) { dlg.close(); await remove(c, onChange); } }
+      if (del) { const c = find(del.dataset.del); if (c) { dlg.close(); await remove(c, onChange); } }
+      if (ar) { const c = find(ar.dataset.arch); if (c) { dlg.close(); await setArchived(c, true, onChange); } }
+      if (un) { const c = find(un.dataset.unarch); if (c) { dlg.close(); await setArchived(c, false, onChange); } }
+      if (vw) { dlg.close(); if (onView) onView(vw.dataset.view); }
     });
     dlg.addEventListener("close", () => dlg.remove());
     draw();
@@ -393,6 +466,6 @@ const ConfigEditor = (() => {
   }
 
   return { overlay, openManage, openNew: (categories, onChange) => openForm({ categories, onSaved: onChange }),
-    edit: (id, categories, onChange) => editById(id, categories, onChange), remove, hasToken: () => Boolean(token()),
-    /* voor tests */ _internal: { split, parseBlock, mutations, validate, slug } };
+    edit: (id, categories, onChange) => editById(id, categories, onChange), remove, setArchived, hasToken: () => Boolean(token()),
+    /* voor tests */ _internal: { split, parseBlock, mutations, validate, slug, buildBlock } };
 })();

@@ -38,6 +38,9 @@ jobs:
       - name: Tests
         run: python -m pytest -q tests
 
+      - name: Tests pagina (Node)
+        run: node --test tests/js/*.test.js
+
       - name: Scrape
         run: python -m scraper.run
 

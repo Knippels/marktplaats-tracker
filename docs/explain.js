@@ -56,17 +56,34 @@ const Explain = (() => {
     return "";
   }
 
-  function dealSentence(i, cat) {
-    if (cat.deal_threshold == null) return "";
-    const rule = cat.deal_rule === "vast" ? "vaste grens" : cat.deal_rule;
-    return ` Deal = ${metricLabel(cat)} van ${fmtMetric(cat, cat.deal_threshold)} of lager (${rule}). ${i.deal ? "Deze advertentie valt daaronder." : "Deze advertentie zit erboven."}`;
+  const dealSentence = () => "";
+
+  /* Uitleg bij de deal-score: elk onderdeel met zijn gewicht */
+  function dscoreBreakdown(i) {
+    if (i.dscore == null || !i.dparts) {
+      return el("div", { class: "ex" }, el("p", { class: "ex-title" }, "Nog geen score"), el("p", { class: "ex-sub" }, "Alle gewichten staan op 0. Pas de weging aan."));
+    }
+    const total = i.dparts.reduce((s, p) => s + p.w, 0);
+    const rows = i.dparts.filter((p) => p.w > 0).map((p) => el("div", { class: "ex-part" },
+      el("div", { class: "ex-line" },
+        el("span", { class: "ex-label" }, p.label, el("span", { class: "ex-w" }, ` telt voor ${Math.round(100 * p.w / total)}%`)),
+        el("span", { class: "ex-pts" }, `${f1(p.pts)}/10 `, el("b", {}, `+${f1(p.contrib)}`))),
+      el("div", { class: "ex-bar", role: "img", "aria-label": `${f1(p.pts)} van 10` }, el("i", { style: `width:${Math.max(2, p.pts * 10)}%` })),
+      el("div", { class: "ex-why" }, p.text, p.guess ? el("span", { class: "ex-flag" }, "niet bekend: telt als 5") : null)));
+    return el("div", { class: "ex" },
+      el("p", { class: "ex-title" }, `Score ${f1(i.dscore)} van 10`),
+      el("p", { class: "ex-sub" }, "Gewogen gemiddelde van de onderdelen hieronder. Prijsscores zijn relatief ten opzichte van de advertenties van vandaag. De gewichten pas je aan met Weging."),
+      rows);
   }
 
   /* Uitleg bij de kolom met de vergelijkingswaarde (€/TB, €/punt of prijs) */
   function metricBreakdown(i, cat, ctx = {}) {
     const lines = [];
     if (cat.metric === "price_per_tb") {
-      if (i.price_each != null && i.size_tb) {
+      if (cat.kind === "nvme") {
+        if (i.price != null && i.size_tb) lines.push(`€/TB = prijs ÷ capaciteit = ${fmtEur2.format(i.price)} ÷ ${num(i.size_tb)} TB = ${fmtEur2.format(i.metric)}/TB`);
+        else lines.push("Capaciteit niet herkend in de advertentie, dus geen prijs per TB.");
+      } else if (i.price_each != null && i.size_tb) {
         lines.push(`€/TB = prijs per stuk ÷ grootte = ${fmtEur2.format(i.price_each)} ÷ ${num(i.size_tb)} TB = ${fmtEur2.format(i.metric)}/TB`);
       }
       if (i.per_piece === "geschat") lines.push("De prijs per stuk is geschat: de vraagprijs lijkt te laag voor het totaal en is daarom per stuk gerekend.");
@@ -114,7 +131,20 @@ const Explain = (() => {
       if (/nieuw/i.test(cond)) good.push(`Staat: ${cond.toLowerCase()}`);
       if (/gebruikt|defect/i.test(cond)) bad.push(`Staat: ${cond.toLowerCase()}`);
     }
-    if (i.deal) good.unshift("Deal: valt onder de dealgrens");
+    if (cat.kind === "nvme") {
+      if (i.interface === "M.2 SATA") bad.push("M.2 SATA: werkt alleen in een slot dat SATA ondersteunt en is veel trager dan NVMe");
+      else if (i.interface && /PCIe [45]/.test(i.interface)) good.push(`${i.interface}: snelle interface`);
+      if (i.form_factor === "22110") bad.push("22110 is extra lang en past niet in elk slot");
+      if (i.form_factor === "2230" || i.form_factor === "2242") bad.push(`Formaat ${i.form_factor}: korter dan de gewone 2280, check of je slot dat aankan`);
+      if (i.dram === false) bad.push("Zonder DRAM: trager bij langdurig schrijven");
+      if (i.dram === true) good.push("Met DRAM");
+      if (!i.interface) bad.push("Interface niet vermeld");
+      if (i.metric != null && ctx.median) {
+        const diff = Math.round((1 - i.metric / ctx.median) * 100);
+        if (diff >= 15) good.push(`${diff}% goedkoper per TB dan de mediaan`);
+        else if (diff <= -15) bad.push(`${-diff}% duurder per TB dan de mediaan`);
+      }
+    }
     if (i.price_drop) good.push("Prijs is verlaagd");
     if (i.reserved) bad.push("Gereserveerd");
     if (!i.active) bad.push("Advertentie is verdwenen");
@@ -150,7 +180,7 @@ const Explain = (() => {
     const build = (t) => {
       const r = resolve(t.dataset.id);
       if (!r) return null;
-      return t.dataset.tip === "score" ? scoreBreakdown(r.item, r.cat) : metricBreakdown(r.item, r.cat, r.ctx);
+      return t.dataset.tip === "score" ? scoreBreakdown(r.item, r.cat) : t.dataset.tip === "dscore" ? dscoreBreakdown(r.item) : metricBreakdown(r.item, r.cat, r.ctx);
     };
     root.addEventListener("mouseover", (e) => {
       const t = e.target.closest("[data-tip]");
@@ -179,5 +209,5 @@ const Explain = (() => {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") hide(); });
   window.addEventListener("scroll", () => { if (tip && !pinnedFor) hide(); }, { passive: true });
 
-  return { scoreParts, scoreBreakdown, metricBreakdown, strengths, attach, hide };
+  return { scoreParts, scoreBreakdown, dscoreBreakdown, metricBreakdown, strengths, attach, hide };
 })();
