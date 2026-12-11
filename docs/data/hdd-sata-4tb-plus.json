@@ -20,7 +20,7 @@
  ],
  "deal_threshold": 12.0,
  "deal_rule": "vast",
- "updated": "2026-12-10T09:36:43Z",
+ "updated": "2026-12-11T05:52:11Z",
  "last_run_complete": true,
  "history": [
   {
@@ -470,6 +470,13 @@
    "min": 4.64,
    "p25": 20.62,
    "median": 25.0
+  },
+  {
+   "date": "2026-12-11",
+   "count": 94,
+   "min": 4.64,
+   "p25": 21.25,
+   "median": 25.0
   }
  ],
  "listings": {
@@ -712,46 +719,6 @@
    "metric": 25.0,
    "deal": false
   },
-  "mp-m2450049327": {
-   "title": "Game PC i5 9600k, 32GB RAM, GTX 1070, 5TB opslag",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/desktop-pc-s/m2450049327-game-pc-i5-9600k-32gb-ram-gtx-1070-5tb-opslag",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d93c6c82-33f6-45fd-ba3f-84e95b69597c?rule=ecg_mp_eps$_82.jpg",
-   "city": "Purmerend",
-   "seller": "Johan",
-   "source": "marktplaats",
-   "posted": "4 okt 26",
-   "price": 500.0,
-   "price_type": "MIN_BID",
-   "reserved": false,
-   "attrs": {
-    "brand": "Custom Build",
-    "condition": "Gebruikt"
-   },
-   "description": "Krachtige Game PC te koop, perfect voor de enthousiaste gamer. Deze desktop is uitgerust met een Intel Core i5 9600k processor, 32GB DDR4 RAM en een NVIDIA GeForce GTX 1070 videokaart. Voor opslag is er maar liefst 5TB beschikbaar, verdeeld over twee 512GB M.2 SSD's, één 512GB SATA SSD en een ruime 4TB HDD. De PC wordt geleverd met Windows 11 Pro en Office 2024 Pro, waardoor deze direct klaar is voor zowel gaming als productiviteit. De computer is in uitstekende staat, mag getest worden. Luchtkoeler is van Be quiet en de case fans zijn 140mm dus hij is lekker stil.",
-   "detail": 2,
-   "highest_bid": 400.0,
-   "last_seen": "2026-10-11T19:33:40Z",
-   "active": false,
-   "first_seen": "2026-10-08T19:34:58Z",
-   "price_history": [
-    [
-     "2026-10-08T19:34:58Z",
-     500.0
-    ]
-   ],
-   "price_drop": false,
-   "brand": "Custom Build",
-   "type": null,
-   "size_tb": 5.0,
-   "qty": 1,
-   "sold_separately": false,
-   "per_piece": null,
-   "price_each": 500.0,
-   "price_total": 500.0,
-   "price_per_tb": 100.0,
-   "metric": 100.0,
-   "deal": false
-  },
   "mp-m2449166597": {
    "title": "Seagate SkyHawk 8TB 24x7 HDD - Nieuw in verpakking",
    "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2449166597-seagate-skyhawk-8tb-24x7-hdd-nieuw-in-verpakking",
@@ -904,47 +871,6 @@
    "price_total": 170.0,
    "price_per_tb": 42.5,
    "metric": 42.5,
-   "deal": false
-  },
-  "mp-m2447834512": {
-   "title": "Like New - Western Digital 5TB HDD SATA 6Gb/s",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2447834512-like-new-western-digital-5tb-hdd-sata-6gb-s",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4ed130fb-4062-462a-9d2d-3a630c10f23b?rule=ecg_mp_eps$_82.jpg",
-   "city": "Almere",
-   "seller": "VG",
-   "source": "marktplaats",
-   "posted": "28 sep 26",
-   "price": 100.0,
-   "price_type": "FIXED",
-   "reserved": true,
-   "attrs": {
-    "brand": "Western Digital",
-    "kind": "Intern",
-    "condition": "Zo goed als nieuw"
-   },
-   "description": "📌 Price is fixed — this ensures a fair chance for all buyers and enables \"Buy Directly\" with buyer protection.\n\nThe HDD is in good health and working without issues. Perfect for storing movies/videos/games\n\nNote: Multiple units available in different storage sizes: 4TB, 5TB, 8TB, 14TB (Generic price 20 euros per TB). Optional HDD Enclosure for 25 Euros to convert it to an external portable drive.\n\n📦 Specifications:\n• Capacity: 5TB\n• Read/Write Speed: up to 245 MB/s\n • Health: 100% ( Used only for 106 hours, see picture 3, CrystalDiskInfo report) \n\n✅ Works perfectly — can be tested before pickup or shipping.\n✅ 1-week money-back guarantee for any issues.\n✅ Secure packaging and tracked shipping available.\n\n🔎 I'm also selling other consoles, games, accessories, and tech. Check out my other listings!\n\n#HDD #5TB #SATA #SATAHDD #NAS #NASHDD",
-   "detail": 2,
-   "highest_bid": null,
-   "last_seen": "2026-10-11T19:33:40Z",
-   "active": false,
-   "first_seen": "2026-10-08T19:34:58Z",
-   "price_history": [
-    [
-     "2026-10-08T19:34:58Z",
-     100.0
-    ]
-   ],
-   "price_drop": false,
-   "brand": "WD",
-   "type": null,
-   "size_tb": 5.0,
-   "qty": 1,
-   "sold_separately": false,
-   "per_piece": null,
-   "price_each": 100.0,
-   "price_total": 100.0,
-   "price_per_tb": 20.0,
-   "metric": 20.0,
    "deal": false
   },
   "mp-m2439654337": {
@@ -1143,46 +1069,6 @@
    "metric": null,
    "deal": false
   },
-  "mp-m2443607713": {
-   "title": "Seagate Harddrive 4TB | Nette Staat € 159,99",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2443607713-seagate-harddrive-4tb-nette-staat-159-99",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a07bc9f8-0e37-4a24-8396-d9f34b32f0ca?rule=ecg_mp_eps$_82.jpg",
-   "city": "Spijkenisse",
-   "seller": "Used Products Spijkenisse",
-   "source": "marktplaats",
-   "posted": "17 sep 26",
-   "price": 159.99,
-   "price_type": "MIN_BID",
-   "reserved": false,
-   "attrs": {
-    "type": "HDD",
-    "condition": "Zo goed als nieuw"
-   },
-   "description": "Seagate Harddrive 4TB | Nette Staat | €159,99\n💾 Seagate Harddrive 4TB \nOp zoek naar extra opslagruimte? Deze Seagate Harddrive met 4TB capaciteit biedt volop ruimte voor het bewaren van foto's, video's, documenten, back-ups en andere bestanden. 📁💻\nMet 4TB opslagruimte is deze harde schijf geschikt voor gebruikers die veel data willen bewaren of een extra opslagoplossing zoeken voor hun computer.\nDe harddrive verkeert in nette staat .\nProductinformatie\n\n\n 💾 Seagate Harddrive 📦 4TB opslagcapaciteit 💻 Voor computergebruik 📁 Geschikt voor bestanden en back-ups ✨ Nette staat \n💰 Onze prijs: €159,99 \nVerkrijgbaar bij\n Used Products Spijkenisse \n📍 Nieuwstraat 16\n3201 EA Spijkenisse\n📞 0626008400\n✉️ spijkenisse@usedproducts.nl\n\nVoorraadcontrole\nOnze voorraad op de webshop en Marktplaats kan soms enige vertraging hebben met synchroniseren. Wilt u zeker weten dat dit artikel nog beschikbaar is? Neem dan vooraf even contact met ons op.",
-   "detail": 2,
-   "highest_bid": null,
-   "last_seen": "2026-10-11T12:50:01Z",
-   "active": false,
-   "first_seen": "2026-10-08T19:34:58Z",
-   "price_history": [
-    [
-     "2026-10-08T19:34:58Z",
-     159.99
-    ]
-   ],
-   "price_drop": false,
-   "brand": "Seagate",
-   "type": null,
-   "size_tb": 4.0,
-   "qty": 1,
-   "sold_separately": false,
-   "per_piece": null,
-   "price_each": 159.99,
-   "price_total": 159.99,
-   "price_per_tb": 40.0,
-   "metric": 40.0,
-   "deal": false
-  },
   "mp-m2443348960": {
    "title": "Seagate Ironwolf 4tb NAS HDD (nieuw)",
    "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2443348960-seagate-ironwolf-4tb-nas-hdd-nieuw",
@@ -1361,7 +1247,7 @@
    "description": "Te koop: een nieuwe Western Digital Ultrastar DC HC550 harde schijf met een opslagcapaciteit van 18TB. Deze interne HDD is ideaal voor servers, desktops en laptops die veel opslagruimte vereisen. De schijf maakt gebruik van een SATA-aansluiting en is perfect voor data centers of veeleisende gebruikers. De harde schijf is nog nieuw en ongebruikt, en zit in de originele verpakking.\n\nBij interesse heb ik er meerdere op voorraad.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [
@@ -2097,7 +1983,7 @@
    "description": "Te koop:\n\nSeagate Exos X18 18TB harde schijf\n\nModel: ST18000NM000J-2TV103\n\nVolledig functioneel. Verkoop ivm upgrade 24TB Exos drives.\n\nCapaciteit: 18 TB\n7200 RPM\nSATA 6 Gb/s\n\nActuele gegevens volgens CrystalDiskInfo:\n\nSMART-status: Good\nPower-on hours: 30.574 uur\nPower-on count: 689\nReallocated Sector Count: 0\nCurrent Pending Sector Count: 0\nUncorrectable Sector Count: 0\nUltraDMA CRC Error Count: 0\n\nZie bijgevoegde CrystalDiskInfo-screenshot voor de actuele SMART-gegevens.\n\nOphalen of verzenden mogelijk. Voorkeur voor ophalen in Zaandam, verzekerd verzenden ook een optie (10 euro 75 cent).",
    "detail": 2,
    "highest_bid": 250.0,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [],
@@ -2707,7 +2593,7 @@
    "description": "WD Ultrastar DC HC320 8TB Harde Schijf\n\nWD Ultrastar DC HC320 SATA (512e, SE, 128MB cache), 8TB\n\nEAN 5415247182573\nSKU 0B36452\nMDL HUS728T8TALE6L4\n\n8TB • 3.5″ HDD (SATA-600) • 7.200rpm\n\nGebruikt, in goede staat. Zie SMART Rapport voor gebruiksdata.\n\nHWPN 862-188\n\nDit is een advertentie van HardwareParadijs V.O.F.\nDe unieke computerspeciaalzaak op Goeree-Overflakkee!\n\n Bedrijfsadres \nWatertoren 41A\n3247CL Dirksland\n\nZeven dagen per week open, alleen op afspraak , ook op zon- en feestdagen!\n\n KvK nummer 92478190\n BTW nummer NL866065593B01",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [
@@ -4011,7 +3897,7 @@
    "description": "Een zgan Seagate IronWolf 14TB HDD, ideaal voor NAS-systemen en servers. Deze interne harde schijf biedt betrouwbare opslag en is geschikt voor intensief gebruik. Perfect voor desktop of nas uitbreiding. Zit momenteel in mijn synology nas.",
    "detail": 2,
    "highest_bid": 255.0,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [],
@@ -4088,7 +3974,7 @@
    "description": "Te koop: Western Digital 14TB 3.5\" SATA harde schijf, model WD140EDFZ-11A0VA0.\n\nDe schijf is gebruikt en de SMART-status is Good.\n\nSpecificaties van het exemplaar op de foto's:\n\nMerk: Western Digital\nModel: WD140EDFZ-11A0VA0\nCapaciteit: 14 TB\nInterface: SATA\nFormaat: 3.5\"\nSnelheid: 5400 RPM\nSMART Health: Good\nPower-on hours: 28.870 uur\nSerienummer: Y5J1G8TC\n\nIk heb momenteel nog 6 stuks van dit specifieke model beschikbaar.\n\nDe foto's en SMART-informatie in deze advertentie horen bij één exemplaar. Power-on hours en serienummer kunnen per schijf verschillen.\n\nStuur mij een privébericht als je de exacte foto's, serienummer en SMART-informatie van een specifieke schijf wilt ontvangen.\n\nGeschikt voor NAS, back-up, archiefopslag en andere toepassingen waarvoor veel opslagruimte nodig is.\n\nBekijk ook mijn andere advertenties. Ik heb verschillende HDD-modellen beschikbaar van 14 TB tot 20 TB.\n\nEnglish\n\nFor sale: Western Digital 14TB 3.5\" SATA hard drive, model WD140EDFZ-11A0VA0.\n\nThe drive is used and its SMART health status is Good.\n\nSpecifications of the drive shown in the photos:\n\nBrand: Western Digital\nModel: WD140EDFZ-11A0VA0\nCapacity: 14 TB\nInterface: SATA\nForm factor: 3.5\"\nSpeed: 5400 RPM\nSMART Health: Good\nPower-on hours: 28,870 hours\nSerial number: Y5J1G8TC\n\nI currently have 6 units of this specific model left.\n\nThe photos and SMART information in this advertisement belong to one example drive. Power-on hours and serial numbers vary between individual drives.\n\nPlease send me a private message if you would like the exact photos, serial number and SMART information for a specific drive.\n\nSuitable for NAS, backup, archive storage and other applications requiring a large amount of storage.\n\nPlease also check my other advertisements. I have several different HDD models available from 14 TB up to 20 TB.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [
@@ -4493,7 +4379,7 @@
    "description": "Nederlands ( English below)\n\nHierbij bied ik 2x een SATA harde schijf (HDD) van 18 TB aan van Western Digital (WD), NASware 3.0 van de WD RED pro series. De schijven zijn nog in een goede conditie en zijn refurbished.\n\nIk verzend snel en veilig. Verzendkosten voor de koper.\nOphalen in overleg mogelijk, diverse afhaallocaties.\n\nKijk vooral ook bij mijn andere advertenties voor meer HDD's.\n\n ENGLISH: \nI am selling two 18TB SATA hard drives (HDDs) from Western Digital (WD)—specifically, WD Red Pro series drives featuring NASware 3.0. These are refurbished drives in good condition.\n\nI offer fast and secure shipping; shipping costs are to be paid by the buyer. Local pickup is possible by arrangement; various pickup locations are available.\n\nBe sure to check out my other listings for more HDDs.",
    "detail": 2,
    "highest_bid": 500.0,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [],
@@ -4591,52 +4477,6 @@
    "metric": 18.06,
    "deal": false
   },
-  "mp-m2440491881": {
-   "title": "Seagate Exos X18 18TB HDD – Enterprise – 3,5inch SATA",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2440491881-seagate-exos-x18-18tb-hdd-enterprise-3-5inch-sata",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/498f699b-7e1f-4145-af14-af0e3fe3c304?rule=ecg_mp_eps$_82.jpg",
-   "city": "Utrecht",
-   "seller": "M.Alba",
-   "source": "marktplaats",
-   "posted": "8 sep 26",
-   "price": 350.0,
-   "price_type": "MIN_BID",
-   "reserved": false,
-   "attrs": {
-    "type": "HDD",
-    "size": "18TB",
-    "kind": "Intern",
-    "condition": "Zo goed als nieuw"
-   },
-   "description": "Te koop aangeboden:\n\nSeagate Exos X18 Enterprise 18TB harde schijf\n\nProfessionele enterprise/datacenter HDD met maar liefst 18 TB opslagcapaciteit. Ideaal voor een NAS, server, back-upserver, TrueNAS, Unraid of andere toepassingen waarbij veel opslagruimte nodig is.\n\nSpecificaties:\n\nMerk: Seagate\nSerie: Exos X18\nCapaciteit: 18 TB\nModel: ST18000NM000J\nP/N: 2TV103-002\nInterface: SATA\nFormaat: 3,5 inch\n7200 RPM\nEnterprise / datacenter HDD\nSeagate Secure\nProductiedatum volgens label: september 2022\n\nZie foto’s voor de exacte staat en specificaties.\n\nGeschikt voor onder andere:\nNAS • Server • TrueNAS • Unraid • Back-ups • Camerabeveiliging • Grote dataopslag\n\nVraagprijs: €349\nEen serieus bod is welkom.\n\nOphalen heeft de voorkeur, verzenden is eventueel mogelijk en gebeurt goed verpakt.\n\nLet op: dit betreft de SATA-uitvoering, dus geen SAS-schijf.",
-   "detail": 2,
-   "highest_bid": null,
-   "last_seen": "2026-10-11T12:50:01Z",
-   "active": false,
-   "first_seen": "2026-10-08T19:34:58Z",
-   "price_history": [
-    [
-     "2026-10-08T19:34:58Z",
-     300.0
-    ],
-    [
-     "2026-10-10T21:44:13Z",
-     350.0
-    ]
-   ],
-   "price_drop": false,
-   "brand": "Seagate",
-   "type": "Exos X18 (ST18000NM000J)",
-   "size_tb": 18.0,
-   "qty": 1,
-   "sold_separately": false,
-   "per_piece": null,
-   "price_each": 350.0,
-   "price_total": 350.0,
-   "price_per_tb": 19.44,
-   "metric": 19.44,
-   "deal": false
-  },
   "mp-m2438211911": {
    "title": "Seagate Exos X18 18TB SATA HDD ST18000NM000J - SMART Good",
    "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2438211911-seagate-exos-x18-18tb-sata-hdd-st18000nm000j-smart-good",
@@ -4656,7 +4496,7 @@
    "description": "Te koop: Seagate Exos X18 18TB Enterprise HDD, model ST18000NM000J-2TV103.\n\nEen 3.5\" SATA enterprise harde schijf met 7200 RPM.\n\nDe schijf is gebruikt en de SMART-status is Good.\n\nSpecificaties van het exemplaar op de foto's:\n\nMerk: Seagate\nSerie: Exos X18\nModel: ST18000NM000J-2TV103\nCapaciteit: 18 TB\nInterface: SATA\nFormaat: 3.5\"\nSnelheid: 7200 RPM\nSMART Health: Good\nPower-on hours: 17.162 uur\nSerienummer: WR50BR8N\n\nIk heb momenteel nog 1 stuks van dit specifieke model beschikbaar.\n\nDe foto's en SMART-informatie in deze advertentie horen bij één exemplaar. Power-on hours en serienummer kunnen per schijf verschillen.\n\nStuur mij een privébericht voor de exacte foto's en SMART-informatie van de specifieke schijf die je wilt kopen.\n\nIdeaal voor NAS, server, TrueNAS, Unraid, back-upserver of andere toepassingen met veel opslagruimte.\n\nBekijk ook mijn andere advertenties. Ik heb verschillende HDD-modellen beschikbaar van 14 TB tot 20 TB.\n\nEnglish\n\nFor sale: Seagate Exos X18 18TB Enterprise HDD, model ST18000NM000J-2TV103.\n\n3.5\" SATA enterprise hard drive running at 7200 RPM.\n\nThe drive is used and its SMART health status is Good.\n\nSpecifications of the drive shown in the photos:\n\nBrand: Seagate\nSeries: Exos X18\nModel: ST18000NM000J-2TV103\nCapacity: 18 TB\nInterface: SATA\nForm factor: 3.5\"\nSpeed: 7200 RPM\nSMART Health: Good\nPower-on hours: 17,162 hours\nSerial number: WR50BR8N\n\nI currently have 1 unit of this specific model left.\n\nThe photos and SMART information in this advertisement belong to one example drive. Power-on hours and serial numbers vary between individual drives.\n\nPlease send me a private message for the exact photos and SMART information of the specific drive you would like to buy.\n\nIdeal for NAS, server, TrueNAS, Unraid, backup server or other high-capacity storage applications.\n\nPlease also check my other advertisements. I have several different HDD models available from 14 TB up to 20 TB.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [
@@ -4697,7 +4537,7 @@
    "description": "Te koop: Western Digital 18TB 3.5\" SATA harde schijf, model WD180EDGZ-11B2DA0.\n\nDe schijf is gebruikt en de SMART-status is Good.\n\nSpecificaties van het exemplaar op de foto's:\n\nMerk: Western Digital\nModel: WD180EDGZ-11B2DA0\nCapaciteit: 18 TB\nInterface: SATA\nFormaat: 3.5\"\nSnelheid: 7200 RPM\nSMART Health: Good\nPower-on hours: 29.048 uur\nSerienummer: 3WKX2B1K\n\nIk heb momenteel nog 6 stuks van dit specifieke model beschikbaar.\n\nDe foto's en SMART-informatie in deze advertentie horen bij één exemplaar. Power-on hours en serienummer kunnen per schijf verschillen.\n\nStuur mij een privébericht als je de exacte foto's, serienummer en SMART-informatie van een specifieke schijf wilt ontvangen.\n\nGeschikt voor grote opslag, NAS, server, back-up en andere toepassingen met 3.5\" SATA HDD's.\n\nBekijk ook mijn andere advertenties. Ik heb verschillende HDD-modellen beschikbaar van 14 TB tot 20 TB.\n\nEnglish\n\nFor sale: Western Digital 18TB 3.5\" SATA hard drive, model WD180EDGZ-11B2DA0.\n\nThe drive is used and its SMART health status is Good.\n\nSpecifications of the drive shown in the photos:\n\nBrand: Western Digital\nModel: WD180EDGZ-11B2DA0\nCapacity: 18 TB\nInterface: SATA\nForm factor: 3.5\"\nSpeed: 7200 RPM\nSMART Health: Good\nPower-on hours: 29,048 hours\nSerial number: 3WKX2B1K\n\nI currently have 6 units of this specific model left.\n\nThe photos and SMART information in this advertisement belong to one example drive. Power-on hours and serial numbers vary between individual drives.\n\nPlease send me a private message if you would like the exact photos, serial number and SMART information for a specific drive.\n\nSuitable for large storage, NAS, server, backup and other applications using 3.5\" SATA HDDs.\n\nPlease also check my other advertisements. I have several different HDD models available from 14 TB up to 20 TB.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [
@@ -4717,47 +4557,6 @@
    "price_total": 1980.0,
    "price_per_tb": 18.33,
    "metric": 18.33,
-   "deal": false
-  },
-  "mp-m2412783947": {
-   "title": "WD Gold 18TB HDD–Enterprise–Getest en gewist",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2412783947-wd-gold-18tb-hdd-enterprise-getest-en-gewist",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7d461f86-0ea9-4e74-83eb-64b43073f0d8?rule=ecg_mp_eps$_82.jpg",
-   "city": "Amsterdam",
-   "seller": "henk",
-   "source": "marktplaats",
-   "posted": "21 aug 26",
-   "price": 275.0,
-   "price_type": "FIXED",
-   "reserved": false,
-   "attrs": {
-    "brand": "Western Digital (WD)",
-    "kind": "Intern",
-    "condition": "Refurbished"
-   },
-   "description": "Western Digital WD Gold 18TB harde schijf (WD181KRYZ).\nEnterprise kwaliteit, geschikt voor NAS, server of grote opslag.\n• 18TB\n• SATA\n• 7200 RPM\n• 3.5 inch\n• Getest en volledig werkend\n\nAfkomstig uit professioneel project, goede staat.\n\n💰 Prijs:\n€275 per stuk\n\n📦 ± 85 stuks beschikbaar",
-   "detail": 2,
-   "highest_bid": null,
-   "last_seen": "2026-10-11T12:50:01Z",
-   "active": false,
-   "first_seen": "2026-10-08T19:34:58Z",
-   "price_history": [
-    [
-     "2026-10-08T19:34:58Z",
-     275.0
-    ]
-   ],
-   "price_drop": false,
-   "brand": "WD",
-   "type": "Gold (WD181KRYZ)",
-   "size_tb": 18.0,
-   "qty": 1,
-   "sold_separately": false,
-   "per_piece": null,
-   "price_each": 275.0,
-   "price_total": 275.0,
-   "price_per_tb": 15.28,
-   "metric": 15.28,
    "deal": false
   },
   "mp-m2431635196": {
@@ -4836,46 +4635,6 @@
    "metric": null,
    "deal": false
   },
-  "mp-m2412787430": {
-   "title": "Seagate Exos X18 18TB Enterprise HDD SATA –getest & gewist",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2412787430-seagate-exos-x18-18tb-enterprise-hdd-sata-getest-gewist",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d0352b86-5921-4115-b461-86c48d59d120?rule=ecg_mp_eps$_82.jpg",
-   "city": "Amsterdam",
-   "seller": "henk",
-   "source": "marktplaats",
-   "posted": "21 jun 26",
-   "price": 275.0,
-   "price_type": "FIXED",
-   "reserved": false,
-   "attrs": {
-    "kind": "Intern",
-    "condition": "Refurbished"
-   },
-   "description": "2 voor 500 Seagate Exos X18 18TB harde schijf (ST18000NM000J).\n\nEnterprise kwaliteit, geschikt voor NAS, server of grote opslag.\n\n• 18TB\n• SATA\n• 7200 RPM\n• 3.5 inch\n• Seagate Exos X18\n• Getest en volledig werkend\n\nAfkomstig uit professioneel project, goede staat.\n\n💰 Prijs:\n€275 per stuk",
-   "detail": 2,
-   "highest_bid": null,
-   "last_seen": "2026-10-11T12:50:01Z",
-   "active": false,
-   "first_seen": "2026-10-08T19:34:58Z",
-   "price_history": [
-    [
-     "2026-10-08T19:34:58Z",
-     275.0
-    ]
-   ],
-   "price_drop": false,
-   "brand": "Seagate",
-   "type": "Exos X18 (ST18000NM000J)",
-   "size_tb": 18.0,
-   "qty": 1,
-   "sold_separately": false,
-   "per_piece": null,
-   "price_each": 275.0,
-   "price_total": 275.0,
-   "price_per_tb": 15.28,
-   "metric": 15.28,
-   "deal": false
-  },
   "mp-m2448019484": {
    "title": "Grote partij 20 TB SATA diverse merken (losse koop mogelijk)",
    "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2448019484-grote-partij-20-tb-sata-diverse-merken-losse-koop-mogelijk",
@@ -4894,7 +4653,7 @@
    "description": "Nederlands ( English below)\nHierbij bied ik meerdere 20TB SATA harde schijfven aan (HDD) van diverse merken. De partij omvat:\n\n 20TB Western Digital (1 stuks) 20TB Seagate exos x20 (5 stuks) 20TB Seagate exos x24 (9 stuks) 20TB Toshiba (15 stuks) \nLosse verkoop is mogelijk.\nIk verzend snel en veilig. Verzendkosten voor de koper.\nOphalen in overleg mogelijk, diverse afhaallocaties.\nKijk vooral ook bij mijn andere advertenties voor meer HDD's.\n\n ENGLISH \nI am offering several 20TB SATA hard drives (HDDs) from various brands. The batch includes:\n\n 20TB Western Digital (1 unit) 20TB Seagate Exos X20 (5 units) 20TB Seagate Exos X24 (9 units) 20TB Toshiba (15 units) \nIndividual sales are possible.\nI ship quickly and securely. Shipping costs are at the buyer's expense. Pickup is possible by arrangement; various pickup locations available.\nBe sure to check out my other listings for more HDDs.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [],
@@ -4929,7 +4688,7 @@
    "description": "WD Ultrastar NAS - Server schijven. Schijven hebben een korte periode gedraaid voor een project. Geen slechte of beschadigde sectoren.\n\nDe Western Digital (HGST) Ultrastar schijven komen al sinds jaren als beste schijven uit de testen. Zeer betrouwbare schijven voor een aantrekkelijke prijs!\n\nTypenr: WD DC-560 20tb (meerdere stuks beschikbaar – recertified)\n\nAansluiting: Sata\nToeren: 7200rpm\nCache: 512MB\nRead/Write: 210mb/s\nMTBF: 1000000 uur\nDraaiuren: ca. 4500 uur\n\nGarantie: 1 jaar (recertified)\n\nDit is een marge product (0% BTW)\n\nOp te halen of te verzenden. Pakket zal worden verzonden in een degelijke verpakking met voldoende beschermingsmateriaal.\n\n🏆 Betrouwbaar - meer dan 1000 positieve beoordelingen\n☎️ Contact via berichten of telefonisch - whats app\n💰 Betalingen via een betaalverzoek - Payconiq - iDeal - PayPal\n🗒️ (BTW) factuur op naam mogelijk\n📦 Verzenden via PostNL (11 euro inclusief track en trace)\n🙈 Neem ook een kijkje bij de andere advertenties",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-08T19:34:58Z",
    "price_history": [
@@ -4949,47 +4708,6 @@
    "price_total": 520.0,
    "price_per_tb": 26.0,
    "metric": 26.0,
-   "deal": false
-  },
-  "mp-m2436753981": {
-   "title": "Seagate Exos 20TB X20 (1 op voorraad)",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2436753981-seagate-exos-20tb-x20-1-op-voorraad",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/58963af8-3339-4168-872f-7576f2f223eb?rule=ecg_mp_eps$_82.jpg",
-   "city": "Almere",
-   "seller": "Joost Vermeer, JJCP Trading",
-   "source": "marktplaats",
-   "posted": "29 aug 26",
-   "price": 550.0,
-   "price_type": "FIXED",
-   "reserved": false,
-   "attrs": {
-    "brand": "Seagate",
-    "kind": "Intern",
-    "condition": "Gebruikt"
-   },
-   "description": "Aangeboden (vaste prijs, afdingen word niet op prijs gesteld):\n\nSeagate Exos X20 (SATA, Standard), 20TB\n\n1 stuk uit een synology nas met 12901 uur (circa 1,5 jaar) op de teller: 550 Euro per stuk. de schijven zijn van 2025 (mei) en dus circa 2 jaar oud. Er zit dan nog een kleine 3 jaar fabrieksgarantie op bij seagate!\n\nZeer betrouwbare 20Tb harddisk, ook zeer geschikt voor uw pc, nas en server.\n\nMijn prijs is vast.\n\nTe versturen met Postnl of DPD a 12 Euro (verzekerd en aangetekend)\nBelgië: Via Postnl voor 15 Euro (tot 10 Kg). Het kost normaliter slechts een werkdag voordat de schijven bij u aankomen in België op deze manier!\n\nU koopt bij een zeer goed beoordeelde medetweaker .Ik ben betrouwbaar, en snel!\n\nPaypal betalen kan en mag, en kost 3,4% + 0,35 Euro extra.\n\nIndien u deze schijf (of meerdere) wilt kopen, stuur dan even een DM met uw naam, adres en email en telefoonnummer, dan maak ik een betaal verzoek en factuur aan voor u.",
-   "detail": 2,
-   "highest_bid": null,
-   "last_seen": "2026-10-11T12:50:01Z",
-   "active": false,
-   "first_seen": "2026-10-08T19:34:58Z",
-   "price_history": [
-    [
-     "2026-10-08T19:34:58Z",
-     550.0
-    ]
-   ],
-   "price_drop": false,
-   "brand": "Seagate",
-   "type": "Exos",
-   "size_tb": 20.0,
-   "qty": 1,
-   "sold_separately": false,
-   "per_piece": null,
-   "price_each": 550.0,
-   "price_total": 550.0,
-   "price_per_tb": 27.5,
-   "metric": 27.5,
    "deal": false
   },
   "mp-m2440273124": {
@@ -5732,8 +5450,8 @@
    "description": "Verkaufe eine voll funktionsfähige Seagate Exos Enterprise HDD mit 26 TB Speicher.\n\n Modell: ST26000NM000C\n 26 TB Speicher \n Formfaktor: 3,5 Zoll\n Schnittstelle: SATA 6 Gb/s\n Drehzahl: 7.200 U/min\n Cache: 512 MB\n Aufnahmeverfahren: CMR\n Sektoren: 512e\n MTBF: 2,5 Mio. Stunden\n Besonderheiten: Für 24/7-Dauerbetrieb geeignet, heliumgefüllt, Feuchtigkeitssensor, PowerChoice und PowerBalance\n SMART: 100 % Health\n\n Betriebsstunden: 6.016 Stunden\n Power Cycles: 14\n\nDie HDD ist rezertifiziert, voll funktionsfähig und laut SMART-Auswertung bei 100 % Health . Mit nur 6.016 Betriebsstunden und 14 Power Cycles ist sie wenig gelaufen.\nIdeal für Server, Rechenzentren, NAS-Systeme, Backups und große Datenarchive.\n\n Lieferumfang: 1× Seagate Exos Enterprise HDD 26 TB\n\nAbholung gegen Barzahlung nach vorheriger Absprache möglich.\nVersand möglich bei Zahlung per PayPal Freunde.\n\nPrivatverkauf, daher keine Garantie, Gewährleistung oder Rücknahme.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-09T20:57:51Z",
-   "active": false,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
    "first_seen": "2026-10-10T17:20:58Z",
    "price_history": [
     [
@@ -5898,7 +5616,7 @@
    "description": "Verkaufe neue und unbenutzte Western Digital Ultrastar DC HC680 Enterprise-Festplatten mit jeweils 27 TB Speicher. 6 Stück verfügbar. \n\n Modell: WSH722870ALE604\n 27 TB Speicher pro HDD \n Formfaktor: 3,5 Zoll\n Schnittstelle: SATA III 6 Gb/s\n Drehzahl: 7.200 U/min\n Cache: 512 MB\n Datentransferrate: bis zu 263 MB/s\n Aufzeichnungsverfahren: HM-SMR (Host Managed SMR)\n Besonderheiten: Heliumgefüllt, HelioSeal, OptiNAND und ArmorCache\n\nDie Festplatten sind neu, unbenutzt und original verschweißt im antistatischen ESD-Schutzbeutel. Sie wurden nicht in Betrieb genommen.\nDie Ultrastar DC HC680 wurde für Enterprise-Storage und Rechenzentren entwickelt und ist für den 24/7-Dauerbetrieb ausgelegt.\n\n Wichtiger Hinweis: Es handelt sich um HM-SMR-Festplatten. Für den Betrieb ist eine kompatible Host-Software erforderlich. Sie sind daher nicht für klassische Desktop-Systeme oder gewöhnliche NAS-Systeme ohne entsprechende HM-SMR-Unterstützung geeignet.\n\n Lieferumfang: 1× Western Digital Ultrastar DC HC680 27 TB (WSH722870ALE604), original verschweißt\n\nAbholung gegen Barzahlung nach vorheriger Absprache möglich.\nVersand möglich nach vorheriger Absprache bei Zahlung per PayPal Freunde.\n\nPrivatverkauf, daher keine Garantie, Gewährleistung oder Rücknahme.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-11T05:46:44Z",
    "price_history": [
@@ -6038,82 +5756,6 @@
    "price_total": 135.0,
    "price_per_tb": 16.88,
    "metric": 16.88,
-   "deal": false
-  },
-  "mp-m2452565765": {
-   "title": "Seagate Barracuda 8TB HDD - SATA Harde Schijf",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2452565765-seagate-barracuda-8tb-hdd-sata-harde-schijf",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a4ce706e-07ad-4c89-8334-b74a94e29cb4?rule=ecg_mp_eps$_82.jpg",
-   "city": "Hilversum",
-   "seller": "Fred",
-   "source": "marktplaats",
-   "posted": "Vandaag",
-   "price": null,
-   "price_type": "SEE_DESCRIPTION",
-   "reserved": false,
-   "attrs": {
-    "size": "8TB",
-    "kind": "Intern",
-    "condition": "Gebruikt"
-   },
-   "description": "Gezocht:\nIn verband met het doorbranden van de kaart op de schijf, hoop ik dat er iemand is die een Seagate Barracuda 8 TB in de aanbieding heeft?.\nwel moeten alle gegevens gelijk zijn aan de gegevens op de foto.",
-   "detail": 2,
-   "highest_bid": null,
-   "last_seen": "2026-10-11T12:50:01Z",
-   "active": false,
-   "first_seen": "2026-10-11T12:50:01Z",
-   "price_history": [],
-   "price_drop": false,
-   "brand": "Seagate",
-   "type": "BarraCuda",
-   "size_tb": 8.0,
-   "qty": 1,
-   "sold_separately": false,
-   "per_piece": null,
-   "price_each": null,
-   "price_total": null,
-   "price_per_tb": null,
-   "metric": null,
-   "deal": false
-  },
-  "mp-m2452479055": {
-   "title": "Seagate Exos x18 16tb hdd",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2452479055-seagate-exos-x18-16tb-hdd",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7d5ebd58-543a-40d8-97d4-52494ef13e09?rule=ecg_mp_eps$_82.jpg",
-   "city": "Alphen aan den Rijn",
-   "seller": "Ivan",
-   "source": "marktplaats",
-   "posted": "Vandaag",
-   "price": 225.0,
-   "price_type": "MIN_BID",
-   "reserved": false,
-   "attrs": {
-    "kind": "Intern",
-    "condition": "Zo goed als nieuw"
-   },
-   "description": "Wegens inkrimpen hobby nas, mag deze schijf weg. Altijd in een nas omgeving gedraait, en nog netjes onder de 20k uren.",
-   "detail": 2,
-   "highest_bid": null,
-   "last_seen": "2026-10-11T12:50:01Z",
-   "active": false,
-   "first_seen": "2026-10-11T12:50:01Z",
-   "price_history": [
-    [
-     "2026-10-11T12:50:01Z",
-     225.0
-    ]
-   ],
-   "price_drop": false,
-   "brand": "Seagate",
-   "type": "Exos X18",
-   "size_tb": 16.0,
-   "qty": 1,
-   "sold_separately": false,
-   "per_piece": null,
-   "price_each": 225.0,
-   "price_total": 225.0,
-   "price_per_tb": 14.06,
-   "metric": 14.06,
    "deal": false
   },
   "mp-m2452438311": {
@@ -9853,7 +9495,7 @@
    "posted": "16 okt 26",
    "price": 300.0,
    "price_type": "FIXED",
-   "reserved": false,
+   "reserved": true,
    "attrs": {
     "size": "10tb",
     "condition": "Zo goed als nieuw"
@@ -9861,8 +9503,8 @@
    "description": "WD Red 10tb schijven afkomstig van een Synology server. Schijven zijn perfect in orde. Zie screenshots voor de draai uren.\n\nDeze harde schijven van Western Digital staan bekend als zeer snel en betrouwbaar. Geschikt voor desktop - NVR - NAS (Synology - Qnap) - externe harde schijf etc.\n\nTypenr: WD100EFAX\n\nSpecificaties:\n\nAansluiting: Sata\nToeren: 5400rpm\nCache: 256mb\nGarantie: 2 maanden (fabrieksgarantie verlopen)\n\nOp te halen of te verzenden. Schijven zullen worden verzonden in degelijke verpakking met voldoende beschermingsmateriaal.\n\n🏆 Betrouwbaar - meer dan 1000 positieve beoordelingen\n☎️ Contact via berichten of telefonisch - whats app\n💰 Betalingen via een betaalverzoek - Payconiq - iDeal - PayPal\n🗒️ (BTW) factuur op naam mogelijk\n📦 Verzenden via PostNL (8 euro inclusief track en trace)\n🙈 Neem ook een kijkje bij de andere advertenties\n\nEtten-Leur - Roosendaal - Breda - Harde schijf - HDD - Western Digital - Seagate - 1tb - WD red - WDred - nas schijf - nas hdd - server - WD Black - Enterprise",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-07T13:24:39Z",
-   "active": false,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
    "first_seen": "2026-10-16T16:40:00Z",
    "price_history": [
     [
@@ -9938,7 +9580,7 @@
    "description": "Toshiba MG09ACA16TE 16TB SATA 3.5\" HDD\n\nNieuw/sealed\n\nVoor desktop, server of NAS\n\nVerzenden mogelijk",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-16T21:08:30Z",
    "price_history": [
@@ -12670,7 +12312,7 @@
    "description": "WD ULTRASTAR DC HC530 – 14 TB\nGebruikte harde schijven van enterprise-/datacenter-kwaliteit (WUH721414ALE600), ontworpen voor 24/7-gebruik.\n\nSPECIFICATIES\n- Capaciteit: 14 TB\n- Interface: SATA III 6 Gb/s\n- Snelheid: 7200 RPM\n- Cache: 512 MB\n- Opnametechnologie: CMR\n- HelioSeal-technologie (gevuld met helium)\n- Ideaal voor NAS, servers, homelabs en back-ups\n\nSTAAT\n- Elke schijf is individueel getest\n- Meerdere exemplaren beschikbaar\n- De foto's (screenshots van CrystalDiskInfo) zijn representatief voor de aangeboden schijven\n- Alle exemplaren verkeren in een vergelijkbare staat (wat betreft slijtage)\n\nPRIJS: €225 PER SCHIJF\nDe prijs is zo scherp mogelijk ingesteld (onder het Europees marktgemiddelde) en staat vast.\nOnderhandelen is enkel mogelijk als u een vergelijkbare schijf kunt vinden — met dezelfde mate van slijtage en van dezelfde kwaliteit (enterprise-/datacenter-niveau) — voor een lagere prijs; in dat geval kunnen we het bespreken.\n\nOVERDRACHT / VERZENDING\n- Persoonlijke overdracht in Sint-Stevens-Woluwe (op afspraak)\n- Verzending mogelijk via Bpost of Mondial Relay, inclusief track & trace, veilige verpakking en verzekering (bijkomende kosten van toepassing; enkel binnen de Europese Unie)\n\nParticuliere verkoop.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-10-20T13:49:07Z",
    "price_history": [
@@ -22555,8 +22197,8 @@
    "description": "Aangeboden (vaste prijs, afdingen word niet op prijs gesteld):\n\nSeagate Exos 7E8 6TB SATA (512e, Standard model)\n\nZeer betrouwbare 6Tb harddisk, ook zeer geschikt voor uw pc, nas en server.\n\nZe hebben circa 3 a 4 jaar 31000-32000 uur) gedraaid in een synology rack server, goed gekoeld.\n\nIk heb er nog 17 liggen, dan is het op. (dus 200 Euro per stuk op marge regeling)\n\nMijn prijs is vast (en al zeer laag). Ik geef 3 maanden garantie.\n\nTe versturen met PostNL a 12 Euro (verzekerd en aangetekend)\nBelgië: Via PostNL voor 15 Euro (tot 10 Kg). Het kost normaliter slechts een werkdag voordat de schijven bij u aankomen in België op deze manier!\n\nU koopt bij een zeer goed beoordeelde medetweaker .Ik ben betrouwbaar, en snel!\n\nPaypal betalen kan en mag, en kost 3,4% + 0,35 Euro extra.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-09T20:57:51Z",
-   "active": false,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
    "first_seen": "2026-11-01T06:04:14Z",
    "price_history": [
     [
@@ -23645,7 +23287,7 @@
    "description": "WD Ultrastar DC HC320 8TB datacenter harde schijf, SATA 6Gb/s, 7200 rpm, 3,5 inch, CMR.\n\nModel: HUS728T8TALE6L4\nS/N: VY3ND09M\nGemaakt: juli 2025\nDraaiuren: 5.205, 4x aangezet\nSMART: goed, 0 herplaatste, 0 wachtende en 0 onherstelbare sectoren, 0 kabelfouten. CrystalDiskInfo-rapport op de foto.\n\nGebruikte schijf. Geen fabrieksgarantie (WD: buiten regio).\n\nVerzenden kan, of ophalen in Pelt.\n\nGetest en werkend, geen problemen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-02T00:44:23Z",
    "price_history": [
@@ -25590,7 +25232,7 @@
    "description": "Te koop aangeboden: een selectie van Seagate Exos Enterprise harde schijven met hoge capaciteit. Deze schijven zijn ideaal voor servers, NAS-systemen of desktops die veel opslagruimte vereisen. Ze zijn in uitstekende staat en bieden betrouwbare prestaties voor al uw opslagbehoeften. Beschikbaar in 14TB, 18TB en 20TB varianten. Zie foto's voor CrystalDiskInfo resultaten en specificaties.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-03T17:03:05Z",
    "price_history": [],
@@ -27055,7 +26697,7 @@
    "description": "WD Ultrastar 14tb met 4 verplaatste sectoren. Zie screenshot van de conditie. Verder hoeft dit geen probleem te zijn als download schijf of voor niet kritieke data.\n\nOp te halen of te verzenden.\n\nVerkocht as-is, geen verdere garantie op dit product!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-04T17:15:04Z",
    "price_history": [],
@@ -27491,7 +27133,7 @@
    "description": "Verkaufe eine voll funktionsfähige Water Panther OOS14000G White Label OEM Enterprise-Festplatte mit 14 TB Speicherkapazität.\n\n Modell: Water Panther OOS14000G\n Technische Vergleichsplattform: Seagate Exos X18 ST14000NM000J\n Kapazität: 14 TB\n Formfaktor: 3,5 Zoll\n Schnittstelle: SATA 6 Gb/s\n Drehzahl: 7.200 U/min\n Aufnahmeverfahren: CMR (Conventional Magnetic Recording)\n Firmware: OOS1\n\n Health: 100 %\n Betriebsstunden: 99 h\n Power Cycles: 12\n\nMit 14 TB Speicherkapazität, CMR-Aufnahmetechnik und Enterprise-Auslegung eignet sie sich ideal für NAS-Systeme, Server, RAID-Verbünde, Backup-Lösungen und umfangreiche Datenarchive.\n\n Hinweis: Es handelt sich um eine White-Label-OEM-Festplatte. Das Modell wird in vergleichbaren Angeboten als refurbished Seagate-OEM-Laufwerk beschrieben.\n\n Lieferumfang: 1× Water Panther OOS14000G 14TB SATA HDD\n\nAbholung gegen Barzahlung nach vorheriger Absprache möglich.\nVersand möglich bei Zahlung per PayPal Freunde.\n\nPrivatverkauf unter Ausschluss der Sachmängelhaftung. Keine Rücknahme. Die gesetzliche Haftung für Schäden aus der Verletzung von Leben, Körper oder Gesundheit sowie bei Vorsatz und grober Fahrlässigkeit bleibt unberührt.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-04T23:40:24Z",
    "price_history": [
@@ -27622,7 +27264,7 @@
    "description": "Aangeboden:\n\nWD Gold, 16TB\n\nMomenteel bedraagt de voorraad 3 stuks.\n\ntussen de 6400 en 6999 uur gebruikt slechts in een synology nas. (dus circa 9 a 10 maanden gebruikt)\n\nLet op: De prijs is vast en is dus niet onderhandelbaar. het is 450 Euro, naar keuze op de marge regeling of excl. BTW\n\nPaypal betalingen zijn uiteraard mogelijk. De kosten per transactie bedragen 3,4% van het aankoopbedrag, te vermeerderen met een eenmalige bijdrage van € 0,35.\n\nIndien u uw mailadres, en uw naam en adres aan mij doorgeeft, stuur ik u per ommegaande een betaalverzoek.\n\nDoorgaans wordt uw bestelling binnen een a twee werkdagen onberispelijk verpakt bij u afgeleverd!\n\nU koopt bij een mede-Tweaker met een vlekkeloze reputatie die doet wat hij belooft: snel en goed leveren volgens afspraak! U ontvangt automatisch een Track en Trace bericht nadat ik heb verzonden.\n\nIk verstuur alleen met aangetekend en met Track & Trace;\n\nVerzendopties Nederland:\n• PostNL Aangetekend met Track & Trace pakket tot 10kg €12\n• Afhalen is natuurlijk gratis (kan alleen op afspraak)\n\nVerzendopties België:\n• PostNL Aangetekend met Track & Trace pakket tot 10kg €15\n\nVerzendopties Buiten Nederland en België kosten koper:\n• PostNL overige neem eerst even contact met me op",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-05T06:45:57Z",
    "price_history": [
@@ -27706,7 +27348,7 @@
    "description": "Aangeboden (vaste prijs, afdingen word niet op prijs gesteld):\n\nSeagate Ironwolf pro 14TB\n\nZeer betrouwbare 14Tb harddisk, ook zeer geschikt voor uw pc, nas en server. Deze hebben slechts de 12881, 16060, 28472 en 29400 uur gedraaid in een Synology nas. (circa 1 tot 3 jaar)\n\nIk heb er nog 4 liggen, dan is het op. (dus 400 Euro per stuk, niet lager!) Dit product word verkocht onder de marge regeling gebruikte goederen. Een BTW factuur is mogelijk dan is de prijs echter 400 Euro excl. BTW.\n\nMijn prijs is vast (en al zeer laag)\n\nTe versturen met PostNL a 12 Euro (verzekerd en aangetekend)\nBelgië: Via PostNL voor 15 Euro (tot 10 Kg). Het kost normaliter slechts een werkdag voordat de schijven bij u aankomen in België op deze manier!\n\nU koopt bij een zeer goed beoordeelde medetweaker .Ik ben betrouwbaar, en snel!\n\nPaypal betalen kan en mag, en kost 3,4% + 0,35 Euro extra.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-05T06:45:57Z",
    "price_history": [
@@ -27747,7 +27389,7 @@
    "description": "Aangeboden:\n\nWD Red pro (256MB cache, 240MB/s), 10TB\n\nTussen de 5 en 10 jaar in werking geweest in een synology nas.\n\n17 stuks op voorraad, in perfecte staat, geen smart errors\n242 Euro per stuk inclusief btw (!) . Dit is een vaste en niet onderhandelbare prijs.\n\nDeze hdd's zijn specifiek bedoelt voor toepassing in Nas systemen, en heeft specifieke eigenschappen die hier zeer geschikt voor zijn. Uiteraard compatibel met de bekende NAS systemen van Synology en Qnap!\n\nTe versturen met PostNL a 12 Euro (verzekerd en aangetekend)\n\nBelgië: Via PostNL voor 15 Euro (tot 10 Kg). Het kost normaliter slechts een werkdag voordat de schijven bij u aankomen in België op deze manier!\n\nU koopt bij een zeer goed beoordeelde medetweaker .Ik ben betrouwbaar, en snel!\n\nPaypal betalen kan en mag, en kost 3,4% + 0,35 Euro extra.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-05T06:45:57Z",
    "price_history": [
@@ -27788,7 +27430,7 @@
    "description": "Aangeboden (vaste prijs, afdingen word niet op prijs gesteld):\n\nWD Gold, 14TB (267MB/s)\n\nZeer betrouwbare 14Tb harddisk, ook zeer geschikt voor uw pc, nas en server. Deze hebben circa 37000 uur = een kleine 5 jaar in een Synology nas gedraaid. (circa 1 tot 3 jaar)\n\nIk heb er nog 7 liggen, dan is het op. (dus 400 Euro per stuk, niet lager!) Dit product word verkocht onder de marge regeling gebruikte goederen. Een BTW factuur is mogelijk dan is de prijs echter 400 Euro excl. BTW.\n\nMijn prijs is vast (en al zeer laag)\n\nTe versturen met PostNL a 12 Euro (verzekerd en aangetekend)\nBelgië: Via PostNL voor 15 Euro (tot 10 Kg). Het kost normaliter slechts een werkdag voordat de schijven bij u aankomen in België op deze manier!\n\nU koopt bij een zeer goed beoordeelde medetweaker .Ik ben betrouwbaar, en snel!\n\nPaypal betalen kan en mag, en kost 3,4% + 0,35 Euro extra.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-05T06:45:57Z",
    "price_history": [
@@ -27829,7 +27471,7 @@
    "description": "Aangeboden:\n\nWD Gold, 20TB\n\nMomenteel bedraagt de voorraad 1 stuk.\n\n512 uur gebruikt.\n\nLet op: De prijs is vast en is dus niet onderhandelbaar. het is 600 Euro, naar keuze op de marge regeling of excl. BTW\n\nPaypal betalingen zijn uiteraard mogelijk. De kosten per transactie bedragen 3,4% van het aankoopbedrag, te vermeerderen met een eenmalige bijdrage van € 0,35.\n\nIndien u uw mailadres, en uw naam en adres aan mij doorgeeft, stuur ik u per ommegaande een betaalverzoek.\n\nDoorgaans wordt uw bestelling binnen een a twee werkdagen onberispelijk verpakt bij u afgeleverd!\n\nU koopt bij een mede-Tweaker met een vlekkeloze reputatie die doet wat hij belooft: snel en goed leveren volgens afspraak! U ontvangt automatisch een Track en Trace bericht nadat ik heb verzonden.\n\nIk verstuur alleen met aangetekend en met Track & Trace;\n\nVerzendopties Nederland:\n• PostNL Aangetekend met Track & Trace pakket tot 10kg €12\n• Afhalen is natuurlijk gratis (kan alleen op afspraak)\n\nVerzendopties België:\n• PostNL Aangetekend met Track & Trace pakket tot 10kg €15\n\nVerzendopties Buiten Nederland en België kosten koper:\n• PostNL overige neem eerst even contact met me op",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-05T06:45:57Z",
    "price_history": [
@@ -29009,7 +28651,7 @@
    "description": "Te koop aangeboden: een zo goed als nieuwe Seagate SkyHawk AI 10TB harde schijf, model ST10000VE0008.\n\nDeze HDD is speciaal ontworpen voor AI-gebaseerde videobewakingssystemen en biedt uitzonderlijke prestaties en betrouwbaarheid. De schijf heeft slechts 4760 draaiuren (ongeveer 5k) en verkeert in uitstekende staat. Een testrapport met een 'Good' Health Status is aanwezig en wordt meegeleverd. Ideaal voor uitbreiding van opslag in servers of desktopsystemen die hoge eisen stellen aan opslagcapaciteit en duurzaamheid.\n\nPrijs is €250,-",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-05T23:38:11Z",
    "price_history": [
@@ -29050,7 +28692,7 @@
    "description": "Te koop aangeboden: een gebruikte Seagate BarraCuda Pro 10TB harddisk, model ST10000DM0004.\nDeze interne HDD heeft 56.274 draaiuren en is grondig getest. Een gedetailleerd testrapport is aanwezig en wordt meegeleverd, waaruit blijkt dat de schijf in goede staat verkeert. Ideaal voor desktopgebruik of als serveropslag. De harddisk biedt een ruime opslagcapaciteit van 10TB en is voorzien van een SATA-aansluiting.\n\nPrijs is €180,-",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-05T23:38:11Z",
    "price_history": [
@@ -30244,7 +29886,7 @@
    "description": "HGST Ultrastar Helium He10 10TB Harde Schijf\nHGST Ultrastar He10 (SATA 6Gbps, 512e ISE + Power Disable Pin), 10TB\nWestern Digital Ultrastar Helium He10 10TB Harde Schijf\n\nEAN 0829686005105, 5415247161981, 8717306635684\nSKU 0F27452, HUH721010ALE600\nTYPE US7SAL100\n\n10TB • 3.5″ HDD (SATA-600) • 7.200rpm\n\nGebruikt, in zeer goede staat. Volledig 100% gezond, met voor dit type schijf heel weinig gebruik:\n– 20 tot 25 inschakelingen\n– 4800 tot 6300 draaiuren (= circa 6 to 8,5 maand gebruikt in NAS)\n\nZie SMART rapport.\n\nDeze kwalitatief hoogwaardige schijven kunnen nog vele jaren mee.\n\nHWPN 576-366\n\nDit is een advertentie van HardwareParadijs V.O.F.\nDe unieke computerspeciaalzaak op Goeree-Overflakkee!\n\n Bedrijfsadres \nWatertoren 41A\n3247CL Dirksland\n\nZeven dagen per week open, alleen op afspraak , ook op zon- en feestdagen!\n\n KvK nummer 92478190\n BTW nummer NL866065593B01",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-07T13:00:03Z",
    "price_history": [
@@ -31082,7 +30724,7 @@
    "description": "Te koop: een Seagate IronWolf 10TB harde schijf, model ST10000VN0004\n\nDeze NAS-hdd verkeert in zeer goede staat met maar 11.768h draaiuren en een 'Good' gezondheidsstatus.\n\nCMR, dus geen SMR.\n\nVraagprijs: € 235,-\n\nOp te halen in Capelle aan den IJssel.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-08T00:35:47Z",
    "price_history": [],
@@ -33858,7 +33500,7 @@
    "description": "Toshiba MG09 18TB enterprise harde schijf (MG09ACA18TE), 3,5 inch SATA 6Gb/s, 7200 rpm, 512MB cache, heliumgevuld, CMR.\n\n- Draaiuren: 9.878\n- Aan/uit-cycli: 27\n- Productie 10/2022\n- Ongeveer 29 TB geschreven (licht gebruik)\n- SMART: GOED, 0 herplaatste / 0 wachtende / 0 onherstelbare sectoren, helium OK, korte zelftest zonder fouten, geen fouten in het logboek\n- Volledig gewist, klaar voor gebruik\n- SMART-rapport zie laatste foto (serienummer X260A0JWFJDH)\n\nIdeaal voor NAS, server of grote opslag (Unraid, TrueNAS, Synology).\n\nGetest en werkend, geen problemen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-10T21:17:38Z",
    "price_history": [
@@ -35207,7 +34849,7 @@
    "description": "Alles werkte na behoren wanneer er niet de volledige capaciteit op zit, maar zodra het boven de 6 TB op zit, dan valt het steeds uit tijdens het gebruiken.\nEn het is ook al wisselend. Soms gaat alles prima en soms niet.\n\nAls iemand hier meer van af weet, dan mag die het kopen en kijken of die er iets mee kan doen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-11T17:07:50Z",
    "price_history": [
@@ -35519,8 +35161,8 @@
    "description": "Seagate exos 7e8 - 4tb [hdd-1616] type st4000nm0035",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-09T20:57:51Z",
-   "active": false,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
    "first_seen": "2026-11-12T00:43:23Z",
    "price_history": [
     [
@@ -35840,7 +35482,7 @@
    "description": "Western Digital (HGST) Ultrastar DC HC520 12TB, HUH721212ALE600, 3,5 inch SATA 6Gb/s, 7200 rpm, heliumgevuld, enterprise/datacenter schijf.\nDraaiuren: 24.914. Slechts 18 keer aan/uit gezet.\nSMART schoon: 0 herplaatste, 0 wachtende en 0 onherstelbare sectoren, heliumniveau 100. Zelftest geslaagd. Gewist en klaar voor gebruik.\nIk heb er twee van, laat het weten als je ze allebei wilt.\nGetest en werkend, geen problemen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-12T00:43:23Z",
    "price_history": [
@@ -36469,7 +36111,7 @@
    "description": "WD Ultrastar 8tb schijven afkomstig uit een Synology server. Schijven zijn perfect in orde.\n\nDeze harde schijven van Western Digital staan bekend als zeer snel en betrouwbaar. Geschikt voor desktop - NVR - NAS (Synology - Qnap) - externe harde schijf etc.\n\nTypenr: WD80EZAZ (meerdere stuks op voorraad)\n\nSpecificaties:\n\nAansluiting: Sata\nToeren: 5400rpm\nCache: 256mb\nGarantie: 2 maanden\nHealth: 100%\nBTW: 21%\n\nOp te halen of te verzenden. Schijven zullen worden verzonden in degelijke verpakking met voldoende beschermingsmateriaal.\n\n🏆 Betrouwbaar - meer dan 1000 positieve beoordelingen\n☎️ Contact via berichten of telefonisch - whats app\n💰 Betalingen via een betaalverzoek - Payconiq - iDeal - PayPal\n🛖 Ophalen in Etten-Leur (op afspraak)\n📦 Verzenden via PostNL (8 euro inclusief track en trace)\n🙈 Neem ook een kijkje bij de andere advertenties",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-12T19:53:44Z",
    "price_history": [
@@ -36833,7 +36475,7 @@
    "description": "Note : Multiple units available in different storage sizes: 1TB, 2TB 4TB, 8TB, 12TB, 14TB (Generic price 25 euros per TB). Optional HDD Enclosure for 20 Euros to convert it to an external portable drive.\n\n📌 Price is fixed — this ensures a fair chance for all buyers and enables \"Buy Directly\" with buyer protection.\n\nThe HDD is in good health and working without issues. Perfect for storing movies/videos/games\n\n📦 Specifications: \n• Capacity: 14TB\n• Read/Write Speed: up to 245 MB/s\n • Health: 100% ( Used only for 62 hours, see picture 3, CrystalDiskInfo report) \n\n✅ Works perfectly — can be tested before pickup or shipping.\n✅ 1-week money-back guarantee for any issues.\n✅ Secure packaging and tracked shipping available.\n\n🔎 I'm also selling other consoles, games, accessories, and tech. Check out my other listings!\n\n#HDD #14TB #SATA #SATAHDD #NAS #NASHDD",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-13T01:49:17Z",
    "price_history": [
@@ -36916,7 +36558,7 @@
    "description": "Note : Multiple units available in different storage sizes: 1TB, 2TB 4TB, 8TB, 12TB, 14TB (Generic price 25 euros per TB). Optional HDD Enclosure for 20 Euros to convert it to an external portable drive.\n\n 📌 Price is fixed — this ensures a fair chance for all buyers and enables \"Buy Directly\" with buyer protection.\n\nThe HDD is in good health and working without issues. Perfect for storing movies/videos/games\n\n📦 Specifications:\n• Capacity: 8TB\n• Read/Write Speed: up to 245 MB/s\n• Health: 100% ( Used only for 1640 hours, see picture 3, CrystalDiskInfo report)\n\n✅ Works perfectly — can be tested before pickup or shipping.\n✅ 1-week money-back guarantee for any issues.\n✅ Secure packaging and tracked shipping available.\n\n🔎 I'm also selling other consoles, games, accessories, and tech. Check out my other listings!\n\n#HDD #8TB #SATA #SATAHDD #NAS #NASHDD",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-13T01:49:17Z",
    "price_history": [
@@ -40559,7 +40201,7 @@
    "description": "Western Digital 4TB SATA schijven\n\nUltrastar/Data center hard drive\nHUS726T4TALE6L4\n\n4TB\nSATA 3.5\"\n6Gb/s\n\nVoor in NAS of server\n\n11x beschikbaar - identieke SMART - geen errors\n\nVerzenden mogelijk\n\nVaste prijs per stuk",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-16T19:36:37Z",
    "price_history": [
@@ -41249,7 +40891,7 @@
    "description": "Te koop: Seagate IronWolf Pro 18 TB harde schijf. Alleen geopend om te testen, verder ongebruikt. Er zit nog fabrieksgarantie op.\nIdeaal voor wie veel opslagruimte zoekt voor een NAS, server of desktop met een geschikte SATA-aansluiting.\nSpecificaties\nMerk: Seagate\nSerie: IronWolf Pro\nCapaciteit: 18 TB\nModelnummer: ST18000NT001\nPartnummer: 3LU101-500\nInterface: SATA\nVormfactor: 3,5 inch\nOriginele Seagate-schijf met merklabel,\n\n\nStaat en garantie\nAlleen geopend om te testen\nVerder ongebruikt\nNog voorzien van fabrieksgarantie\nIndien gewenst kan ik de schijf opnieuw testen en de SMART-gegevens delen, zodat je de status en draaiuren kunt bekijken\nVraagprijs\nPrijs op aanvraag. Bij interesse kun je een bericht sturen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-16T19:36:37Z",
    "price_history": [],
@@ -45194,7 +44836,7 @@
    "description": "Seagate Exos X16 16TB – ST16000NM001G\nEnterprise harde schijf – Getest & geverifieerd\nEnterprise-schijf van 3,5\" met SATA 6Gb/s, 7200 RPM, 256MB cache, 512e/4Kn. Gebouwd voor 24/7 NAS-, server- en ZFS-toepassingen (MTBF 2,5 miljoen uur).\nGEZONDHEIDSSTATUS\nGecontroleerd met CrystalDiskInfo en HD Tune Pro\n\nVerzending via PostNL naar een afhaalpunt voor € 5",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-20T02:19:12Z",
    "price_history": [
@@ -46034,7 +45676,7 @@
    "description": "Mg10aca20te toshiba mg10 20tb harde schijf nieuw in plastic",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-20T20:19:01Z",
    "price_history": [
@@ -46795,7 +46437,7 @@
    "description": "Te koop: twee gloednieuwe Seagate IronWolf Pro 16TB harde schijven, nog in de ongeopende, verzegelde verpakking. Deze high-performance HDD's zijn ideaal voor NAS-systemen en servers, en bieden uitzonderlijke betrouwbaarheid en opslagcapaciteit. Perfect voor wie op zoek is naar uitbreiding van zijn opslag met professionele kwaliteit. De schijven zijn 'Factory Recertified', wat betekent dat ze grondig zijn getest en voldoen aan de hoogste standaarden, vergelijkbaar met nieuwe producten.\nZit nog Seagate garantie op tot september 2030!\nIn 1 koop.",
    "detail": 2,
    "highest_bid": 400.0,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-21T19:15:06Z",
    "price_history": [
@@ -48424,7 +48066,7 @@
    "detail": 2,
    "highest_bid": 75.0,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-24T02:13:04Z",
    "price_history": [
     [
@@ -48914,7 +48556,7 @@
    "description": "Op zoek naar veel opslagcapaciteit en betrouwbare prestaties?\n\nDeze Toshiba MG08 Enterprise harddisk biedt maar liefst 16 TB opslagruimte en is ontworpen voor intensief gebruik in professionele NAS-systemen en servers.\n\nDe MG08-serie staat bekend om zijn betrouwbare enterprise-technologie. Dankzij de CMR-opnametechnologie is deze schijf uitstekend geschikt voor RAID-configuraties, NAS-systemen en toepassingen waarbij continu grote hoeveelheden data worden verwerkt.\n\n Specificaties: \n\n\n Capaciteit: 16 TB Model: MG08ACA16TE Formaat: 3,5 inch Interface: SATA III 6 Gb/s Rotatiesnelheid: 7.200 RPM Cache: 512 MB Opnametechnologie: CMR Heliumgevuld ontwerp Geschikt voor 24/7-gebruik Workload rating: 550 TB per jaar \n\n Ideaal voor: \n\n\n Synology, QNAP en andere NAS-systemen RAID-opstellingen en opslagservers Back-ups en archivering Plex- en mediaservers Professionele dataopslag \n\nEen uitstekende keuze voor wie op zoek is naar een krachtige enterprise-harddisk met een grote opslagcapaciteit en bewezen technologie.\n\nDeze schijven hebben ca. 17k aan draaiuren en zijn nog in perfecte staat. 100% health zonder slechte of verplaatste sectoren.\n\nGarantie: 2 maanden\n\nDit is een BTW product, getoonde prijs is inclusief BTW.\n\nOp te halen of te verzenden. Pakket zal worden verzonden in een degelijke verpakking met voldoende beschermingsmateriaal.\n\n🏆 Betrouwbaar - meer dan 1000 positieve beoordelingen\n☎️ Contact via berichten of telefonisch - whats app\n💰 Betalingen via een betaalverzoek - Payconiq - iDeal - PayPal\n🗒️ (BTW) factuur op naam mogelijk\n📦 Verzenden via PostNL (8 euro inclusief track en trace)\n🙈 Neem ook een kijkje bij de andere advertenties",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-24T02:13:04Z",
    "price_history": [
@@ -49993,7 +49635,7 @@
    "description": "Te koop aangeboden: een betrouwbare Seagate Barracuda Compute 6TB interne harde schijf (model ST6000DM003). Ideaal voor het uitbreiden van opslagcapaciteit in een desktop pc of server. De schijf werkt via een SATA-aansluiting en biedt enorm veel ruimte voor al je bestanden, games en back-ups. Verkeert in goede staat.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-25T19:15:27Z",
    "price_history": [],
@@ -50274,7 +49916,7 @@
    "description": "Hierbij verkoop ik een set van 6 interne harde schijven. De bundel bestaat uit 5 Samsung harde schijven (waarvan 2x 750 GB en 3x 1000 GB / 1TB) en 1 krachtige Seagate Ironwolf 4TB NAS harde schijf. Ideaal voor het uitbreiden van opslag, het bouwen van een NAS of als reserveonderdelen. De schijven verkeren in gebruikte maar nette staat.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-26T03:34:16Z",
    "price_history": [],
@@ -50692,7 +50334,7 @@
    "description": "Te koop aangeboden: een nieuwe en ongebruikte Western Digital Red Pro 6TB NAS-schijf (model WD6003FFBX). Deze 3,5 inch SATA 6Gb/s harde schijf draait op 7200 rpm, heeft een 256 MB cache en maakt gebruik van CMR-technologie, waardoor hij uitermate geschikt is voor veeleisende RAID- en ZFS-omgevingen. Dankzij NASware 3.0 is de schijf ontworpen voor betrouwbaar 24/7 gebruik in NAS-systemen met tot wel 16 bays. Ideaal voor gebruik in systemen van Synology, QNAP, TrueNAS, Unraid of een dedicated server. De schijf is in maart 2021 geproduceerd, heeft nooit gedraaid (0 draaiuren) en SMART-uitlezing is op aanvraag beschikbaar.",
    "detail": 2,
    "highest_bid": 100.0,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-26T16:53:41Z",
    "price_history": [
@@ -51884,7 +51526,7 @@
    "description": "Western Digital HDD van 12TB in prima staat.\n\n\n\n Capactiteit: 12TB Merk: Western Digital O.E.M./Whitelable Type: WD120EMFZ Formfactor: 3.5 inch Aansluiting: SATA 600 Snelheid: 5400 rpm Fabricage datum: jan 2020 \n\nVerzenden: ophalen of per aangetekend verzenden a €11,-\nBetaling: via Marktplaats, Tikkie of bank.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-27T12:18:49Z",
    "price_history": [],
@@ -52173,7 +51815,7 @@
    "description": "Te koop: Western Digital Red 6TB schijf, model WD60EFAX. Het is een 3,5 inch SATA-schijf (6 Gb/s) met 256 MB cache. Hij draait in de 5400 rpm-klasse, dus stil en zuinig. De schijf heeft NASware 3.0 en is gemaakt voor 24/7 gebruik in NAS.",
    "detail": 2,
    "highest_bid": 110.0,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-27T23:27:13Z",
    "price_history": [
@@ -52565,7 +52207,7 @@
    "description": "Hdd wd red weinig gebruikt",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-28T07:48:09Z",
    "price_history": [
@@ -52967,7 +52609,7 @@
    "description": "Used around 50 hours. \n\n Note : Multiple units available in different storage sizes: 1TB, 2TB 4TB, 8TB, 12TB, 14TB (Generic price 25 euros per TB). Optional HDD Enclosure for 20 Euros to convert it to an external portable drive.\n\n📌 Price is fixed — this ensures a fair chance for all buyers and enables \"Buy Directly\" with buyer protection.\n\nThe HDD is in good health and working without issues. Perfect for storing movies/videos/games\n\n📦 Specifications: \n• Capacity: 12TB\n• Read/Write Speed: up to 245 MB/s\n • Health: 100% ( Used only for 41 hours, see picture 3, CrystalDiskInfo report) \n\n✅ Works perfectly — can be tested before pickup or shipping.\n✅ 1-week money-back guarantee for any issues.\n✅ Secure packaging and tracked shipping available.\n\n🔎 I'm also selling other consoles, games, accessories, and tech. Check out my other listings!\n\n#HDD #12TB #SATA #SATAHDD #NAS #NASHDD",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-28T17:32:24Z",
    "price_history": [
@@ -53173,7 +52815,7 @@
    "description": "Te koop aangeboden: twee Seagate Exos X20 20TB enterprise harde schijven (ST20000NM007D). Beide schijven verkeren in uitstekende staat (Health Status: Good) met slechts circa 7600 branduren. Ideaal voor NAS, servers of intensieve dataopslag met een enorme capaciteit van 20TB per stuk. prijs per stuk",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-28T17:32:24Z",
    "price_history": [
@@ -53694,7 +53336,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-29T17:50:47Z",
    "price_history": [
     [
@@ -54014,7 +53656,7 @@
    "description": "Te koop aangeboden: een zo goed als nieuwe Seagate IronWolf Pro 16TB NAS harde schijf (model ST16000NE000). Deze krachtige en betrouwbare 3.5 inch harde schijf is speciaal ontworpen voor NAS-systemen, servers en intensief gebruik. Met een opslagcapaciteit van maar liefst 16 terabyte en een rotatiesnelheid van 7200 RPM biedt deze schijf uitstekende prestaties en snelheid. De CrystalDiskInfo test toont aan dat de schijf in perfecte staat verkeert met slechts 0 draaiuren. Inclusief SATA aansluiting.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-30T00:15:07Z",
    "price_history": [
@@ -54456,7 +54098,7 @@
    "description": "Te koop aangeboden: een betrouwbare Western Digital 8TB harde schijf (model WD80EZAZ). Ideale interne harde schijf voor desktop of NAS met enorm veel opslagcapaciteit voor al je films, foto's en back-ups. De schijf verkeert in goede staat en werkt uitstekend. SATA 6Gb/s aansluiting.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-11-30T22:34:54Z",
    "price_history": [],
@@ -54575,7 +54217,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-30T22:34:54Z",
    "price_history": [],
    "price_drop": false,
@@ -54662,7 +54304,7 @@
    "detail": 2,
    "highest_bid": 160.0,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-30T22:34:54Z",
    "price_history": [],
    "price_drop": false,
@@ -54901,7 +54543,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-30T22:34:54Z",
    "price_history": [],
    "price_drop": false,
@@ -55223,7 +54865,7 @@
    "description": "Brand new & unopened in original sealed packaging: Seagate IronWolf 12TB NAS Hard Drive. \n\nBought a few days ago, but realized I ordered the wrong drive for my setup. The packaging/anti-static bag is completely unopened and untouched.\n\nSpecifications:\n_Brand & Model: Seagate IronWolf 12TB (ST12000VN0008)\n_Form Factor: 3.5\" internal NAS HDD (designed for 24/7 operation) _Interface: SATA III (6 Gbit/s)\n_Speed: 7,200 RPM, up to 210 MB/s sustained transfer rate\n_Cache: 256 MB Recording Technology: CMR (Conventional Magnetic Recording)\n_Compatibility: 1-to-8 bay NAS systems (e.g., Synology, QNAP) _Warranty: 3-year Seagate limited warranty + 3-year Rescue Data Recovery Services\n\nAsking price: €495",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-01T16:04:51Z",
    "price_history": [
@@ -55264,7 +54906,7 @@
    "description": "Te koop aangeboden: twee stuks G-RAID Thunderbolt Drives met een opslagcapaciteit van elk 8TB (2x4). Deze schijven ondersteunen daisychaining met Thunderbolt 1, wat erg handig is voor het doorkoppelen van apparatuur. Ze zijn een tijdje gebruikt als cold storage, maar liggen nu alweer een poos ongebruikt in de kast en mogen daarom weg. De HDDs zijn gebruikt, maar verkeren nog in goede staat en worden geleverd inclusief stroomkabel. Let op: vermelde prijs is per stuk.\n\n8TB (GRATHNB80002BAB)",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-01T16:04:51Z",
    "price_history": [
@@ -56805,7 +56447,7 @@
    "description": "Zie foto’s voor conditie. Getest",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-03T17:17:56Z",
    "price_history": [
@@ -56845,7 +56487,7 @@
    "description": "Seagate Barracuda ST8000DM004 - 8TB [HDD-1398]\n\nGebruikt, maar nog in orde.\nOp rare biedingen wordt niet gereageerd.\nDe kenner weet wat ze nog waard zijn\n\nnog 2 stuks aanwezig, prijs per stuk",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-03T17:17:56Z",
    "price_history": [
@@ -56877,7 +56519,7 @@
    "posted": "3 dec 26",
    "price": 180.0,
    "price_type": "FIXED",
-   "reserved": false,
+   "reserved": true,
    "attrs": {
     "size": "10tb",
     "kind": "Intern",
@@ -56886,7 +56528,7 @@
    "description": "Western digital 10tb pc hdd hardeschijf\n\nVoorraad: 6\n\nPrijs is per stuk\n\nConditie:\nRefurbished/gebruikt\n\nBetaling:\nBetaling uitsluitend voorafgaand per bank of contant /pin bij afhalen.\nWordt met factuur geleverd.\n\nVerzending:\nProducten worden verzonden van maandag tot vrijdag. Per brievenbuspost of pakketpost binnen 24uur na ontvangst van betaling. Track&trace nummer bij pakketpost op aanvraag beschikbaar.\nAfhalen mogelijk in overleg.\n\nGarantie:\nRuilen binnen 14 dagen, geld terug of vervangend product.\nretourverzendkosten k.k.\n\n(Bekijk ook onze andere advertenties)",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-03T17:17:56Z",
    "price_history": [
@@ -56956,7 +56598,7 @@
    "seller": "Crossline Systems",
    "source": "marktplaats",
    "posted": "3 dec 26",
-   "price": 335.0,
+   "price": 320.0,
    "price_type": "MIN_BID",
    "reserved": false,
    "attrs": {
@@ -56968,26 +56610,30 @@
    "description": "Ruime externe opslagoplossing van Seagate met maar liefst 12TB opslagcapaciteit. Ideaal voor het opslaan van grote bestanden, foto’s, video’s, back-ups en andere data.\n\n⚙️ Specificaties:\n\n Merk: Seagate Model: Expansion Desktop Drive Opslagcapaciteit: 12TB Type: Externe HDD Aansluiting: USB Voeding: Externe voedingsadapter Gebruik: Desktopopslag en back-ups \n✨ Extra:\n\n Maar liefst 12TB opslagruimte Eenvoudig aan te sluiten via USB Geschikt voor grote bestanden en back-ups Ideaal als extra opslag voor pc of laptop \n💶 Prijs: 335€\n\n📦 Ophalen of verzenden mogelijk.\n\n📩 Interesse? Stuur gerust een bericht!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-03T17:17:56Z",
    "price_history": [
     [
      "2026-12-03T17:17:56Z",
      335.0
+    ],
+    [
+     "2026-12-11T05:52:11Z",
+     320.0
     ]
    ],
-   "price_drop": false,
+   "price_drop": true,
    "brand": "Seagate",
    "type": null,
    "size_tb": 12.0,
    "qty": 1,
    "sold_separately": false,
    "per_piece": null,
-   "price_each": 335.0,
-   "price_total": 335.0,
-   "price_per_tb": 27.92,
-   "metric": 27.92,
+   "price_each": 320.0,
+   "price_total": 320.0,
+   "price_per_tb": 26.67,
+   "metric": 26.67,
    "deal": false
   },
   "mp-m2473053443": {
@@ -57372,7 +57018,7 @@
    "description": "Getest en gewiped.\n\nZie foto's voor SMART-gegevens.\n\nSpecificaties:\n\n• 20TB\n• SATA\n• 7200 RPM\n• 3.5 inch\n\nGetest, gewiped en volledig werkend\n\nOf kom langs in onze winkel voor meerdere scherpe aanbiedingen.\n\nMOG ICT B.V.\nBoven Oosterdiep 123\n9641 JP Veendam\n0598 – 63 53 61\n\nOpeningstijden:\nMaandag 09:00-18:00\nDinsdag 09:00-18:00\nWoensdag 09:00-18:00\nDonderdag 09:00-18:00\nVrijdag 09:00-18:00\nZaterdag 09:00-17:00\nZondag gesloten",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-03T17:17:56Z",
    "price_history": [
@@ -57448,7 +57094,7 @@
    "description": "Seagate IronWolf 4TB NAS harde schijf, ST4000VN008, 3,5 inch SATA 6Gb/s, 5900 rpm, CMR (geen SMR), productiedatum juni 2020.\n\nIk heb er 3 beschikbaar, de prijs is per schijf.\n\nEx-NAS schijven met ongeveer 48.600 draaiuren (24/7 gebruik) en volledig gezond: 0 herplaatste, 0 wachtende en 0 onherstelbare sectoren, 0 interfacefouten, SMART geslaagd. CrystalDiskInfo-screenshot van elke schijf staat in de foto's.\n\nGewist en klaar voor gebruik. Goed voor een NAS, back-up of Plex-server.\n\nOphalen in Pelt of verzenden.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-04T09:40:57Z",
    "price_history": [
@@ -57815,7 +57461,7 @@
    "description": "Te koop aangeboden: een gebruikte Seagate BarraCuda Pro 10TB interne harde schijf (model ST10000DM0004). Ideaal voor desktop pc's of servers met veel opslagbehoefte voor grote bestanden, media en back-ups. Het betreft een schijf met een rotatiesnelheid van 7200 RPM en een SATA-aansluiting.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-04T09:40:57Z",
    "price_history": [
@@ -57856,7 +57502,7 @@
    "description": "Western digital purple 10tb sata harde schijf wd102purz-85bxpy0 enterprise hard drive geschikt voor nas, nvr, ai server, etc. Nieuw en ongebruikt. €330 per stuk",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-04T09:40:57Z",
    "price_history": [
@@ -58381,7 +58027,7 @@
    "description": "Titel: Seagate BarraCuda Pro 10TB – 7200 RPM, CMR (2 stuks)\nSeagate BarraCuda Pro 10TB (ST10000DM0004), extern, USB. 7200 RPM, CMR (geen SMR), 256 MB cache. Geschikt voor PC, back-up of NAS.\n\n SMART extended test geslaagd 0 slechte sectoren, 0 oncorrigeerbare fouten ~23.000 tot 24.000 draaiuren Wel schokken geregistreerd in het verleden (geen actuele fouten) Alle data gewist Inbegrepen: met behuizing, voeding en kabel \n€140 per stuk. 2 stuks beschikbaar. Alleen ophalen, in de buurt van de Bunkertoren (Eindhoven).",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-04T20:50:43Z",
    "price_history": [
@@ -58904,7 +58550,7 @@
    "description": "Seagte BarraCudda 8TB\nST8000DM004\n\nMeerdere van op voorraad.\n\nZie foto's voor SMART-gegevens.\n\nSpecificaties:\n\n• 8TB\n• SATA\n• 7200 RPM\n• 3.5 inch\n\nGetest, gewiped en volledig werkend\n\nOf kom langs in onze winkel voor meerdere scherpe aanbiedingen.\n\nMOG ICT B.V.\nBoven Oosterdiep 123\n9641 JP Veendam\n0598 – 63 53 61\n\nOpeningstijden:\nMaandag 09:00-18:00\nDinsdag 09:00-18:00\nWoensdag 09:00-18:00\nDonderdag 09:00-18:00\nVrijdag 09:00-18:00\nZaterdag 09:00-17:00\nZondag gesloten",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-05T11:57:13Z",
    "price_history": [
@@ -59311,7 +58957,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-05T20:29:07Z",
    "price_history": [
     [
@@ -59330,7 +58976,7 @@
    "price_total": 579.0,
    "price_per_tb": 6.03,
    "metric": 6.03,
-   "deal": true
+   "deal": false
   },
   "mp-m2473868056": {
    "title": "WD Ultrastar DC HC550 (SATA) (SE), 16TB",
@@ -59472,7 +59118,7 @@
    "description": "TOSHIBA MG07ACA14TE 14TB HDD 7920A09VF94G.\n\n- 14TB\n- Serial ATA\n- +12V 0.75A\n- +5V 0.70A\n- Firmware 0101\n\nHarddisk / SSD notes:\n- SMART overall-health self-assessment test result: PASSED\n- Reallocated_Event_Count: 3\n- Current_Pending_Sector: 8\n- Reallocated_Sector_Ct: 24\n- Power_On_Hours: 59812\n- Full SMART records are available on request.\n- The drive has been securely cryptographically wiped and is fully empty,\nwith no partitioning.\n\nMomenteel 1 stuks op voorraad, prijs is per stuk.\n\nOphalen of verzenden. Verzendkosten zijn niet bij prijs inbegrepen en kunnen bij de aankoop worden betaald.\n\nVoor vragen kunt u altijd een bericht sturen via marktplaats of bellen via het aangegeven telefoonnummer.\n\n⭐️⭐️⭐️⭐️⭐️ 315+ 5-sterren beoordelingen\n📦 Opsturen via PostNL\n🏠 Ophalen in Weesp\n💳 Betalen kan contant, via een betaalverzoek of een iDeal verzoek\n🛡 Betrouwbare verkoper, al 20+ jaar actief!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-06T02:20:47Z",
    "price_history": [
@@ -59515,7 +59161,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-06T11:53:29Z",
    "price_history": [
     [
@@ -59555,7 +59201,7 @@
    "description": "Western Digital HDD van 12TB in prima staat.\n\nCapactiteit: 12TBMerk: Western Digital O.E.M./WhitelableType: WD120EDAZFormfactor: 3.5 inchAansluiting: SATA 600Snelheid: 5400 rpmFabricage datum: jan 2021\n\nVerzenden: ophalen of per aangetekend verzenden a €11,-\nBetaling: via Marktplaats, Tikkie of bank",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-06T11:53:29Z",
    "price_history": [],
@@ -59591,7 +59237,7 @@
    "description": "Western Digital HDD van 12TB in prima staat.\n\nCapactiteit: 12TBMerk: Western Digital O.E.M./WhitelableType: WD120EDAZFormfactor: 3.5 inchAansluiting: SATA 600Snelheid: 5400 rpmFabricage datum: nov 2019\n\n\nVerzenden: ophalen of per aangetekend verzenden a €11,-\nBetaling: via Marktplaats, Tikkie of bank.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-06T11:53:29Z",
    "price_history": [],
@@ -60216,7 +59862,7 @@
    "city": "Oss",
    "seller": "Vincent",
    "source": "marktplaats",
-   "posted": "Eergisteren",
+   "posted": "8 dec 26",
    "price": 90.0,
    "price_type": "FIXED",
    "reserved": false,
@@ -60228,7 +59874,7 @@
    "description": "Toshiba Performance X300 4TB hard disk - 2 stuks beschikbaar\n\nSMART-status GOED (zie afb.)\nBedrijfsuren: 9935 resp. 10255 uren.\n\nPrijs per stuk: € 90,00\nIn één koop (2 stuks): € 170,00\n\nDe Toshiba X300 - Performance Hard Drive 4TB is een interne harde schijf die geschikt is voor intensief gebruik.\nDe harde schijf biedt verbluffende prestaties met een betrouwbare en ruime opslagcapaciteit van 4 TB.\n\nOpslagcapaciteit: 4TB\nCachegeheugen: 128MB\nRotatiesnelheid: 7200rpm\nType harde schijf: 3.5 inch harde schijf\nHarddisk -interface: SATA3\nCommand Queuing: Native Command Queuing\nRead Seek Time: 4,17ms",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
@@ -60311,7 +59957,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
     [
@@ -60330,7 +59976,7 @@
    "price_total": 339.0,
    "price_per_tb": 10.6,
    "metric": 10.6,
-   "deal": true
+   "deal": false
   },
   "mp-m2474684019": {
    "title": "Seagate HDD NAS 3.5″ 4TB ST4000VN006 IronWolf",
@@ -60352,7 +59998,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
     [
@@ -60392,7 +60038,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
     [
@@ -60431,7 +60077,7 @@
    "description": "Seagate Ironwolf Pro 4tb nas schijf. Nieuw (0 uur gedraaid)\n\nIn open seal - hebben als reserve schijven gelegen.\n\nSchijven zijn geschikt voor een nas server van Synology. Ook geschikt voor Qnap of in een desktop pc. Deze schijven van Seagate zijn speciaal gemaakt om 24/7 te draaien.\n\nTypenr: ST4000NE001 (1 stuks beschikbaar)\n\nSpecificaties:\n\nAansluiting: Sata\nToeren: 7200rpm\nCache: 256mb\nRead/write: 214mb/s\n\nOp te halen of te verzenden. Schijven zullen worden verzonden in degelijke verpakking met voldoende beschermingsmateriaal.\n\nKijk ook bij mijn andere advertenties voor meerdere harde schijven en nas systemen.\n\nStuur een bericht voor meer info.\n\nEtten-Leur - Roosendaal - Breda - Harde schijf - HDD - Western Digital - Seagate - 4tb - WD Green - WDred - nas schijf - nas hdd - server - Synology - Qnap - Server - nas",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
@@ -60552,7 +60198,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
     [
@@ -60636,7 +60282,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
     [
@@ -60658,16 +60304,16 @@
    "deal": false
   },
   "mp-m2474666312": {
-   "title": "8TB-12TB-14TB-16TB SATA HDD 100% OK",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2474666312-8tb-12tb-14tb-16tb-sata-hdd-100-ok",
-   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ed36265a-552d-45a9-98a4-56624e9ea135?rule=ecg_mp_eps$_82.jpg",
+   "title": "12TB en 14TB SATA HDD 100% OK",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2474666312-12tb-en-14tb-sata-hdd-100-ok",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e4e07db4-4f60-4e25-99ce-e2d7fa3010de?rule=ecg_mp_eps$_82.jpg",
    "city": "Aarschot",
    "seller": "Kuma",
    "source": "marktplaats",
-   "posted": "Vandaag",
+   "posted": "Gisteren",
    "price": null,
    "price_type": "SEE_DESCRIPTION",
-   "reserved": true,
+   "reserved": false,
    "attrs": {
     "brand": "Seagate",
     "kind": "Intern",
@@ -60676,14 +60322,14 @@
    "description": "Aangeboden:\n\n4x Seagate Exos X16 16TB 300€/stuk\n\n14x Seagate Exos X16 14TB 280€/stuk\n\n2X Seagate Exos X16 12TB 260€/stuk\n\n1x Seagate Ironwolf pro NAS 12TB 240€/stuk\n\n7x WD 120EDAZ 12TB 240€/stuk\n\n1X Exos 7E8 8TB 100€/stuk\n\n1X Exos Barracuda 8TB 100€/stuk\n\nAllemaal getest Crystal disk 100% no errors\n\nAllemaal draaiuren tussen 18k-22k\n\n10 Exos X16 14TB hebben tussen 28-32k draaiuren\n\nPrijs per stuk staat erbij.\n\nOphaling-verzending-levering NL mogelijk\n\nTesten kan altijd ter plaatse\n\nTake all : 7000€ enkel afhaling of levering",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [],
    "price_drop": false,
    "brand": "WD",
    "type": "IronWolf Pro",
-   "size_tb": 16.0,
+   "size_tb": 14.0,
    "qty": 1,
    "sold_separately": false,
    "per_piece": null,
@@ -60714,7 +60360,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
     [
@@ -60754,7 +60400,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
     [
@@ -60773,7 +60419,7 @@
    "price_total": 399.0,
    "price_per_tb": 6.24,
    "metric": 6.24,
-   "deal": true
+   "deal": false
   },
   "mp-m2474590937": {
    "title": "Seagate Barracuda Pro 8tb NAS HDD (CMR - Nieuw)",
@@ -60794,7 +60440,7 @@
    "description": "Op zoek naar een grote, snelle en betrouwbare harde schijf? Deze Seagate BarraCuda Pro 8TB biedt maar liefst 8TB opslagruimte en draait op 7200 RPM . Dankzij de CMR-technologie is deze schijf geschikt voor intensiever gebruik en grote hoeveelheden data.\nIdeaal voor:\n\n\n 💾 Grote foto- en videocollecties 🎬 Plex en mediabibliotheken 🖥️ Desktop en workstation 🔄 Back-ups 📦 Grote dataopslag 🗄️ NAS-systemen \n\nSpecificaties\n\n\n Merk: Seagate Serie: BarraCuda Pro Model: ST8000DM0004 Capaciteit: 8TB Formaat: 3,5 inch Snelheid: 7200 RPM Cache: 256MB Interface: SATA 6Gb/s Opname: CMR Max. leessnelheid: tot ca. 220 MB/s Workload rating: 300TB per jaar \n\nEen mooie keuze wanneer je veel opslagcapaciteit én goede prestaties zoekt.\n\nGarantie: 2 maanden\n\nDit is een marge product (0% BTW)\n\nOp te halen of te verzenden. Pakket zal worden verzonden in een degelijke verpakking met voldoende beschermingsmateriaal.\n\n🏆 Betrouwbaar - meer dan 1000 positieve beoordelingen\n☎️ Contact via berichten of telefonisch - whats app\n💰 Betalingen via een betaalverzoek - Payconiq - iDeal - PayPal\n🗒️ (BTW) factuur op naam mogelijk\n📦 Verzenden via PostNL (8 euro inclusief track en trace)\n🙈 Neem ook een kijkje bij de andere advertenties",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
@@ -60833,7 +60479,7 @@
    "description": "Te koop aangeboden: een complete en zo goed als nieuwe Ugreen DH2300 NAS-behuizing, geleverd inclusief een krachtige Western Digital Red Plus 8TB NAS harde schijf. Ideaal voor het veilig opslaan, beheren en streamen van al je bestanden, foto's en media in je eigen netwerk. De NAS is snel, betrouwbaar en stil in gebruik. De WD Red Plus schijf van 8TB biedt enorm veel opslagcapaciteit en is speciaal ontworpen voor 24/7 NAS-omgevingen. Werkt uitstekend en is direct klaar voor gebruik. Ongeveer 2500uur.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [],
@@ -60868,7 +60514,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
     [
@@ -60897,22 +60543,26 @@
    "seller": "Mohamed Kiwedi",
    "source": "marktplaats",
    "posted": "7 dec 26",
-   "price": 250.0,
+   "price": 300.0,
    "price_type": "MIN_BID",
-   "reserved": true,
+   "reserved": false,
    "attrs": {
     "condition": "Zo goed als nieuw"
    },
-   "description": "12tb 5gb/m verzenden op eigen risico",
+   "description": "12tb 5gb/s 100% nog, niet gebruikt verzenden op eigen risico",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
     [
      "2026-12-08T04:23:39Z",
      250.0
+    ],
+    [
+     "2026-12-11T05:52:11Z",
+     300.0
     ]
    ],
    "price_drop": false,
@@ -60922,10 +60572,10 @@
    "qty": 1,
    "sold_separately": false,
    "per_piece": null,
-   "price_each": 250.0,
-   "price_total": 250.0,
-   "price_per_tb": 20.83,
-   "metric": 20.83,
+   "price_each": 300.0,
+   "price_total": 300.0,
+   "price_per_tb": 25.0,
+   "metric": 25.0,
    "deal": false
   },
   "mp-m2474611818": {
@@ -60946,7 +60596,7 @@
    "description": "Op zoek naar veel opslagcapaciteit en betrouwbare prestaties? Deze Toshiba Enterprise 12TB harde schijf is ontworpen voor professioneel gebruik in servers, NAS-systemen en datacenters.\n\nDe MG09-serie staat bekend om zijn professionele bouwkwaliteit en is geschikt voor intensief gebruik, ook in omgevingen waar opslag continu beschikbaar moet zijn.\n\n Specificaties: \n\nCapaciteit: 12TB\nModel: MG09ACA12TE\nFormaat: 3,5 inch\nInterface: SATA 6 Gb/s\nRotatiesnelheid: 7200 RPM\nCache: 512 MB\nOpnametechnologie: CMRHeliumgevulde behuizing\nGeschikt voor 24/7-gebruik\n\n Geschikt voor: \n\nSynology, QNAP en andere NAS-systemenServers en RAID-configuratiesBack-ups en centrale bestandsopslagGrote foto- en videocollectiesProfessionele opslagomgevingen\n\nEen uitstekende keuze voor wie op zoek is naar een krachtige Enterprise HDD met maar liefst 12TB opslagcapaciteit.\n\nDeze schijf is getest en in perfecte staat. 100% health zonder slechte of verplaatste sectoren. Draaiuren rond de 40k.\n\nGarantie: 2 maanden\n\nDit is een BTW product, getoonde prijs is inclusief BTW.\n\nOp te halen of te verzenden. Pakket zal worden verzonden in een degelijke verpakking met voldoende beschermingsmateriaal.\n\n🏆 Betrouwbaar - meer dan 1000 positieve beoordelingen\n☎️ Contact via berichten of telefonisch - whats app\n💰 Betalingen via een betaalverzoek - Payconiq - iDeal - PayPal\n🗒️ (BTW) factuur op naam mogelijk\n📦 Verzenden via PostNL (8 euro inclusief track en trace)\n🙈 Neem ook een kijkje bij de andere advertenties",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
@@ -61028,7 +60678,7 @@
    "description": "Te koop: 4x Toshiba MG09ACA18TE 18TB enterprise harde schijf, geschikt voor NAS, server of thuislab.\n\nDit zijn echte enterprise-schijven, gebouwd voor 24/7 gebruik. CMR-technologie (géén SMR), dus volledig compatibel met alle NAS-systemen zoals Synology en QNAP. Nieuwprijs ligt momenteel gemiddeld rond de €975.\n\n- 18TB CMR – geen SMR-problemen\n- 7.200 RPM | 512MB cache | SATA III\n- Helium-sealed voor lager stroomverbruik\n- Enterprise-kwaliteit: ontworpen voor 24/7 gebruik\n\nPrijs: €500 per stuk. Bieden mag.\n\nSmartInfo is beschikbaar op aanvraag. Schijven zijn allemaal zo rond de 28000 PowerOn Hours.\n\nVerzenddisclaimer:\nVerzending is mogelijk, maar uitsluitend op risico van de koper. De schijven worden zorgvuldig verpakt en werkend verzonden, maar ik kan geen aansprakelijkheid aanvaarden voor transportschade of problemen die na verzending ontstaan.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [],
@@ -61055,7 +60705,7 @@
    "posted": "7 dec 26",
    "price": 600.0,
    "price_type": "FIXED",
-   "reserved": false,
+   "reserved": true,
    "attrs": {
     "brand": "Seagate",
     "condition": "Nieuw"
@@ -61063,7 +60713,7 @@
    "description": "Seagate Exos 18tb Nas - server hdd. Nieuw (0 uur gedraaid - fabrieksgarantie verlopen)\n\nDeze Enterprise kwaliteit Seagate Exos (X18) schijven staan bekend om hun betrouwbaarheid in combinatie met een aantrekkelijke prijs.\n\nTypenr: Seagate Exos X18 18tb (meerdere stuks beschikbaar)\n\nAansluiting: Sata\nToeren: 7200rpm\nCache: 512MB\nRead/Write: 210mb/s\nMTBF: 1000000 uur\n\nGarantie: 2 maanden (fabrieksgarantie verlopen)\n\nDit is een BTW product. Getoonde prijs is inclusief 21% BTW.\n\nOp te halen of te verzenden. Schijven zullen worden verzonden in degelijke verpakking met voldoende beschermingsmateriaal.\n\n🏆 Betrouwbaar - meer dan 1000 positieve beoordelingen\n☎️ Contact via berichten of telefonisch - whats app\n💰 Betalingen via een betaalverzoek - Payconiq - iDeal - PayPal\n🗒️ (BTW) factuur op naam mogelijk\n📦 Verzenden via PostNL (11 euro inclusief track en trace)\n🙈 Neem ook een kijkje bij de andere advertenties",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T04:23:39Z",
    "price_history": [
@@ -61133,7 +60783,7 @@
    "city": "Heemskerk",
    "seller": "Milan",
    "source": "marktplaats",
-   "posted": "Eergisteren",
+   "posted": "8 dec 26",
    "price": 100.0,
    "price_type": "FIXED",
    "reserved": false,
@@ -61145,7 +60795,7 @@
    "description": "Te koop aangeboden: een betrouwbare Western Digital Purple 4TB interne harde schijf (model WD40PURZ). Deze HDD is speciaal ontworpen voor 24/7 bewakingssystemen (surveillance) en biedt uitstekende prestaties en duurzaamheid voor continue videoregistratie. De schijf verkeert in gebruikte maar goede staat en is volledig operationeel. Ideaal voor NAS, beveiligingscamera's of extra opslag in een desktop.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
@@ -61174,7 +60824,7 @@
    "city": "Etten-Leur",
    "seller": "Scherpenhuyzen",
    "source": "marktplaats",
-   "posted": "Eergisteren",
+   "posted": "8 dec 26",
    "price": 300.0,
    "price_type": "FIXED",
    "reserved": false,
@@ -61185,7 +60835,7 @@
    "description": "WD Red Pro harde schijf 10tb. Deze schijf is in perfecte conditie zonder slechte of verplaatste sectoren.\n\nGeschikt voor synology of qnap nas (en andere nas en server systemen). Kan ook in desktop pc worden gebruikt.\n\nTypenr: WD102KFBX\n\nAansluiting: Sata\nToeren: 7200 rpm\nCache:256 mb cache\n\nGarantie: 2 maanden\n\nDit is een marge product (0% BTW)\n\nOp te halen of te verzenden. Pakket zal worden verzonden in een degelijke verpakking met voldoende beschermingsmateriaal.\n\n🏆 Betrouwbaar - meer dan 1000 positieve beoordelingen\n☎️ Contact via berichten of telefonisch - whats app\n💰 Betalingen via een betaalverzoek - Payconiq - iDeal - PayPal\n🗒️ (BTW) factuur op naam mogelijk\n📦 Verzenden via PostNL (8 euro inclusief track en trace)\n🙈 Neem ook een kijkje bij de andere advertenties",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
@@ -61225,7 +60875,7 @@
    "description": "Te koop aangeboden: partij harde schijven en RAM opslag voor in je desktop of server. Het betreft een Mediamax harde schijf van 1.5TB (SATA, 5400 RPM, 64MB Cache, Refurbished) en een Western Digital WD40EURX GreenPower harde schijf van 4TB (SATA, gebruikt). Tevens diverse RAM opslag in verschillende grote van data, ideaal voor het uitbreiden van je opslag voor back-ups, media of bestanden. Alle schijven verkeren in goede staat.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T18:25:11Z",
    "price_history": [],
@@ -61249,7 +60899,7 @@
    "city": "Eibergen",
    "seller": "SNOEPJE",
    "source": "marktplaats",
-   "posted": "Eergisteren",
+   "posted": "8 dec 26",
    "price": 75.0,
    "price_type": "MIN_BID",
    "reserved": true,
@@ -61260,7 +60910,7 @@
    "description": "Te koop aangeboden: een betrouwbare Seagate Constellation ES.3 4TB enterprise harde schijf (model ST4000NM0033). Deze 3,5 inch enterprise-klasse schijf is ideaal voor gebruik in een NAS, server, homelab of als betrouwbare backupschijf. De schijf draait op 7200 RPM en beschikt over een SATA 6 Gb/s aansluiting. Uitgebreid getest met CrystalDiskInfo en de status is uitstekend Goed: 0 opnieuw toegewezen sectoren, 0 pending sectoren, 0 fouten en 0 CRC-fouten. De schijf heeft slechts 6 keer ingeschakeld gestaan.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T18:25:11Z",
    "price_history": [
@@ -61301,7 +60951,7 @@
    "description": "This was bought on Megekko on April 2026 and has been lightly used on my desktop ever since. The total uptime and power counts can be seen together with all error rates in the SMART screenshot attached \n\n The HDD works perfectly fine, but the reason for selling is its simply a bit too loud to be used on my personal desktop right by my side. I wasn't aware these high-capacity 7200RPM HDDs are supposed to be this loud, so please be aware to not make the same mistake. It should be totally fine for people using it on a tucked-away NAS/PC.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-08T18:25:11Z",
    "price_history": [
@@ -61452,7 +61102,7 @@
    "city": "Almelo",
    "seller": "Frank",
    "source": "marktplaats",
-   "posted": "Eergisteren",
+   "posted": "8 dec 26",
    "price": 100.0,
    "price_type": "MIN_BID",
    "reserved": false,
@@ -61464,7 +61114,7 @@
    "description": "Te koop aangeboden: een betrouwbare Western Digital Purple 4TB (WD40PURZ) Surveillance harde schijf. Speciaal ontworpen voor 24/7 bewakingssystemen met AllFrame technologie. De schijf is in gebruikte staat maar verkeert technisch in uitstekende conditie, zoals te zien is op de CrystalDiskInfo en diagnostische screenshots (gezondheid 'Goed', 0 fouten). Perfect voor NAS, desktop of bewakingscamera's.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-09T05:44:45Z",
    "price_history": [
@@ -61535,7 +61185,7 @@
    "city": "Houten",
    "seller": "Olly",
    "source": "marktplaats",
-   "posted": "Eergisteren",
+   "posted": "8 dec 26",
    "price": null,
    "price_type": "SEE_DESCRIPTION",
    "reserved": false,
@@ -61546,7 +61196,7 @@
    "description": "Te koop aangeboden: een Western Digital Red Pro 10TB harde schijf (model WD102KFBX). Ideaal voor NAS-systemen\n\n1 x nieuw in de doos\nWestern Digital Red Pro 10 TB NAS-harde schijf WD102KFBX\n€375\n\nEn 4 stuks nieuw in verpakking!\n\nWestern Digital RED PRO 6 TB. HDD capaciteit: 6 TB, HDD rotatiesnelheid: 7200 RPM, Buffergrootte opslagstation: 256 MB, HDD omvang: 3.5\", Interface: SATA III\n\n€270 pst\n\nVragen stuur gerust een pb\n\nHet spoor",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-09T05:44:45Z",
    "price_history": [],
@@ -61570,7 +61220,7 @@
    "city": "Nieuwegein",
    "seller": "M.Wendt",
    "source": "marktplaats",
-   "posted": "Eergisteren",
+   "posted": "8 dec 26",
    "price": 250.0,
    "price_type": "FIXED",
    "reserved": true,
@@ -61582,7 +61232,7 @@
    "description": "Te koop aangeboden: een gloednieuwe Seagate Exos X18 16TB enterprise harde schijf (HDD). Dit is een betrouwbare en krachtige harde schijf met een enorme opslagcapaciteit van 16 terabyte, speciaal ontworpen voor intensief gebruik en servers. De conditie is nieuw zoals aangegeven. Voorzien van SATA aansluiting.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-09T05:44:45Z",
    "price_history": [
@@ -61693,7 +61343,7 @@
    "city": "Heerhugowaard",
    "seller": "H Aydin",
    "source": "marktplaats",
-   "posted": "Eergisteren",
+   "posted": "8 dec 26",
    "price": 479.0,
    "price_type": "MIN_BID",
    "reserved": false,
@@ -61703,7 +61353,7 @@
    "description": "Te koop aangeboden: Seagate Exos X18 18TB Enterprise HDD in goede staat.\n\nProfessionele harde schijf, ideaal voor een NAS, Synology, Unraid, server of grote dataopslag. Wegens wijziging van mijn opslagconfiguratie is deze schijf overbodig geworden.\n\nSpecificaties:\n- Merk: Seagate\n- Serie: Exos X18\n- Model: ST18000NM000J\n- Opslagcapaciteit: 18 TB\n- Rotatiesnelheid: 7200 RPM\n- Aansluiting: SATA 6 Gb/s\n- Bedrijfsuren: circa 8.300 uur\n- SMART-status: Goed\n- Geen opnieuw toegewezen, onstabiele of onherstelbare sectoren.\n\nDe harde schijf wordt vóór verkoop volledig gewist en leeg geleverd.\n\nSMART-gegevens zijn gecontroleerd met CrystalDiskInfo.\n\nVraagprijs: €479\n\nSerieuze biedingen zijn welkom. Ophalen of verzenden in overleg.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-09T05:44:45Z",
    "price_history": [
@@ -61773,7 +61423,7 @@
    "city": "Hengelo",
    "seller": "N.D.",
    "source": "marktplaats",
-   "posted": "Gisteren",
+   "posted": "Eergisteren",
    "price": null,
    "price_type": "FAST_BID",
    "reserved": false,
@@ -61785,7 +61435,7 @@
    "description": "Te koop aangeboden: een goed werkende Western Digital Red 4TB (WD40EFRX) 3,5-inch NAS harde schijf. De schijf komt uit mijn eigen NAS en is wegens een overstap naar andere schijven overbodig geworden.\n\nDeze schijf is uitgerust met NASware 2.0 en maakt gebruik van betrouwbare CMR-technologie (Conventional Magnetic Recording), waardoor hij zeer geschikt is voor 24/7 gebruik in een NAS, homelab of desktop-pc. Hij is volledig gewist en direct klaar voor gebruik.\n\nRecentelijk uitgelezen met CrystalDiskInfo en verkeert in goede gezondheid (status: Goed, 0 opnieuw toegewezen of onherstelbare sectoren).\n\nSpecificaties & status:\n• Merk & Model: Western Digital Red – WD40EFRX-68WT0N0\n• Capaciteit: 4 TB (4.000 GB)\n• Formaat: 3,5 inch\n• Interface: SATA / 600 (6 Gb/s)\n• Snelheid & Cache: 5400 RPM / 64 MB cache\n• Productiedatum: 28 juni 2014\n• SMART-status: Goed (zie foto van CrystalDiskInfo)\n• Bedrijfsuren: 73.746 uur (slechts 117 keer opgestart; typisch continu NAS-gebruik)\n\nBij vragen of interesse stuur gerust een berichtje!",
    "detail": 2,
    "highest_bid": 50.0,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-09T20:57:51Z",
    "price_history": [],
@@ -61891,7 +61541,7 @@
    "city": "Tegelen",
    "seller": "Schijf direct",
    "source": "marktplaats",
-   "posted": "Gisteren",
+   "posted": "Eergisteren",
    "price": 229.0,
    "price_type": "FIXED",
    "reserved": false,
@@ -61903,7 +61553,7 @@
    "description": "Nieuw in ongeopende doos, nooit gebruikt. Ideaal als extra opslag of back-up.\nSpecificaties\n\n Capaciteit: 4 TB Type: externe HDD (2,5\", portable) Aansluiting: USB 3.2 Gen 1 (USB-A) — Superspeed, 5 Gbps Compatibel met: Windows (plug & play), macOS (eenmalig formatteren) Formaat: compact en licht, geen eigen stroomadapter nodig Kleur: zwart \nWaarom deze schijf De Basics is de no-nonsense lijn van Toshiba: schijf aansluiten en hij werkt, zonder software of installatie. 4 TB is ruim genoeg voor een volledige systeemback-up plus je foto's, video's en documenten er nog bij.\nConditie Nieuw, doos is nog geseald. Factuur aanwezig, dus garantie via Toshiba loopt nog.\nPrijs € 229— vaste prijs\nAfhandeling\n\n Ophalen mogelijk in Tegelen— contant of Tikkie bij ophalen Verzenden mogelijk via PostNL Verzending met track & trace; ik verpak hem zorgvuldig",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-09T20:57:51Z",
    "price_history": [
@@ -61932,7 +61582,7 @@
    "city": "Drunen",
    "seller": "van Hulten",
    "source": "marktplaats",
-   "posted": "Gisteren",
+   "posted": "Eergisteren",
    "price": null,
    "price_type": "FAST_BID",
    "reserved": false,
@@ -61943,7 +61593,7 @@
    "description": "Te koop aangeboden: twee WD Red 4TB NAS harde schijven (model WD40EFRX). Deze betrouwbare schijven zijn speciaal ontworpen voor NAS-systemen en bieden elk 4TB aan opslagruimte met een 64MB cache en SATA-aansluiting. Ze zijn gebruikt maar verkeren in goede en werkende staat. Ideaal voor het uitbreiden van uw netwerkopslag. Bieden en verkoop per 2. Alleen ophalen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-09T20:57:51Z",
    "price_history": [],
@@ -62009,7 +61659,7 @@
    "city": "Drunen",
    "seller": "van Hulten",
    "source": "marktplaats",
-   "posted": "Gisteren",
+   "posted": "Eergisteren",
    "price": null,
    "price_type": "FAST_BID",
    "reserved": false,
@@ -62020,7 +61670,7 @@
    "description": "Te koop aangeboden: een betrouwbare Western Digital WD Purple 6TB surveillance harde schijf (model WD60PURZ). Deze HDD is speciaal ontworpen voor 24/7 bewakingssystemen en NVR's, met ondersteuning voor maximaal 64 HD-camera's en AllFrame 4K-technologie. De schijf verkeert in goede staat en is ideaal voor NAS, desktop of beveiligingssystemen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-09T20:57:51Z",
    "price_history": [],
@@ -62248,7 +61898,7 @@
    "city": "'s-Gravenhage",
    "seller": "Aragonz",
    "source": "marktplaats",
-   "posted": "Vandaag",
+   "posted": "Eergisteren",
    "price": 600.0,
    "price_type": "FIXED",
    "reserved": true,
@@ -62259,8 +61909,8 @@
    "description": "Te koop aangeboden: een gloednieuwe Seagate Exos X24 24TB enterprise harde schijf (model ST24000NM002H). Deze krachtige HDD zit nog volledig in de originele antistatische verzegelde verpakking en is nooit gebruikt. Ideaal voor NAS-systemen, servers of zware enterprise-omgevingen waar maximale betrouwbaarheid en enorme opslagcapaciteit vereist zijn. Betreft een interne 3.5 inch harde schijf met SATA-aansluiting.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-09T20:57:51Z",
-   "active": false,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
    "first_seen": "2026-12-09T20:57:51Z",
    "price_history": [
     [
@@ -62288,10 +61938,10 @@
    "city": "Tegelen",
    "seller": "Schijf direct",
    "source": "marktplaats",
-   "posted": "Gisteren",
+   "posted": "Eergisteren",
    "price": 160.0,
    "price_type": "FIXED",
-   "reserved": false,
+   "reserved": true,
    "attrs": {
     "brand": "Western Digital",
     "kind": "Intern",
@@ -62300,7 +61950,7 @@
    "description": "Een 4TB NAS-schijf met CMR-opnametechniek, volledig getest en klaar voor gebruik. Ideaal als uitbreiding van je NAS of als vervanging van een bestaande schijf.\nWaarom deze schijf?\n\nCMR in plaats van SMR — precies wat je wilt in RAID en NAS0 draaiuren volgens de teller, geen bad sectors, geen foutmeldingenGerecertificeerd en volledig getest, stevig verpakt12 maanden garantie\n\nSpecificaties\nCapaciteit\n4TB (4000 GB)\nModel\nWD40EFPX (WD Red Plus)\nFormaat\n3,5 inch\nInterface\nSATA III (6 Gb/s)\nToerental\n5400 rpm\nCache\n256 MB\nOpnametechniek\nCMR — geen SMR\nDoorvoersnelheid\ntot ca. 180–185 MB/s\nWerkbelasting\ntot 180 TB per jaar\nMTBF\n1.000.000 uur\nInzet\nMulti-bay NAS, 24/7 gebruik\nZo werkt het\n\nVerzenden of ophalen, in overlegBetaling via betaalverzoek of bankoverschrijvingVaste prijs — geen onderhandeling, wel zekerheid\n\nVragen? Stuur gerust een bericht. Reageer snel, want alleen deze week — op = op.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
@@ -62342,7 +61992,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
     [
@@ -62383,7 +62033,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
     [
@@ -62425,7 +62075,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
     [
@@ -62453,7 +62103,7 @@
    "city": "Ede",
    "seller": "LdeJ",
    "source": "marktplaats",
-   "posted": "Vandaag",
+   "posted": "Gisteren",
    "price": 180.0,
    "price_type": "MIN_BID",
    "reserved": false,
@@ -62465,7 +62115,7 @@
    "description": "Seagate Archive V2 ST8000AS0002 8TB \n\n 2 beschikbaar. \nZie foto's voor SMART-gegevens.\n\nSchijven zijn weinig gebruikt en in goede werkende staat.\n\nIk zie graag uw realistische bod en/of reactie tegemoet.\nEn dan aangeven in welke schijf(ven) u interesse heeft.\n\nEventueel kan ik de schijven voor rekening en risico van de koper verzenden met PostNL.\n\n Met vriendelijke groet, \n\n Lisander de Jong \n Ede",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
@@ -62494,10 +62144,10 @@
    "city": "Ede",
    "seller": "LdeJ",
    "source": "marktplaats",
-   "posted": "Vandaag",
+   "posted": "Gisteren",
    "price": 180.0,
    "price_type": "MIN_BID",
-   "reserved": false,
+   "reserved": true,
    "attrs": {
     "size": "8000GB",
     "kind": "Intern",
@@ -62506,7 +62156,7 @@
    "description": "Seagte BarraCuda ST8000DM004 8TB \n\n 2 beschikbaar. \nZie foto's voor SMART-gegevens.\n\nSchijven zijn weinig gebruikt en in goede werkende staat.\n\nIk zie graag uw realistische bod en/of reactie tegemoet.\nEn dan aangeven in welke schijf(ven) u interesse heeft.\n\nEventueel kan ik de schijven voor rekening en risico van de koper verzenden met PostNL.\n\n Met vriendelijke groet, \n\n Lisander de Jong \n Ede",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
@@ -62535,7 +62185,7 @@
    "city": "Ede",
    "seller": "LdeJ",
    "source": "marktplaats",
-   "posted": "Gisteren",
+   "posted": "Eergisteren",
    "price": 180.0,
    "price_type": "MIN_BID",
    "reserved": false,
@@ -62547,7 +62197,7 @@
    "description": "Seagate BarraCuda en Archive HDDs 8TB \n\n Seagte BarraCuda 8TB \n ST8000DM004 \n\n 2 beschikbaar. \nZie foto's voor SMART-gegevens.\n\nSchijven zijn in goede werkende staat.\n\n Seagate Archive HDD V2 8TB \n ST8000AS0002 \n\n 2 beschikbaar. \nZie foto's voor SMART-gegevens.\n\nSchijven zijn in goede werkende staat.\n\nIk zie graag uw realistische bod en/of reactie tegemoet.\nEn dan aangeven in welke schijf(ven) u interesse heeft.\n\nEventueel kan ik de schijven voor rekening en risico van de koper verzenden met PostNL.\n\n Met vriendelijke groet, \n\n Lisander de Jong \n Ede",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
@@ -62576,7 +62226,7 @@
    "city": "Kaatsheuvel",
    "seller": "Rr",
    "source": "marktplaats",
-   "posted": "Gisteren",
+   "posted": "Eergisteren",
    "price": 250.0,
    "price_type": "MIN_BID",
    "reserved": false,
@@ -62588,7 +62238,7 @@
    "description": "Te koop aangeboden: een betrouwbare Western Digital Ultrastar DC HC520 harde schijf met een enorme opslagcapaciteit van 12TB. De schijf verkeert in goede staat met een gezondheid van 97%. Perfect voor NAS, servers of intensieve dataopslag. Alleen ophalen mogelijk. Bekijk ook mijn andere advertenties voor meer computeronderdelen!\n\nbij ophalen werkend te zien",
    "detail": 2,
    "highest_bid": 150.0,
-   "last_seen": "2026-12-10T09:36:43Z",
+   "last_seen": "2026-12-11T05:52:11Z",
    "active": true,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
@@ -62630,7 +62280,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
     [
@@ -62671,7 +62321,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
     [
@@ -62712,7 +62362,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-10T09:36:43Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
     [
@@ -62731,6 +62381,932 @@
    "price_total": 575.0,
    "price_per_tb": 28.75,
    "metric": 28.75,
+   "deal": false
+  },
+  "mp-m2475723208": {
+   "title": "Seagate Nas 4tb 3X",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475723208-seagate-nas-4tb-3x",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/17ae33b5-0880-4d8d-bca5-b2563f63ccce?rule=ecg_mp_eps$_82.jpg",
+   "city": "Buitenpost",
+   "seller": "jielt",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 300.0,
+   "price_type": "MIN_BID",
+   "reserved": true,
+   "attrs": {
+    "kind": "Intern",
+    "condition": "Gebruikt"
+   },
+   "description": "2 de zelfde modellen 1 ander model\n\nMoeten in 1 koop weg\n\nOphalen of Verzenden",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     300.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Seagate",
+   "type": null,
+   "size_tb": 4.0,
+   "qty": 3,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 100.0,
+   "price_total": 300.0,
+   "price_per_tb": 25.0,
+   "metric": 25.0,
+   "deal": false
+  },
+  "mp-m2475717944": {
+   "title": "WD Red - 4TB",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475717944-wd-red-4tb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4ba20bb4-dd69-442e-ab2b-10a8892e6349?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 160.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Western Digital",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Een 4TB NAS-schijf met CMR-opnametechniek, volledig getest en klaar voor gebruik. Ideaal als uitbreiding van je NAS of als vervanging van een bestaande schijf.\nWaarom deze schijf?\n\nCMR in plaats van SMR — precies wat je wilt in RAID en NAS0 draaiuren volgens de teller, geen bad sectors, geen foutmeldingenGerecertificeerd en volledig getest, stevig verpakt12 maanden garantie\n\nSpecificaties\nCapaciteit\n4TB (4000 GB)\nModel\nWD40EFPX (WD Red Plus)\nFormaat\n3,5 inch\nInterface\nSATA III (6 Gb/s)\nToerental\n5400 rpm\nCache\n256 MB\nOpnametechniek\nCMR — geen SMR\nDoorvoersnelheid\ntot ca. 180–185 MB/s\nWerkbelasting\ntot 180 TB per jaar\nMTBF\n1.000.000 uur\nInzet\nMulti-bay NAS, 24/7 gebruik\nZo werkt het\n\nVerzenden of ophalen, in overlegBetaling via betaalverzoek of bankoverschrijvingVaste prijs — geen onderhandeling, wel zekerheid\n\nVragen? Stuur gerust een bericht. Reageer snel, want alleen deze week — op = op.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     160.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Red (WD40EFPX)",
+   "size_tb": 4.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 160.0,
+   "price_total": 160.0,
+   "price_per_tb": 40.0,
+   "metric": 40.0,
+   "deal": false
+  },
+  "mp-m2475713457": {
+   "title": "WESTERN DIGITAL WD40EFZZ 4 TB HDD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475713457-western-digital-wd40efzz-4-tb-hdd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ea3b5570-b119-4328-9f4d-6f5649baed6d?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 160.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Western Digital",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Te koop: Western Digital WD40EFZZ — 4 TB harde schijf uit de WD Red Plus-serie, gericht op NAS- en 24/7-gebruik.\nDe schijf is gerecertificeerd (door de fabrikant/leverancier) en heeft 0 draaiuren op de teller. Getest en werkend, geen bad sectors.\nSpecificaties\n\nModel: WD40EFZZ (WD Red Plus)Capaciteit: 4 TBFormaat: 3,5 inch SATAInterface: SATA 6 Gb/sRotatiesnelheid: 5400 rpm (IntelliPower)Cache: 256 MBTechnologie: CMR\n\nStaat: gerecertificeerd, 0 draaiuren. Uiterlijk en werking als nieuw.\nPrijs: €160,00 (nieuwprijs richtprijs rond de 239)\nLevering: ophalen mogelijk, verzenden via PostNL kan in overleg (kosten voor koper). Goed verpakt.\n\nGarantie: 14 dagen niet-goed-geld-terug",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     160.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Red Plus (WD40EFZZ)",
+   "size_tb": 4.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 160.0,
+   "price_total": 160.0,
+   "price_per_tb": 40.0,
+   "metric": 40.0,
+   "deal": false
+  },
+  "mp-m2475709981": {
+   "title": "WD Red Plus WD40EFZX 4TB",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475709981-wd-red-plus-wd40efzx-4tb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/342c8e63-0d2a-4f82-b10d-e78f86b373df?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 160.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Western Digital",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Nieuw in ongeopende seal, nooit gebruikt. Dit is de NAS-schijf, niet de gewone desktopvariant — gebouwd om 24/7 te draaien in een NAS of RAID-opstelling.\nSpecificaties\n\nCapaciteit: 4 TBType: interne HDD, 3,5\", SATA 6 Gb/sRotatiesnelheid: 5400 rpm (WD noemt dit \"IntelliPower\")Cache: 128 MBWerkbelasting: 180 TB per jaarOpgegeven levensduur: 1 miljoen uur MTBFTrillingstolerantie: geschikt voor multi-bay NAS, ondersteunt RAIDCompatibel met: Synology, QNAP, TerraMaster, ZFS/Unraid, Windows en Linuxgeresertifeid komen uit nieuwe servers/pc externe behuizing\n\nWaarom deze schijf De Red Plus is de CMR-lijn van WD — geen SMR, dus geen verrassingen bij het herbouwen van een RAID-array. Dat is precies waarom NAS-gebruikers specifiek naar dit typenummer zoeken; de goedkopere schijven vallen bij een rebuild door de mand.\nConditie Nieuw, doos is nog geseald. Factuur aanwezig, dus garantie loopt nog — WD geeft doorgaans 3 jaar op de Red Plus.\nPrijs € 160 2 stuks op voorraad\n\nOphalen mogelijk in Tegelen— contant of Tikkie bij ophalenVerzenden mogelijk via PostNL, verzendkosten Verzending met track & trace; ik verpak hem schokbestendig, want een HDD per post is kwetsbaar",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     160.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Red Plus (WD40EFZX)",
+   "size_tb": 4.0,
+   "qty": 2,
+   "sold_separately": true,
+   "per_piece": "vermeld",
+   "price_each": 160.0,
+   "price_total": null,
+   "price_per_tb": 40.0,
+   "metric": 40.0,
+   "deal": false
+  },
+  "mp-m2475707155": {
+   "title": "Toshiba N300 interne harde schijf 4 TB",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475707155-toshiba-n300-interne-harde-schijf-4-tb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/757a0832-8d6a-4951-8e7c-0824899a0d53?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 339.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Toshiba",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Nieuwe, ongeopende Toshiba N300 4TB – 3,5 inch, SATA III 6 Gb/s. Speciaal gebouwd voor NAS-systemen.\nDe N300-serie is gemaakt voor NAS'en die 24/7 draaien met meerdere schijven in RAID. Hij heeft een hoge werkbelasting, trillingscompensatie en foutcorrectie zodat de prestaties stabiel blijven als er meerdere schijven naast hangen. Geschikt voor Synology, QNAP, TerraMaster, Asustor of een zelfbouw NAS. Voor mij overbodig geraakt, daarom gaat hij weg.\nSpecificaties\n\nCapaciteit: 4 TBFormaat: 3,5 inchInterface: SATA III 6 Gb/sModelnummer: HDWG740EZSTCCache: 128 MBSnelheid: 5400 rpm -Workload: tot 180 TB/jaarOndersteunt tot 8 schijven in een RAID-opstellingGarantie: 3 jaar fabrieksgarantie (aankoopbon aanwezig)\n\nStaat: nieuw, seal is niet verbroken. Nooit gebruikt, nooit gemonteerd.\nOphalen of verzenden Ophalen mogelijk, verzenden via PostNL ook mogelijk (kosten voor koper, goed verpakt in originele doos). Betaling via contant of Tikkie bij ophalen, of vooraf via bank bij verzending.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     339.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Toshiba",
+   "type": "N300 (HDWG740EZSTCCACHE)",
+   "size_tb": 4.0,
+   "qty": 8,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 42.38,
+   "price_total": 339.0,
+   "price_per_tb": 10.6,
+   "metric": 10.6,
+   "deal": true
+  },
+  "mp-m2475705899": {
+   "title": "Seagate HDD NAS 3.5″ 4TB ST4000VN006 IronWolf",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475705899-seagate-hdd-nas-3-5-4tb-st4000vn006-ironwolf",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fd8ee5c8-9669-4c84-9ae0-e74ee88edadb?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 215.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Seagate",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Nieuwe, ongeopende Seagate IronWolf 4TB – 3,5 inch, SATA III 6 Gb/s. Speciaal gebouwd voor NAS-systemen.\nDe IronWolf-serie is gemaakt voor NAS'en die 24/7 draaien: meerdere schijven in RAID, doorlopend lees- en schrijfwerk en trillingscompensatie zodat de prestaties niet inzakken als er meer schijven naast hangen. Ideaal voor Synology, QNAP, TerraMaster, Asustor of een zelfbouw NAS. Voor mij overbodig geraakt, daarom gaat hij weg.\nSpecificaties\n\nCapaciteit: 4 TBFormaat: 3,5 inchInterface: SATA III 6 Gb/sModelnummer: ST4000VN006Cache: 256 MBSnelheid: 5400 rpmIronWolf Health Management, RV-sensoren (Rotational Vibration)Workload: tot 180 TB/jaarGarantie: 3 jaar fabrieksgarantie (aankoopbon aanwezig)\n\nStaat: nieuw, seal is niet verbroken. Nooit gebruikt, nooit gemonteerd.\nOphalen of verzenden Ophalen mogelijk, verzenden via PostNL ook mogelijk (kosten voor koper, goed verpakt in originele doos). Betaling via contant of Tikkie bij ophalen, of vooraf via bank bij verzending.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     215.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Seagate",
+   "type": "IronWolf (ST4000VN006)",
+   "size_tb": 4.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 215.0,
+   "price_total": 215.0,
+   "price_per_tb": 53.75,
+   "metric": 53.75,
+   "deal": false
+  },
+  "mp-m2475550452": {
+   "title": "Seagate 4tb",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475550452-seagate-4tb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/051c92e1-3039-4232-ad83-0f519073e812?rule=ecg_mp_eps$_82.jpg",
+   "city": "Leiden",
+   "seller": "Ahmoed",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 30.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "size": "4tb",
+    "kind": "Intern",
+    "condition": "Gebruikt"
+   },
+   "description": "70322 uur geen slecht sectoren",
+   "detail": 2,
+   "highest_bid": 20.0,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     30.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Seagate",
+   "type": null,
+   "size_tb": 4.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 30.0,
+   "price_total": 30.0,
+   "price_per_tb": 7.5,
+   "metric": 7.5,
+   "deal": true
+  },
+  "mp-m2475520565": {
+   "title": "Western Digital Purple 4TB 3.5\" Surveillance Hard Drive",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475520565-western-digital-purple-4tb-3-5-surveillance-hard-drive",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/56b7310a-0736-4c62-9684-a27ede1a4eb8?rule=ecg_mp_eps$_82.jpg",
+   "city": "",
+   "seller": "Maas",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 89.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "size": "4TB",
+    "kind": "Intern",
+    "condition": "Gebruikt"
+   },
+   "description": "Te koop aangeboden: een betrouwbare Western Digital Purple 4TB (WD40PURX) surveillance harde schijf. Speciaal ontworpen voor 24/7 bewakingssystemen en NVR/DVR setups. De schijf heeft een capaciteit van 4TB, beschikt over 64MB cache en maakt gebruik van een SATA-aansluiting. Verkeert in goede gebruikte staat en werkt uitstekend.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     89.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Purple (WD40PURX)",
+   "size_tb": 4.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 89.0,
+   "price_total": 89.0,
+   "price_per_tb": 22.25,
+   "metric": 22.25,
+   "deal": false
+  },
+  "mp-m2475205106": {
+   "title": "HP Omen Gaming Desktop PC - RTX 2080 TI",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/desktop-pc-s/m2475205106-hp-omen-gaming-desktop-pc-rtx-2080-ti",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d9ed4aa6-2a4d-45f4-befb-fbe80162b052?rule=ecg_mp_eps$_82.jpg",
+   "city": "'s-Hertogenbosch",
+   "seller": "Nshan Vardanian",
+   "source": "marktplaats",
+   "posted": "Eergisteren",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "Processor: Intel Core i7-8700K (6 cores / 12 threads)\nVideokaart: NVIDIA RTX 2080 Ti\nWerkgeheugen: 32GB DDR4 Corsair\nOpslag: 3TB SSD + 4TB HDD\nKoeling: Waterkoeling\nVoeding: Cooler Master MWE 750W\nBehuizing: HP OMEN met RGB-verlichting",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "type": null,
+   "size_tb": 4.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": null,
+   "price_total": null,
+   "price_per_tb": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2475716861": {
+   "title": "Western Digital Red Pro 6tb( WD6003FFBX)",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475716861-western-digital-red-pro-6tb-wd6003ffbx",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5cf0f2e0-0327-488f-b559-ac2608433f2f?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 250.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Western Digital",
+    "size": "6tb",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Te koop: WD Red Pro 6TB NAS-harddisk – WD6003FFBX – gerecertificeerd, 12 maanden garantie\n6TB NAS-opslag met CMR-techniek en 7200 rpm, gerecertificeerd en volledig getest. Geschikt voor NAS-systemen tot 24 bays. Met 20 stuks op voorraad ook interessant om een grotere NAS in één keer te vullen.\nSpecificaties\n\n💾 Capaciteit: 6TB (6000 GB)🏷️ Model: WD6003FFBX (WD Red Pro)📐 Formaat: 3,5 inch🔌 Interface: SATA 6 Gb/s🌀 Toerental: 7200 rpm📊 Cache: 256 MB📝 Opnametechniek: CMR — geen SMR, belangrijk voor RAID/NAS📈 Werkbelasting: tot 300 TB per jaar🏢 Geschikt voor NAS-systemen tot 24 bays (RAID-gebruik)\n\nStaat\n\n🔧 Gerecertificeerd en volledig getest📈 0 draaiuren volgens de teller✅ Geen bad sectors, geen foutmeldingen📦 Stevig verpakt, verzending mogelijk",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     250.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Red Pro (WD6003FFBX)",
+   "size_tb": 6.0,
+   "qty": 20,
+   "sold_separately": true,
+   "per_piece": "vermeld",
+   "price_each": 250.0,
+   "price_total": null,
+   "price_per_tb": 41.67,
+   "metric": 41.67,
+   "deal": false
+  },
+  "mp-m2475700443": {
+   "title": "Seagate HDD NAS 3.5″ 6TB ST6000VN006 IronWolf",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475700443-seagate-hdd-nas-3-5-6tb-st6000vn006-ironwolf",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b6fe8f06-615a-435f-a4be-6bcd910daedd?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 309.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Seagate",
+    "size": "6tb",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Seagate IronWolf 6 TB (ST6000VN006) — nieuw, ongeopend\nNieuwe, ongeopende Seagate IronWolf 6TB NAS-schijf (3,5\", ST6000VN006). Nooit gemonteerd of gebruikt, seals intact, originele verpakking. Overcompleet door een verkeerd bestelde NAS-upgrade.\nGebouwd voor NAS-gebruik: 24/7, trillingssensoren voor multi-bay behuizingen en IronWolf Health Management. Geschikt voor Synology, QNAP, Asustor of zelfbouw.\nSpecificaties\nMerk / model\nSeagate IronWolf ST6000VN006\nCapaciteit\n6 TB\nFormaat\n3,5 inch\nInterface\nSATA 6 Gb/s\nCache\n256 MB\nToerental\n5.400 rpm\nOpnametechniek\nCMR (RAID-veilig, geen SMR)\nWorkload\n180 TB per jaar\nAantal bays\n1–8\nGarantie\n3 jaar fabrieksgarantie (Seagate)\nWaarom deze schijf\n\nCMR in plaats van SMR — geen herschrijfproblemen bij RAID-opbouw en rebuildsRotational Vibration-sensoren — stabiel in behuizingen met meerdere schijvenOntworpen voor 24/7 — 1 miljoen uur MTBF, 180 TB/jaar workloadIronWolf Health Management — samenwerking met Synology en QNAP voor vroegtijdige waarschuwingen5.400 rpm: stil en zuinig, prima voor opslag en streaming; verwacht geen snelheid van een 7.200 rpm-schijf\n\nConditie & levering\n\nNieuw, ongeopend, in originele verpakkingAankoopbon/factuur aanwezig voor de garantieVerzenden: aangetekend, goed verpakt (kosten voor koper)Ophalen in overleg\n\nPrijs: € 309— vaste prijs",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     309.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Seagate",
+   "type": "IronWolf (ST6000VN006)",
+   "size_tb": 6.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 309.0,
+   "price_total": 309.0,
+   "price_per_tb": 51.5,
+   "metric": 51.5,
+   "deal": false
+  },
+  "mp-m2475617056": {
+   "title": "Nieuw - HP 6TB 7.2K SATA Harde Schijf HDD - MB6000GVYYU",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475617056-nieuw-hp-6tb-7-2k-sata-harde-schijf-hdd-mb6000gvyyu",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ac7561f5-7a2c-407a-acfd-588eda4fb560?rule=ecg_mp_eps$_82.jpg",
+   "city": "Geldermalsen",
+   "seller": "Johan G.",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 250.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Een nieuwe betrouwbare enterprise harde schijf van Hewlett Packard Enterprise (HPE) met een opslagcapaciteit van 6TB. Ideaal voor gebruik in een HPE ProLiant server, NAS of werkstation voor back-ups en grote dataopslag.\n Splinternieuw nog in de antistatische folie met verzegeling. \n Inclusief caddy die past in: \n\n Niet geschikt voor: HPE Gen8 en Gen9 ProLiant-servers (zoals de DL380 G8/G9). Wel geschikt voor: HPE ProLiant Gen10 (bepaalde modellen zoals DL180, ML30, ML110, ML350), Gen10 Plus (G10+), Gen11 en Apollo-servers met 3.5\" Low Profile (LP) bays. \n Specificaties: \n\n\n Merk: HPE (Hewlett Packard Enterprise) Modelnummer: MB6000GVYYU Capaciteit: 6TB (6000GB) Toerental: 7.200 RPM (7.2K) Interface: SATA 6Gb/s (6G) Formaat: 3.5 inch \nAfbeelding is een foto van internet, in werkelijkheid is hij dus ingepakt in antistatische folie.\n\nNiet vragen of hij er nog is\nNiet vragen naar de laagste prijs",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     250.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "type": null,
+   "size_tb": 6.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 250.0,
+   "price_total": 250.0,
+   "price_per_tb": 41.67,
+   "metric": 41.67,
+   "deal": false
+  },
+  "mp-m2475611979": {
+   "title": "Nieuw - HP 6TB 7.2K SATA Harde Schijf HDD - MB006000GWWWQT",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475611979-nieuw-hp-6tb-7-2k-sata-harde-schijf-hdd-mb006000gwwwqt",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/33c58f09-1d51-44c4-8776-4555d492d17f?rule=ecg_mp_eps$_82.jpg",
+   "city": "Geldermalsen",
+   "seller": "Johan G.",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 275.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "kind": "Intern",
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Een nieuwe betrouwbare enterprise harde schijf van Hewlett Packard Enterprise (HPE) met een opslagcapaciteit van 6TB. Ideaal voor gebruik in een HPE ProLiant server, NAS of werkstation voor back-ups en grote dataopslag.\n Splinternieuw nog in de antistatische folie met verzegeling inclusief caddy Gen 8/9/10. \n\n Specificaties: \n\n\n\n Merk: HPE (Hewlett Packard Enterprise) Modelnummer: MB006000GWWQT Capaciteit: 6TB (6000GB) Toerental: 7.200 RPM (7.2K) Interface: SATA 6Gb/s (6G) Formaat: 3.5 inch \nAfbeelding is een foto van internet, in werkelijkheid is hij dus ingepakt in antistatische folie.\n\nNiet vragen of hij er nog is\nNiet vragen naar de laagste prijs",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     275.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "type": null,
+   "size_tb": 6.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 275.0,
+   "price_total": 275.0,
+   "price_per_tb": 45.83,
+   "metric": 45.83,
+   "deal": false
+  },
+  "mp-m2475703660": {
+   "title": "Seagate HDD 3.5″ SkyHawk AI 8TB",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475703660-seagate-hdd-3-5-skyhawk-ai-8tb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3b3f6371-5296-44df-9ec6-44a2c66311ed?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 309.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Seagate",
+    "size": "8tb",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Nieuw, ongeopend Seagate SkyHawk AI harde schijf – 8 TB, 3,5 inch, SATA III 6 Gb/s.\nDe SkyHawk AI is speciaal gebouwd voor bewakingssystemen met AI-analyses: hij draait 24/7 met tientallen camera's en gelijktijdige deep-learning workloads, inclusief GPU-systemen. Voor mij overbodig geraakt, daarom gaat hij weg.\nSpecificaties\n\nCapaciteit: 8 TBFormaat: 3,5 inchInterface: SATA III 6 Gb/sModelnummer: ST8000VE001Cache: 256 MBSnelheid: 7200 rpmImagePerfect AI firmware, ondersteunt tot 64 HD-camera's en 32 AI-streamsMTBF: 2 miljoen uur, workload tot 550 TB/jaarGarantie: 5 jaar fabrieksgarantie (aankoopbon aanwezig)\n\nStaat: nieuw, seal is niet verbroken. Nooit gebruikt, nooit gemonteerd.\nOphalen of verzenden Ophalen mogelijk, verzenden via PostNL ook mogelijk (kosten voor koper, goed verpakt in originele doos). Betaling via contant of Tikkie bij ophalen, of vooraf via bank bij verzending.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     309.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Seagate",
+   "type": "SkyHawk",
+   "size_tb": 8.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 309.0,
+   "price_total": 309.0,
+   "price_per_tb": 38.62,
+   "metric": 38.62,
+   "deal": false
+  },
+  "mp-m2475698203": {
+   "title": "Western Digital Red Plus WD80EFPX 8TB",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475698203-western-digital-red-plus-wd80efpx-8tb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4ec94bf1-d49a-4e56-a7aa-7ca7b5b01195?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 399.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Nieuwe, ongeopende WD Red Plus 8TB – 3,5 inch, SATA III 6 Gb/s. Speciaal gebouwd voor NAS-systemen.\nDe Red Plus-serie is de NAS-lijn van Western Digital: gemaakt voor 24/7 gebruik in RAID-opstellingen met meerdere schijven. Met CMR-technologie (geen SMR), NASware 3.0 firmware en trillingscompensatie blijven de prestaties stabiel als er meerdere schijven naast hangen. Geschikt voor Synology, QNAP, TerraMaster, Asustor of een zelfbouw NAS. Voor mij overbodig geraakt, daarom gaat hij weg.\nSpecificaties\n\nCapaciteit: 8 TBFormaat: 3,5 inchInterface: SATA III 6 Gb/sModelnummer: WD80EFPXOpnametechnologie: CMRCache: 256 MBSnelheid: 5640 rpmNASware 3.0 firmware, 3D Active Balance Plus trillingscompensatieWorkload: tot 180 TB/jaarOndersteunt tot 8 schijven in één RAID-opstellingGarantie: 3 jaar fabrieksgarantie (aankoopbon aanwezig)\n\nStaat: nieuw, seal is niet verbroken. Nooit gebruikt, nooit gemonteerd.\nOphalen of verzenden Ophalen mogelijk, verzenden via PostNL ook mogelijk (kosten voor koper, goed verpakt in originele doos). Betaling via contant of Tikkie bij ophalen, of vooraf via bank bij verzending",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     399.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Red Plus (WD80EFPX)",
+   "size_tb": 8.0,
+   "qty": 8,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 49.88,
+   "price_total": 399.0,
+   "price_per_tb": 6.24,
+   "metric": 6.24,
+   "deal": true
+  },
+  "mp-m2475678859": {
+   "title": "Seagate Barracuda Pro 8TB Interne Harde Schijf HDD SATA",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475678859-seagate-barracuda-pro-8tb-interne-harde-schijf-hdd-sata",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/00a3d9da-99c4-4ae2-9520-e11520b51d83?rule=ecg_mp_eps$_82.jpg",
+   "city": "Sluiskil",
+   "seller": "Buenomano",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 110.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "size": "8TB",
+    "kind": "Intern",
+    "condition": "Gebruikt"
+   },
+   "description": "Te koop aangeboden: een betrouwbare Seagate Barracuda Pro 8TB interne harde schijf (HDD) met SATA-aansluiting. Perfect voor het opslaan van grote hoeveelheden data, zoals media, back-ups of games. De schijf is in gebruikte maar goede staat en werkt naar behoren.",
+   "detail": 2,
+   "highest_bid": 66.0,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     110.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Seagate",
+   "type": "BarraCuda Pro",
+   "size_tb": 8.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 110.0,
+   "price_total": 110.0,
+   "price_per_tb": 13.75,
+   "metric": 13.75,
+   "deal": false
+  },
+  "mp-m2475696135": {
+   "title": "WD HDD 3.5″ 12TB WD120EFGX Red Plus",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475696135-wd-hdd-3-5-12tb-wd120efgx-red-plus",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e72b35e3-9ab3-4bad-8121-3f249c71a227?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 579.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Nieuwe, ongeopende WD Red Plus 12TB – 3,5 inch, SATA III 6 Gb/s. Speciaal gebouwd voor NAS-systemen.\nDe Red Plus-serie is de NAS-lijn van Western Digital: gemaakt voor 24/7 gebruik in RAID-opstellingen met meerdere schijven. Met CMR-technologie (geen SMR), NASware 3.0 firmware en trillingscompensatie blijven de prestaties stabiel als er meerdere schijven naast hangen. Geschikt voor Synology, QNAP, TerraMaster, Asustor of een zelfbouw NAS. Voor mij overbodig geraakt, daarom gaat hij weg.\nSpecificaties\n\nCapaciteit: 12 TBFormaat: 3,5 inchInterface: SATA III 6 Gb/sModelnummer: WD120EFGXOpnametechnologie: CMRCache: 256 MBNASware 3.0 firmware, 3D Active Balance Plus trillingscompensatieWorkload: tot 180 TB/jaarOndersteunt tot 8 schijven in één RAID-opstellingGarantie: 3 jaar fabrieksgarantie (aankoopbon aanwezig)\n\nStaat: nieuw, seal is niet verbroken. Nooit gebruikt, nooit gemonteerd.\nOphalen of verzenden Ophalen mogelijk, verzenden via PostNL ook mogelijk (kosten voor koper, goed verpakt in originele doos). Betaling via contant of Tikkie bij ophalen, of vooraf via bank bij verzending.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     579.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Red Plus (WD120EFGX)",
+   "size_tb": 12.0,
+   "qty": 8,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 72.38,
+   "price_total": 579.0,
+   "price_per_tb": 6.03,
+   "metric": 6.03,
+   "deal": true
+  },
+  "mp-m2475714785": {
+   "title": "WD Ultrastar DC HC550 (SATA) (SE), 16TB",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475714785-wd-ultrastar-dc-hc550-sata-se-16tb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2b65a160-5027-4001-8a7b-acc0da6a1b3b?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 485.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Western Digital",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Te koop: nieuwe Western Digital Ultrastar DC HC550 met 16 TB opslag, SATA-versie (niet SAS). Nieuw in seal, nooit gebruikt, nooit gemonteerd. Dit is een enterprise-schijf uit de Ultrastar-lijn, gebouwd voor continu gebruik in NAS- en serveromgevingen. De heliumtechnologie (HelioSeal) en hoge werkbelasting maken hem ideaal voor een thuis-NAS (Synology, QNAP, TrueNAS), mediaserver (Plex/Jellyfin) of back-upserver.\nSpecificaties:\n\nCapaciteit: 16 TBInterface: SATA 6 Gb/sFormaat: 3,5 inchToerental: 7200 rpmCache: 512 MBTechnologie: HelioSeal (helium), CMRWerkbelasting: 550 TB per jaar24/7 gebruik, MTBF 2,5 miljoen uur\n\nStaat: Nieuw. Fabrieksseal nog intact, inclusief originele verpakking. [ 2 jaar garantie via schijf direct / factuur aanwezig ja\nBijzonderheden:\n\nOphalen in Tegelenof verzenden via PostNL (kosten voor koper), zorgvuldig verpaktBetaling via betaalverzoek of contant bij ophalen8 stuks beschikbaar — meerdere afnemen kan, prijs in overlegRuilen niet nodig\n\nWaarom deze schijf: De HC550 is een van de meest gebruikte enterprise-schijven voor NAS-opstellingen: betrouwbaar, stil voor een 7200 rpm-model en met een uitstekende prijs-kwaliteitverhouding per TB.\nVragen? Stuur gerust een bericht, ik reageer meestal binnen een dag.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     485.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Ultrastar DC HC550",
+   "size_tb": 16.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 485.0,
+   "price_total": 485.0,
+   "price_per_tb": 30.31,
+   "metric": 30.31,
+   "deal": false
+  },
+  "mp-m2475712157": {
+   "title": "Western Digital Ultrastar WD DC HC550 18TB",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475712157-western-digital-ultrastar-wd-dc-hc550-18tb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a4c958ac-4d9a-4b6a-9490-d895529a3ded?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 535.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Western Digital",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Te koop: Western Digital HGST Ultrastar DC HC550 18TB — de enterprise-schijf voor wie écht opslag nodig heeft: NAS, server, back-up of archief.\nProfessioneel gerecertificeerd met 0 draaiuren. Niet gebruikt, geen slijtage — nieuwstaat voor een fractie van de nieuwprijs.\n⚙️ Specificaties\n\n🏷️ Merk: Western Digital / HGST Ultrastar📦 Model: DC HC550 (WD181KRYZ)💾 Capaciteit: 18TB🔌 Interface: SATA 6 Gb/s📐 Formaat: 3,5 inch⚡ Toerental: 7200 RPM🚀 Cache: 512 MB🔋 Draaiuren: ✅ 0 (gerecertificeerd)🛡️ Health: 100%, geen fouten\n\n✅ Voordelen\n\n🔥 18TB in één schijf🏆 Enterprise-kwaliteit, gebouwd voor 24/7💰 Nieuwstaat voor een scherpe prijs📈 Perfect voor NAS, RAID, Plex, Unraid, TrueNAS",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     535.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Ultrastar (WD181KRYZ)",
+   "size_tb": 18.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 535.0,
+   "price_total": 535.0,
+   "price_per_tb": 29.72,
+   "metric": 29.72,
+   "deal": false
+  },
+  "mp-m2475524178": {
+   "title": "Toshiba MG09ACA18TE 18TB Enterprise Harde Schijf",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475524178-toshiba-mg09aca18te-18tb-enterprise-harde-schijf",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9ab636f4-6bce-4b9f-a967-ac75ce297b40?rule=ecg_mp_eps$_82.jpg",
+   "city": "Woerden",
+   "seller": "a.hossein",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 400.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Toshiba",
+    "kind": "Intern",
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "18tb toshiba hdd te koop. Alleen ophalen.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     400.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Toshiba",
+   "type": "MG09ACA18TE",
+   "size_tb": 18.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 400.0,
+   "price_total": 400.0,
+   "price_per_tb": 22.22,
+   "metric": 22.22,
+   "deal": false
+  },
+  "mp-m2475786892": {
+   "title": "Seagate Barracuda Compute 20TB Interne Harde Schijf",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475786892-seagate-barracuda-compute-20tb-interne-harde-schijf",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f1cba49c-946d-4470-93c9-1b3d876e3179?rule=ecg_mp_eps$_82.jpg",
+   "city": "Groningen",
+   "seller": "Bram",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "kind": "Intern",
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Te koop aangeboden: een krachtige Seagate Barracuda Compute 20TB interne harde schijf. Ideaal voor het opslaan van grote hoeveelheden data, zoals films, games en back-ups. Biedt enorm veel capaciteit en betrouwbare prestaties voor uw desktop of server. Verkeert in uitstekende staat.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": "Seagate",
+   "type": "BarraCuda",
+   "size_tb": 20.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": null,
+   "price_total": null,
+   "price_per_tb": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2475715860": {
+   "title": "WD Ultrastar 20TB 3,5\" WD200EDG",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475715860-wd-ultrastar-20tb-3-5-wd200edg",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/cf4a443b-5e16-4667-9e85-d5b8a23eb11b?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tegelen",
+   "seller": "Schijf direct",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 575.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Western Digital",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Te koop: Western Digital Ultrastar WD200EDGZ met 20 TB capaciteit, 3,5 inch. gecertificeerd exemplaar met 0 draaiuren — volledig getest, en gecontroleerd, maar nog geen enkele gebruiksuren op de teller. Enterprise-kwaliteit voor een fractie van de nieuwprijs. 🎯\nDe Ultrastar-lijn is gebouwd voor continu gebruik in datacenters en servers — precies waar jij 'm ook voor wilt: NAS, server of DAS die 24/7 draait. ⚙️\n🔧 Specificaties\n\n💽 Capaciteit: 20 TB🏭 Model: WD Ultrastar WD200EDGZ📀 Technologie: CMR (geen SMR)🔄 Staat: 0 draaiuren⚡ Interface: SATA 6 Gb/s🧠 Cache: 512 MB📏 Formaat: 3,5 inch🌡️ RPM: 7200🛡️ Werkbelasting: enterprise-grade (24/7)🏋️ MTBF: 2,5 miljoen uur\n\n✅ Waarom kopen?\n\n💰 Veel goedkoper dan nieuw, vergelijkbare levensduur🧪 Getest🔇 Betrouwbaar — enterprise-schijf, geen consumentenspul📦 Direct leverbaar\n\n📦 Verzending & betaling\n\n🚚 Verzending mogelijk (goed verpakt, antistatisch) — kosten voor koper🤝 Ophalen in overleg ook mogelijk💳 Betaling via Marktplaats-betaalverzoek of contant bij ophalen",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     575.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Ultrastar (WD200EDG)",
+   "size_tb": 20.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 575.0,
+   "price_total": 575.0,
+   "price_per_tb": 28.75,
+   "metric": 28.75,
+   "deal": false
+  },
+  "mp-m2475733486": {
+   "title": "Wd red 4 tb",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2475733486-wd-red-4-tb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/dd582d4b-538c-4420-93da-839f15d916d3?rule=ecg_mp_eps$_82.jpg",
+   "city": "Schijndel",
+   "seller": "Jan",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 175.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Zeer nette wd red hardeschijf van 4 tb\n\nDeze wd red is ideaal voor in een Synology nas.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-11T05:52:11Z",
+   "active": true,
+   "first_seen": "2026-12-11T05:52:11Z",
+   "price_history": [
+    [
+     "2026-12-11T05:52:11Z",
+     175.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": "Red",
+   "size_tb": 4.0,
+   "qty": 1,
+   "sold_separately": false,
+   "per_piece": null,
+   "price_each": 175.0,
+   "price_total": 175.0,
+   "price_per_tb": 43.75,
+   "metric": 43.75,
    "deal": false
   }
  }
