@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:04:59Z",
+ "updated": "2026-12-17T05:51:41Z",
  "new_window_hours": 48,
  "categories": [
   {
@@ -35,9 +35,9 @@
    "name": "RAM DDR4",
    "metric": "price",
    "kind": "algemeen",
-   "active": 60,
+   "active": 59,
    "deals": 5,
-   "new": 35
+   "new": 34
   }
  ]
 }
