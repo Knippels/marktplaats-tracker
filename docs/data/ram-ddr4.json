@@ -12,9 +12,9 @@
   "16 GB",
   "32 GB"
  ],
- "deal_threshold": 54.98,
+ "deal_threshold": 37.48,
  "deal_rule": "goedkoopste 25%",
- "updated": "2026-12-18T09:35:24Z",
+ "updated": "2026-12-18T17:43:06Z",
  "last_run_complete": true,
  "history": [
   {
@@ -243,10 +243,10 @@
   },
   {
    "date": "2026-12-18",
-   "count": 31,
+   "count": 35,
    "min": 15.0,
-   "p25": 54.98,
-   "median": 90.0
+   "p25": 37.48,
+   "median": 75.0
   }
  ],
  "listings": {
@@ -756,7 +756,7 @@
    "description": "Sodim Ram 8GB DDR4 Geheugen\n\n\nSamsung 2666Mhz DDR4 8GB (Werkt)\nCrucial 2400Mhz DDR4 8 GB (Werkt) CL17\nMicron 3200Mhz DDR4 8GB (Werkt)\n\n\n\n\n(Los is mogelijk)\nSodim RAM 8 GB Samsung Crucial Micron 8GB Geheugen Ram Dimm Ram DDR4",
    "detail": 2,
    "highest_bid": 20.0,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [],
@@ -840,7 +840,7 @@
    "description": "1x8gb sodim ram laptop geheugen snelheid onbekend uit laptop gehaald door upgrade",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [],
@@ -868,7 +868,7 @@
    "description": "2x4gb laptop geheugen 2 verschillende sticks met verschillende snelheden",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [],
@@ -896,7 +896,7 @@
    "description": "Te koop: laptop geheugen 1x 16gb 3200mhz\n\nSpecificaties:\n\nTotaal geheugen: 16 GB\nDDR4\n3200MHZ\nGeschikt voor laptops met ddr4 ondersteuning\n\nHad er twee gekocht voor mijn laptop, een is overbodig.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [
@@ -929,7 +929,7 @@
    "description": "I am selling this ram. They are in best condition. I used them for a while in my laptop. One is samsung other one is apacer. They work together good because they have same specs.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [
@@ -1623,7 +1623,7 @@
    "description": "Wij zijn op zoek naar partijen DDR3, DDR4 en DDR5 RAM geheugen!\n\nvoor: Server, PC, Laptop\n\nvanaf: DDR3 8GB, DDR4, DDR5 4GB.!\n\n Wij betalen eerlijke prijzen! raminkoop nl \n\n ARC3IT",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [],
@@ -2682,7 +2682,7 @@
    "description": "Keuken wrappen – geef je keuken een compleet nieuwe uitstraling! ✨\nWij wrappen keukenkasten, deuren en zijpanelen met hoogwaardige folie. Water-, hitte- en krasbestendig en makkelijk schoon te maken.\nStuur gerust foto’s van je keuken voor een vrijblijvende prijsopgave. 📸\n📞 WhatsApp: 0639072436",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [],
@@ -7170,8 +7170,8 @@
    "deal": false
   },
   "mp-m2446345182": {
-   "title": "Apple 🍏 iPads vanaf € 59,- 2017 tm 2021 in goede staat!",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/apple-ipads/m2446345182-apple-ipads-vanaf-59-2017-tm-2021-in-goede-staat",
+   "title": "Apple 🍏 iPads vanaf € 59,- 2017 tm 2025 in goede staat!",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/apple-ipads/m2446345182-apple-ipads-vanaf-59-2017-tm-2025-in-goede-staat",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b47f475c-8f77-4e17-87e1-683a87008ba9?rule=ecg_mp_eps$_82.jpg",
    "city": "Veldhoven",
    "seller": "Rob",
@@ -7186,7 +7186,7 @@
    "description": "Zolang de advertentie online staat is er nog voorraad.\n\nOnderin de advertentie staat een uitgebreide uitleg welke apps je kunt draaien per model iPad.\n\nPrijs is per stuk\n\nApple iPad 2017 32GB op voorraad € 59,-\nApple iPad 2018 32GB op voorraad € 79,-\nApple iPad 2018 128GB op voorraad € 89,-\nApple iPad 2019 32GB op voorraad € 99,-\nApple iPad 2020 32GB op voorraad € 125,-\nApple iPad 2020 128GB op voorraad € 159,-\nApple iPad 2021 64GB op voorraad € 169,-\nApple iPad 2021 256GB op voorraad € 239,-\nApple iPad 2022 64GB op voorraad € 289,- (roze)\nApple iPad 2022 256GB + 5G Silver € 359,-\n\nHele nette iPads allemaal 100% in orde en batterij percentage meer dan 90%.\n\nIdeaal ook voor de kinderen, Youtube, Roblox en andere spelletjes kun je er prima op spelen.\niPads zijn in zeer goede staat en kunnen nog jaren mee.\n\nNu actie!\nHoes/kinderhoes naar keuze, glasplaat/screenprotector plus een Lader of Pencil voor € 45,- totaal.\n\nOptioneel:\n• Hoezen voor alle modellen Apple iPad 9.7 en 10.2 inch voor € 20,-\n• Kiddie hoes met handvat voor alle Apple iPad 9.7 inch en 10.2 inch voor € 20,-\n• Pencils 2e generatie voor precisie, tekenen en illustreren € 20,-\n-Screen protector Tempered Glass voor alle modellen voor € 20,-\n• 12 Watt ipad opladers incl. 1 meter kabel voor € 15,- (USB-C of Lightning)\n\nCombinatie aanbieding:\n\nHoes, Pencil, Screenprotector € 45,-\n\nZie mijn andere advertenties voor andere modellen iPads\n\nKan opgehaald worden in Veldhoven of verzonden met Post nl. Voorkeur is aangetekend, dat kost 10,- euro\nDan ben je ook tot € 500,- verzekerd (zie foto).\n\n───\n\nOverzicht per iPad 🍎 model + welke apps erop werken\n\niPad Air 2\n\nModeljaar 2016 → Max iPadOS 15\nRoblox → Werkt goed\nYouTube → Nieuwste app werkt niet meer (max iPadOS 15). Wel via Safari of oudere app-versie\nDisney+ → Werkt\nTikTok → Werkt\nNetflix → Nieuwste app niet, wel oudere versie of via Safari\nPopulaire spelletjes → Lichtere en mid-range games werken prima (Roblox, Candy Crush, Minecraft e.d.)\n\niPad 2017\n\niPad (5e generatie) → Max iPadOS 16\nRoblox, YouTube, Disney+, TikTok, Netflix (oudere app of Safari) en populaire games → allemaal bruikbaar\nAlle genoemde apps werken goed, inclusief soepelere performance bij games\n\niPad 2018\n\niPad (6e generatie) → Max iPadOS 17\nRoblox, YouTube, Disney+, TikTok, Netflix (oudere app) en populaire games → allemaal oké\nAlle apps (Roblox, Netflix, YouTube, Disney+, TikTok + populaire games) werken volledig en soepel\n\niPad 2019\n\niPad (7e generatie) → Max iPadOS 18\nAlle belangrijke apps werken volledig en sneller\nRoblox, YouTube, Disney+, TikTok, Netflix (nieuwste app) en populaire games → allemaal prima\n\niPad 2020\n\niPad (8e generatie) → Max iPadOS 26\nAlle belangrijke apps werken volledig\nDe volgende apps werken optimaal (Roblox, Netflix, YouTube, Disney+, TikTok + zwaardere games)",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-17T15:59:16Z",
    "price_history": [
@@ -8790,7 +8790,7 @@
    "description": "HP ProBook 445 G7 – AMD Ryzen 3, 4300u – 8 GB RAM – 128 GB SSD – Windows 11 Pro. In zeer nette staat, volledig getest, inclusief oplader én GRATIS draadloze optische muis. Slechts €199!\n\n💻 HP PROBOOK 445 G7 – ZO GOED ALS NIEUW!\n\nSUPER AANBIEDING: SLECHTS €199,- INCLUSIEF GRATIS DRAADLOZE OPTISCHE MUIS!\n\nOp zoek naar een snelle, betrouwbare en bijzonder nette zakelijke laptop voor een scherpe prijs?\n\nAchterhoek IT Services biedt deze prachtige HP ProBook 445 G7 aan. Deze hoogwaardige zakelijke laptop verkeert in uitzonderlijk nette staat en ziet er vrijwel als nieuw uit!\n\nDe laptops zijn professioneel gereinigd, volledig gecontroleerd en voorzien van een nieuwe, Nederlandstalige installatie van Windows 11 Pro (64-bit)\n\n☕ Morsbestendig toetsenbord – deze HP ProBook 445 G7 beschikt over een morsbestendig toetsenbord en biedt extra bescherming tegen kleine hoeveelheden gemorste vloeistof, zoals koffie of water.\n\nDankzij de krachtige AMD Ryzen 3 quadcoreprocessor, het snelle DDR4-geheugen en de SSD werkt deze laptop bijzonder vlot. Perfect voor dagelijks gebruik, zowel privé als zakelijk!\n\n🔧 TECHNISCHE SPECIFICATIES\n\nMerk/model: HP ProBook 445 G7\nProcessor: AMD Ryzen 3 4300U, 4 cores, tot 3,7 GHz\nWerkgeheugen: 8 GB DDR4 RAM\nOpslag: 128 GB snelle SSD\nBeeldscherm: 14 inch, compact en helder\nGrafische kaart: AMD Radeon Graphics\nBesturingssysteem: Windows 11 Pro, 64-bit, Nederlandstalig en geactiveerd\nDraadloos: wifi en Bluetooth\nWebcam: ingebouwd, ideaal voor videobellen\nAansluitingen: USB, USB-C, HDMI, LAN en audio\nAccu: goede conditie\nInclusief: passende oplader én GRATIS draadloze optische MW100-muis\n\n🚀 SNELLER DAN VERGELIJKBARE INTEL-UITVOERINGEN UIT DEZELFDE SERIE!\n\nDe HP ProBook 445 G7 is de AMD-uitvoering van de zakelijke ProBook G7-serie.\n\nDe AMD Ryzen 3 4300U heeft vier echte processorkernen en biedt uitstekende prestaties voor dagelijks gebruik.\n\nVergeleken met bijvoorbeeld de HP ProBook 440 G7 met Intel Core i3-10110U beschikt deze Ryzen over meer processorkernen en ondersteuning voor sneller DDR4-geheugen.\n\nHierdoor is deze AMD-uitvoering bijzonder aantrekkelijk voor multitasking, internet, Office en andere dagelijkse werkzaamheden.\n\nEen snelle en degelijke zakelijke laptop voor een fractie van de oorspronkelijke nieuwprijs!\n\n🎒 COMPACT 14 INCH – IDEAAL VOOR ONDERWEG!\nDeze HP ProBook combineert de degelijkheid van een zakelijke laptop met het gemak van een compact 14-inch formaat.\nIdeaal voor:\n✔ School en studie – handig mee te nemen in een rugzak\n✔ Werk en thuiswerken – e-mail, Office, administratie en videobellen\n✔ Trein en reizen – compact en gemakkelijk mee te nemen\n✔ Camping en caravan – ideaal voor internet, films en e-mail\n✔ Boot en vakantie – handig voor onderweg\n✔ Dagelijks thuisgebruik – internetbankieren, online winkelen en meer\n\nDankzij de energiezuinige AMD-processor en de accu in goede conditie is de laptop ook prima geschikt voor mobiel gebruik. De daadwerkelijke accuduur is afhankelijk van het gebruik.\n\n🎁 GRATIS DRAADLOZE OPTIS",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-18T11:41:21Z",
    "price_history": [
@@ -11421,7 +11421,7 @@
    "description": "Gigabyte aorus z590 master s 1200, wifi en veel meer, z.g. Voor 11-gen processors ia 11900k werkend te zien gegarandeerd goed graag geen laagste prijs vragen",
    "detail": 2,
    "highest_bid": 150.0,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-19T02:34:08Z",
    "price_history": [
@@ -18687,7 +18687,7 @@
    "description": "HP T630 Mini-pc voor Home Assistant | Plug & Play | Vanaf €54 \n\nHP T630 vanaf €54. Inclusief voeding, standaard/voetje* en Nederlandstalige beginnershandleiding. Home Assistant OS is optioneel bij te bestellen.\n\n🏠 Start met Home Assistant zonder gedoe! \n\nOp zoek naar een betaalbare, stille en zuinige mini-pc voor Home Assistant? Of wil je overstappen vanaf een Raspberry Pi of een ander kastje? De HP T630 is een uitstekende keuze! 4GB werkgeheugen is voor de meeste Home Assistant-installaties ruim voldoende.\n\nIk maak iedere T630 schoon, test hem uitgebreid en lever hem werkend af. Kies je voor de Home Assistant-optie, dan staat er al een verse installatie van Home Assistant OS op de SSD. Aansluiten en beginnen maar!\n\n🚚 Snelle verzending: maandag t/m zaterdag vóór 16.00 uur besteld én betaald? Dan wordt je bestelling dezelfde dag verzonden!\n━━━━━━━━━━━━━━━━━━\n⭐ KIES JOUW UITVOERING \n\nAlle uitvoeringen hebben dezelfde processor. Je kiest zelf hoeveel opslag (en eventueel werkgeheugen) je nodig hebt.\n\n🟢 START – 4GB RAM + 32GB SSD \nEen prima instap voor een basisopstelling.\nVergelijkbaar met de Home Assistant Green qua hoeveelheid geheugen en opslag, maar met een x86-processor en uitbreidingsmogelijkheden.\nGeschikt voor onder andere: ✓ Lampen, sensoren en slimme stekkers ✓ Automatiseringen en scènes ✓ Slimme meter (P1), thuisbatterij en warmtepomp\n\nBasis — €54\nMet Home Assistant OS + auto power-on — €60\n\n🔵 START+ – 4GB RAM + 64GB SSD ⭐ AANRADER \nVoor maar €8 meer dan START krijg je een extra datadisk erbij. De 64GB bestaat uit 2 losstaande SSD’s van elk 32GB: handig als extra datadisk of recovery-schijf. De beste keuze voor de meeste gebruikers!\n\nBasis — €62\nMet Home Assistant OS + auto power-on — €68\n\n🟠 PRO – 4GB RAM + 128GB SSD \nVoor wie veel wil bewaren: uitgebreide historie, back-ups en meerdere add-ons. Ruim opslag voor een groeiend smart home.\n\nBasis — €74\nMet Home Assistant OS + auto power-on — €80\n\n🟣 MAX – 8GB RAM + 128GB SSD \nVoor veeleisende gebruikers en uitgebreidere toepassingen.\nInteressant als je meerdere zware add-ons wilt draaien, bijvoorbeeld Frigate voor camerabeelden, Docker, Proxmox of een homelab.\n\nBasis — €88\nMet Home Assistant OS + auto power-on — €94\n━━━━━━━━━━━━━━━━━━\n\n➕ EXTRA OPTIES \n🏠 Home Assistant OS-installatie + auto power-on — €6\n📶 Ingebouwde wifi + Bluetooth — op aanvraag (niet altijd direct beschikbaar)\n🔧 Andere combinaties van geheugen en opslag (bijvoorbeeld 8GB RAM) zijn op aanvraag mogelijk.\n━━━━━━━━━━━━━━━━━━\n\n💪 WAAROM DE HP T630? \n✓ Stil en zuinig – fanless ontwerp, dus zonder ventilator\n✓ Geschikt voor 24/7-gebruik\n✓ Uitbreidbaar – 2 geheugenslots en 2 M.2 SATA-opslagslots\n✓ AMD quad-coreprocessor – geschikt voor veel Home Assistant-integraties\n✓ 6 USB-poorten – handig voor bijvoorbeeld Zigbee- of Z-Wave-dongles\n✓ Compact formaat – past gemakkelijk bij je router\n✓ Veelzijdig – later ook geschikt voor Linux, Docker, Proxmox, Pi-hole, AdGuard Home of een eigen homelab\nJe hoeft dus niet direct een dure of overged",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-21T11:00:24Z",
    "price_history": [
@@ -18701,7 +18701,7 @@
    "price_each": 54.95,
    "price_total": 54.95,
    "metric": 54.95,
-   "deal": true
+   "deal": false
   },
   "mp-m2468270819": {
    "title": "Apple MacBook Air 13-inch Neo - 8GB RAM, 256GB opslag",
@@ -25036,7 +25036,7 @@
    "description": "16 gb 4x4gb",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-24T02:13:04Z",
    "price_history": [
@@ -25996,7 +25996,7 @@
    "description": "perfecte Sinterklaas of Kerstkadoo voor de kinderen\nmeerdere stuks op voorraad, prijs is per stuk.\n\n10x iPad 2019 32GB Wifi € 99,- p.s.\n10x iPad 2020 32GB Wifi € 125,- p.s.\n5x iPad 2020 128GB Wifi € 159,- p.s.\n\n(Ook beschikbaar de iPad 2019 (7de generatie) voor een prijs van € 99,- staat ook bij mijn andere advertenties voor meer informatie)\n\nApple iPad met een 10.2 inch scherm en een opslag capaciteit van 32GB of 128GB\nDit zijn modellen die nog mee gaan met alle app updates en daardoor ook alle apps en spelletjes kunnen installeren.\nZijn in zeer goede staat!\n\n• iPad 2020\n• 10.2 inch scherm\n• Touch ID\n• 32GB of 128GB\n• Wifi\n• geschikt voor Pencil (Origineel of imitatie)\n• Zeer goede staat\n• iPadOS 26\n\nOptioneel:\n• Hoes bescherming voor en achterkant diverse kleuren € 20,-\n• Kinderhoes met handvat in de kleuren roze, blauw en zwart € 20,-\n• Screenprotector (Glas) € 20,-\n• Lightning oplader compleet (laadblok + Kabel) € 15,-\n• Pencil om te tekenen (imitatie) € 20,-\nCombinatie aanbieding hoes + screenprotector + oplader € 45,-\n\nZie mijn andere advertenties voor meer informatie.\n\nKan afgehaald worden of verstuurd worden met Post NL. (Aangetekend voor € 10,-)",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-24T02:13:04Z",
    "price_history": [
@@ -27055,8 +27055,8 @@
    "description": "Uitsluitend nieuw en originele producten!\n\nHeb je vragen of wil je meer informatie? Ik help je graag.\nWhatsApp of bel: 06-10669937\n\nFormuler Z12 Ultra TV Box – BT3 Edition\n\nDe nieuwe benchmark voor een premium streamingervaring\n\nDe box maakt een primeur met Dolby Vision® voor verbluffende HDR-kleuren en Dolby Atmos® voor driedimensionaal surround-geluid.\n\nDaarnaast heb je met 4GB RAM en 128GB intern geheugen een luxueuze, razendsnelle kijkervaring.\n\nHet nieuwe ultra-luxe chassis met opvallende accenten springt meteen in het oog. In de doos zit een vernieuwde, compacte BT3-afstandsbediening met backlight en siliconen cover – slim vormgegeven zodat hij rechtop kan staan op tafel.\n\nUiteraard is de My TV Online 4 app ook beschikbaar in deze TV box, waarmee je de beste streamingervaring beleeft.\n\nMy TV Online 4 – Een Revolutie in Kijkplezier\n\nMet My TV Online 4 bundel je eenvoudig meerdere portals in één afspeellijst, zoek je razendsnel door content met universeel zoeken en beheer je favorieten, herinneringen en opnames overzichtelijk. De interface is intuïtief voor jong en oud en haalt het maximale uit je provider.\n\nEenvoudige Connectiviteit\n\nMaak in een paar stappen verbinding via portal, m3u of API. De Z12 Ultra herkent je lijsten en presenteert zenders, VOD en series overzichtelijk – klaar om direct te kijken.\n\nVoeg Functionaliteit Toe met Android 12\n\nDraait op Android 12 zodat je moeiteloos extra streaming-apps, tools of social media toevoegt via de app-stores.\nWissel snel tussen tv-portals en je favoriete apps zonder gedoe.\n\nKrachtige Specificaties\n\nDe Z12 Ultra is gebouwd voor moderne codecs en hoge bitrates.\nDankzij 4GB RAM blijven zappen en apps soepel. 128GB intern geeft je volop ruimte voor apps, buffers en downloads.\nDolby Vision zorgt voor sprankelende highlights en diepe zwartwaarden; Dolby Atmos levert een meeslepende 3D-soundstage op geschikte soundbars/receivers. Ondersteuning voor 4K60, All HDR en QMS (Quick Media Switching) maakt je setup toekomstbestendig.\n\nLevendige 4K Beeldkwaliteit\n\nKijk in haarscherpe 4K met vloeiende 60fps-weergave.\nHDR-formaten (incl. Dolby Vision) tonen meer detail in zowel schaduw als highlight, zodat films, sport en series zichtbaar tot leven komen.\n\nConnectiviteitsopties voor Elke Situatie\n\nAchterop vind je alles voor een stabiele setup:\n\nHDMI naar je tv of receiver\nRJ45 Ethernet voor vaste, storingsvrije verbinding\nDual-USB (USB 3.0 + USB 2.0) voor opslag of accessoires\nmicroSD-slot voor extra opslag\nOptische S/PDIF voor digitale audio\nAV-uit (jack) en DC-in voeding\nOf je nu bedraad of via wifi werkt: de Z12 Ultra zorgt voor lage latency en hoge betrouwbaarheid.\n\nVerbeterde Bediening met BT3 Afstandsbediening en Cover\n\nDe nieuwe BT3-voice remote met achtergrondverlichting voelt premium aan, staat rechtop op je bureau of tv-meubel en is voorzien van een silicone cover voor extra grip.\nProgrammeer hem met de Formuler-app om ook je tv-functies (power, bron, volume, menu e.d.) te bedienen. Zo heb je met één ",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-13T05:57:30Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-11-24T13:42:54Z",
    "price_history": [
     [
@@ -27942,7 +27942,7 @@
    "description": "HP T630 Mini-pc voor Home Assistant | Plug & Play | Vanaf €54 \n\nHP T630 vanaf €54. Inclusief voeding, standaard/voetje* en Nederlandstalige beginnershandleiding. Home Assistant OS is optioneel bij te bestellen.\n\n🏠 Start met Home Assistant zonder gedoe! \n\nOp zoek naar een betaalbare, stille en zuinige mini-pc voor Home Assistant? Of wil je overstappen vanaf een Raspberry Pi of een ander kastje? De HP T630 is een uitstekende keuze! 4GB werkgeheugen is voor de meeste Home Assistant-installaties ruim voldoende.\n\nIk maak iedere T630 schoon, test hem uitgebreid en lever hem werkend af. Kies je voor de Home Assistant-optie, dan staat er al een verse installatie van Home Assistant OS op de SSD. Aansluiten en beginnen maar!\n\n🚚 Snelle verzending: maandag t/m zaterdag vóór 16.00 uur besteld én betaald? Dan wordt je bestelling dezelfde dag verzonden!\n━━━━━━━━━━━━━━━━━━\n⭐ KIES JOUW UITVOERING \n\nAlle uitvoeringen hebben dezelfde processor. Je kiest zelf hoeveel opslag (en eventueel werkgeheugen) je nodig hebt.\n\n🟢 START – 4GB RAM + 32GB SSD \nEen prima instap voor een basisopstelling.\nVergelijkbaar met de Home Assistant Green qua hoeveelheid geheugen en opslag, maar met een x86-processor en uitbreidingsmogelijkheden.\nGeschikt voor onder andere: ✓ Lampen, sensoren en slimme stekkers ✓ Automatiseringen en scènes ✓ Slimme meter (P1), thuisbatterij en warmtepomp\n\nBasis — €54\nMet Home Assistant OS + auto power-on — €60\n\n🔵 START+ – 4GB RAM + 64GB SSD \n🆕 Nieuw model per 21-11-2026: START+ heeft nu een 64GB opslagdisk! Voor maar €15 meer dan START heb je dubbel zoveel opslag, met meer ruimte voor historie en back-ups.\nHet eerdere model: de 64GB bestaat uit 2 losstaande SSD’s van elk 32GB: handig als extra datadisk of recovery-schijf.\n\nBasis — €69\nMet Home Assistant OS + auto power-on — €75\n\n🟠 PRO – 4GB RAM + 128GB SSD ⭐ AANRADER \nVoor wie veel wil bewaren: uitgebreide historie, back-ups en meerdere add-ons. Ruim opslag voor een groeiend smart home. De beste keuze voor de meeste gebruikers!\n\nBasis — €74\nMet Home Assistant OS + auto power-on — €80\n\n🟣 MAX – 8GB RAM + 128GB SSD \nVoor veeleisende gebruikers en uitgebreidere toepassingen.\nInteressant als je meerdere zware add-ons wilt draaien, bijvoorbeeld Frigate voor camerabeelden, Docker, Proxmox of een homelab.\n\nBasis — €88\nMet Home Assistant OS + auto power-on — €94\n━━━━━━━━━━━━━━━━━━\n\n➕ EXTRA OPTIES \n🏠 Home Assistant OS-installatie + auto power-on — €6\n📶 Ingebouwde wifi + Bluetooth — op aanvraag (niet altijd direct beschikbaar)\n🔧 Andere combinaties van geheugen en opslag (bijvoorbeeld 8GB RAM) zijn op aanvraag mogelijk.\n━━━━━━━━━━━━━━━━━━\n\n💪 WAAROM DE HP T630? \n✓ Stil en zuinig – fanless ontwerp, dus zonder ventilator\n✓ Geschikt voor 24/7-gebruik\n✓ Uitbreidbaar – 2 geheugenslots en 2 M.2 SATA-opslagslots\n✓ AMD quad-coreprocessor – geschikt voor veel Home Assistant-integraties\n✓ 6 USB-poorten – handig voor bijvoorbeeld Zigbee- of Z-Wave-dongles\n✓ Compact formaat – past gemakkelijk bij je router\n✓ Veelzijdig – later ook g",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-24T23:54:04Z",
    "price_history": [
@@ -27956,7 +27956,7 @@
    "price_each": 44.95,
    "price_total": 44.95,
    "metric": 44.95,
-   "deal": true
+   "deal": false
   },
   "mp-m2469513663": {
    "title": "RAM 1500 RAM 1500 2019",
@@ -32501,7 +32501,7 @@
    "description": "Let op alleen geschikt voor laptop",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-26T16:53:41Z",
    "price_history": [
@@ -32637,7 +32637,7 @@
    "description": "Twee onderdelen uit dezelfde laptop, samen te koop als bundel.\n\n1. RAM: 16GB DDR4-2666 SODIMM (PC4-2666V, 2Rx8), Ramaxel, Lenovo FRU 01AG844.\n\n2. SSD: Samsung PM991 NVMe M.2, 512GB, typenummer MZALQ512HALU-000L2. OEM-schijf.\n\nBeide onderdelen werkten prima in mijn laptop. Die laptop kreeg later vochtschade, maar ik heb ze eerder verwijderd en sindsdien droog en zorgvuldig bewaard. Geen zichtbare vochtschade of corrosie, zie de foto's. Niet opnieuw getest, daarom de lage prijs.\n\nPrijs: €85, bieden mogelijk",
    "detail": 2,
    "highest_bid": 45.0,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-11-26T16:53:41Z",
    "price_history": [
@@ -37040,7 +37040,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-27T23:27:13Z",
    "price_history": [
     [
@@ -44593,7 +44593,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-30T22:34:54Z",
    "price_history": [
     [
@@ -47523,7 +47523,7 @@
    "description": "Werkende geheugen module, ideaal om het ram geheugen van je laptop uit te breiden.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-03T17:17:56Z",
    "price_history": [
@@ -47739,7 +47739,7 @@
    "description": "Diverse So-Dimm geheugens te koop\n\n Kijk bij al mijn advertenties \n\n16GB (2x8GB)\nDDR3\n1600Mhz\n1,35 Volt\nDiverse merken en types\nGeteste geheugen",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-03T17:17:56Z",
    "price_history": [],
@@ -49537,7 +49537,7 @@
    "description": "27 RAM-modules (208 GB) te koop: DDR4 en DDR3 servergeheugen (ECC Registered), ECC unbuffered, desktop- en laptopgeheugen. Per stuk, per set of alles samen!\n\n📷 Op de foto's staat bij elke module een geel nummer, gelijk aan de nummers hieronder. Foto 1 is het overzicht van alles.\n\nOVERZICHT\n[1] 2x 8GB DDR4-2666 ECC REG – Samsung (foto 2)\n[2] 1x 16GB DDR4-2133 ECC REG – SK hynix (foto 2)\n[3] 1x 16GB DDR4-2133 ECC REG – Samsung (foto 2)\n[4] 4x 4GB DDR4-2400 desktop – Micron (foto 3 en 4)\n[5] 2x 4GB DDR4-2400 desktop – Kingston (foto 4)\n[6] 1x 8GB DDR4-2666 desktop – Kingston (foto 3)\n[7] 2x 16GB DDR3L-1600 ECC REG – SK hynix/HP (foto 5)\n[8] 2x 16GB DDR3L-1333 ECC REG – Nanya/HP (foto 5)\n[9] 4x 8GB DDR3-1600 ECC unbuffered – Kingston (foto 6)\n[10] 4x 2GB DDR3-1333 ECC unbuffered – Elpida (foto 7)\n[11] 2x 4GB DDR3-1600 desktop – Samsung (foto 6)\n[12] 2x 8GB DDR3L-1600 laptop SO-DIMM – Samsung (foto 8)\n\n■ DDR4 SERVER – ECC REGISTERED (RDIMM)\n288-pin · 1,2V\n\n[1] 2x Samsung 8GB 1Rx8 PC4-2666V · foto 2\nM393A1K43BB1-CTD · DDR4-2666 · CL19\n€27,50 per stuk · 2 voor €50\n\n[2] 1x SK hynix 16GB 2Rx4 PC4-2133P · foto 2\nHMA42GR7MFR4N-TF · DDR4-2133 · CL15\n€40\n\n[3] 1x Samsung 16GB 2Rx4 PC4-2133P · foto 2\nM393A2G40DB0-CPB · DDR4-2133 · CL15\n€40 · [2] + [3] samen (32GB) €75\n\nAlle 4 DDR4-servermodules (48GB): €120\n\nGeschikt voor o.a.:\n- Dell PowerEdge 13e/14e gen: R430, R630, R730(xd), T430, T630, R640, R740\n- HPE ProLiant Gen9: DL360, DL380, ML350\n- Supermicro X10DR/X10SR, X11DP/X11SP\n- Lenovo System x M5 / ThinkSystem\n- HP Z440/Z640/Z840\n- Dell Precision T5810/T7810/T7910\n- Lenovo ThinkStation P510/P710/P910\n- Chinese X99-borden (Huananzhi, Machinist, Jingsha) met Xeon E5 v3/v4\n- AMD EPYC\n⚠️ Werkt NIET in een gewone desktop of game-pc.\n\n■ DDR4 DESKTOP – NON-ECC (UDIMM)\n288-pin · 1,2V\n\n[4] 4x Micron 4GB 1Rx16 PC4-2400T · foto 3 en 4\nMTA4ATF51264AZ-2G3B1 · DDR4-2400 · CL17\n€10 per stuk · 2 voor €18 · 4 voor €35\n\n[5] 2x Kingston 4GB 1Rx16 PC4-2400 (HP) · foto 4\nHP24D4U7S1MBP-4 · DDR4-2400\n€10 per stuk · 2 voor €18\n\n[6] 1x Kingston 8GB 1Rx8 PC4-2666V (HP) · foto 3\nHP26D4U9S8HJ-8 · DDR4-2666 · CL19\n€25\n\nAlle 7 DDR4-desktopmodules (32GB): €70\n\nGeschikt voor o.a.:\n- Intel Core 6e t/m 11e gen (H110, B250, B360, Z390, B460, B560, Z590 enz.)\n- Intel 12e t/m 14e gen op DDR4-moederborden\n- AMD Ryzen AM4 (A320, B350, B450, B550, X470, X570)\n- Kantoor-pc's: HP ProDesk/EliteDesk, Dell OptiPlex, Lenovo ThinkCentre (tower/SFF, niet de Mini/Micro)\nDe HP-versies werken gewoon in elk merk pc.\nNiet voor laptops (die gebruiken SO-DIMM).\n\n■ DDR3 SERVER – ECC REGISTERED (RDIMM)\n240-pin · PC3L = 1,35V (werkt ook op 1,5V)\n\n[7] 2x SK hynix 16GB 2Rx4 PC3L-12800R · foto 5\nHMT42GR7AFR4A-PB · HP P/N 713756-081\nDDR3L-1600 · CL11 · HP SmartMemory\n€15 per stuk · 2 voor €27,50\n\n[8] 2x Nanya 16GB 2Rx4 PC3L-10600R · foto 5\nNT16GC72C4NB0NL-CG · HP P/N 628974-181\nDDR3L-1333 · CL9\n€12,50 per stuk · 2 voor €22,50\n\nAlle 4 DDR3-servermodules (64GB): €45\n\nGeschikt voor o.a.:\n- [7] HP ProLiant Gen8: DL360p, DL",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-06T02:20:47Z",
    "price_history": [],
@@ -49632,7 +49632,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-06T11:53:29Z",
    "price_history": [
     [
@@ -53590,7 +53590,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-13T21:35:12Z",
    "price_history": [
     [
@@ -54499,8 +54499,8 @@
    "description": "Te koop aangeboden: een gebruikte ADATA 4GB DDR4 SO-DIMM geheugenmodule (RAM) voor laptops. Specificaties: 4GB capaciteit, PC4-2400T (2400MHz), 1.2V. Ideaal om de prestaties van uw laptop te upgraden. Verkeert in goede en werkende staat.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T00:34:47Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-12-15T12:00:04Z",
    "price_history": [
     [
@@ -54513,7 +54513,7 @@
    "price_each": 15.0,
    "price_total": 15.0,
    "metric": 15.0,
-   "deal": false
+   "deal": true
   },
   "mp-m2477235239": {
    "title": "Samsung M471A1G44AB0-CWE DDR4 So-Dimm 8GB",
@@ -54659,7 +54659,7 @@
    "description": "Te koop aangeboden: een set van 8GB DDR4 RAM geheugensticks van het merk HyperX Fury. De geheugenmodules verkeren in een zo goed als nieuwe, perfect werkende staat en zijn ideaal voor het upgraden van je desktop PC. Werkt vlekkeloos. Ophalen of verzenden is beide mogelijk.",
    "detail": 2,
    "highest_bid": 50.0,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-15T12:00:04Z",
    "price_history": [],
@@ -54687,7 +54687,7 @@
    "description": "Kingston ValueRAM KCP432SD8/32 - Laptopgeheugen - 32GB - DDR4 - SODIMM - 3200MHz\n\nIn perfecte staat in originele verpakking en amper gebruikt.\n\nPrijs is per stuk. Ik heb er 2 liggen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-15T12:00:04Z",
    "price_history": [
@@ -54720,7 +54720,7 @@
    "description": "16gb (2x8gb) DDR4 CORSAIR VENGEANCE LPX 2666mhz CAS 16\n Telefoon: 06 87 95 59 74\n\n ZIE OOK MIJN OVERIGE ADVERTENTIES MET MEER PC ONDERDELEN EN COMPLETE PC's. \n\n Zo goed als nieuw! Werkend te zien ! \n(de bescherm stickertjes zitten nog op de logo's)\n\n € 90 euro is de vaste ophaalprijs. \n\n Model: CMK16GX4M2A2666C16\n Version: 3.31\nSpanning: 1.20V",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-15T12:00:04Z",
    "price_history": [
@@ -54919,7 +54919,7 @@
    "description": "20 keer NUC Mini PC Celeron 8GB 128GB SSD 2x HDMI 4K WiFi\n\nCompacte NUC mini PC, zuinig en stil. Hij is zo klein als een boterhamtrommel en verbruikt maar ongeveer 10 watt. Getest en werkend. 20 stuks beschikbaar.\n\n\nElke nuc wordt geleverd met adapter. Alle apparaten zijn gewiped ( of W11 ) en klaar voor je eigen besturingssysteem (Windows, Linux, ThinPro, home assistant enz.).\n\nIdeaal als:\n\n• Home Assistant server\n• Pi-hole / AdGuard\n• Mediaspeler of kantoor-pc\n• Kiosk- of kassasysteem\n• Zuinige thuisserver\n\n🔹 SPECIFICATIES\n- Processor: Celeron J4005, 2 cores, 2,0 tot 2,7 GHz\n- Geheugen: 8 GB DDR4\n- Opslag: 128 GB SSD (256 GB mogelijk voor €16 extra)\n- Grafisch: UHD 600, 4K-ondersteuning\n- Draadloos: WiFi en Bluetooth ingebouwd\n- Besturingssysteem: schoon gewist, op verzoek geleverd met Windows 10 of Windows 11\n\n🔌 AANSLUITINGEN\n- Voor: 2x USB 3.0 (waarvan 1 laadpoort) en aan/uit-knop\n- Achter: 2x USB 3.0, 2x HDMI (4K, twee schermen tegelijk) en Gigabit netwerk\n- Zijkant: SD-kaartlezer\n\n💡 IDEAAL VOOR\n- Mediaspeler voor Kodi, Plex of Netflix op je tv\n- Home Assistant, Pi-hole of een kleine thuisserver\n- Kassasysteem, informatiescherm of eenvoudige kantoor-pc\n- Internetten, e-mail en YouTube\n\n📦 INCLUSIEF\n- Voedingsadapter\n\n💶 PRIJS (per stuk)\n- 128 GB SSD: €99\n- 256 GB SSD: €115\n\n✅ Zakelijk verkoper, getest\n✅ Ophalen in Haarlem, testen ter plaatse mag\n✅ Verzenden kan in overleg\n\nGroet, Jaap",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-15T12:00:04Z",
    "price_history": [
@@ -54981,8 +54981,8 @@
    "description": "Te koop aangeboden: een goed werkende SK Hynix 8GB DDR4 SO-DIMM RAM module (HMA81GS6AFR8N-UH). Ideaal voor het upgraden van je laptop of kleine form-factor pc. Snelheid is 2400MHz (PC4-2400T). Verkeert in uitstekende staat en komt uit een rookvrije omgeving.",
    "detail": 2,
    "highest_bid": 20.0,
-   "last_seen": "2026-12-18T00:34:47Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-12-16T05:57:00Z",
    "price_history": [],
    "price_drop": false,
@@ -55009,8 +55009,8 @@
    "description": "Te koop aangeboden: verschillende 4GB DDR4 SODIMM geheugenmodules (RAM) voor laptops. Ideaal om uw laptop te upgraden of te voorzien van extra werkgeheugen. Het gaat om modules van betrouwbare merken zoals Samsung en Micron. De modules verkeren in goede staat en zijn uitvoerig getest. Prijs is per stuk, laat even weten welke u zoekt of hoeveel u er nodig heeft.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T00:34:47Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-12-16T05:57:00Z",
    "price_history": [
     [
@@ -55167,7 +55167,7 @@
    "description": "Macbook Air 15\" - Apple M2 8-Core - Apple 10-Core GPU - 8GB Ram - SSD 512GB - 2023\n\nPiekfijn, wordt geleverd met oplaadkabel. Hij werkt nog super, maar ik heb een laptop van mijn werk gekregen dus deze is overbodig geworden.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-16T05:57:00Z",
    "price_history": [],
@@ -55195,7 +55195,7 @@
    "description": "Set van 6 stuks Kingston KTD-PE313LV/16G DDR3 RAM geheugenmodules. Deze modules zijn ideaal voor het upgraden van servers, desktops of laptops die DDR3 geheugen ondersteunen. Elke module heeft een capaciteit van 16 GB en werkt op 1.35V. Ze zitten nog in de originele verpakking.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-16T05:57:00Z",
    "price_history": [
@@ -55254,7 +55254,7 @@
    "description": "Goed werkende originele TomTom GO navigatiesystemen te koop (zie foto's). Ideaal voor zorgeloos navigeren onderweg.\nKenmerken:\n\n Werkt volledig zonder internet: Geen mobiele data nodig, werkt direct via GPS. Uitbreidbaar geheugen: Voorzien van een geheugenkaartslot (MicroSD) voor wie extra opslag wenst. Helder touchscreen en eenvoudige bediening. \nBelangrijke informatie:\n\n Prijs: € 25,- per stuk. Wordt geleverd zonder oplader en zonder houder (alleen het toestel). Tip: Een geschikte kabel en autohouder zijn voor een klein prijsje verkrijgbaar bij o.a. de Action. \nBij interesse graag een berichtje sturen!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-16T05:57:00Z",
    "price_history": [],
@@ -55282,7 +55282,7 @@
    "description": "Te koop aangeboden: een prachtige Samsung Galaxy Z Fold8 in de kleur wit. De telefoon verkeert in nieuwe staat en wordt geleverd inclusief de originele doos.\n\nNa een aantal dagen gebruikt te hebben, vond ik het toch niks voor mij.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-16T05:57:00Z",
    "price_history": [],
@@ -55376,8 +55376,8 @@
    "description": "Micron SO-DIMM geheugenmodule voor laptop/mini-pc.\n\nSpecificaties:\n\n Merk: Micron Capaciteit: 4GB (1RX16) Type / snelheid: DDR4 (PC4-2666V-SC0-11) Model / onderdeelnummer: MTA4ATF51264HZ-2G6E1 \n\nBieden exclusief verzendkosten.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T00:34:47Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-12-16T17:14:07Z",
    "price_history": [],
    "price_drop": false,
@@ -55498,8 +55498,8 @@
    "description": "Te koop aangeboden: twee Samsung RAM geheugenmodules van elk 4GB (8GB totaal). Het gaat om DDR4 SO-DIMM geheugen (2666 MHz / PC4-2666V), ideaal voor het uitbreiden of upgraden van je laptop of een geschikte Apple iMac.\nGeschikt voor o.a.:\n• Laptops met DDR4 SO-DIMM geheugensloten\n• Apple iMac 27-inch (2017, 2019 en 2020)\n• Apple iMac 21,5-inch (2017 en 2019)\nSpecificaties:\n• Merk: Samsung\n• Capaciteit: 2x 4GB (8GB totaal)\n• Type: DDR4 SO-DIMM (260-pins)\n• Snelheid: 2666 MHz (PC4-2666V)\n• Modelnummer: M471A5244CB0-CTD\nBeide modules verkeren in uitstekende, 100% werkende staat. Alleen op te halen in Groningen (wordt niet verzonden).\nOok geschikt als werkgeheugen of RAM upgrade voor een laptop, notebook, mini PC of Apple iMac (2017, 2019, 2020) die gebruikmaakt van DDR4 SO-DIMM (2666 MHz / PC4-21300 / PC4-2666V) geheugenmodules van 2x4GB (8GB totaal).",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-17T19:44:41Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-12-16T17:14:07Z",
    "price_history": [
     [
@@ -55512,7 +55512,7 @@
    "price_each": 15.0,
    "price_total": 15.0,
    "metric": 15.0,
-   "deal": false
+   "deal": true
   },
   "mp-m2471137899": {
    "title": "Crucial 3x16GB) DDR4 2400MHz SODIMM Geheugen",
@@ -55531,7 +55531,7 @@
    "description": "Te koop aangeboden: een set van 3 Crucial SODIMM DDR4 geheugenmodules van elk 16GB, wat neerkomt op een totale capaciteit van 48GB. De snelheid is 2400MHz (CL17). Ideaal om uw laptop/pc/mac te upgraden voor betere prestaties en multitasking. Verkeren in uitstekende en werkende staat.\n\nLos ook verkrijgbaar",
    "detail": 2,
    "highest_bid": 99.0,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-16T17:14:07Z",
    "price_history": [],
@@ -55719,7 +55719,7 @@
    "description": "G.Skill Trident Z5 RGB 96GB (2x48GB) of 192GB (4x48GB) DDR5-6400 CL32 (F5-6400J3239F48GX2-TZ5RK) – Bewezen stabiel op 6400 MT/s!\n\nVanwege het inkrimpen van mijn workstation bied ik mijn zeldzame en uiterst snelle G.Skill Trident Z5 RGB DDR5-6400 CL32 werkgeheugen aan.\nMomenteel zijn deze 96GB (2x48GB) kits nergens in Nederland of Europa leverbaar vanwege de extreme schaarste aan high-density DDR5-chips. Ideaal voor lokale AI-modellen (LLM's), 3D-rendering, zware videobewerking of virtualisatie.\n Specificaties per kit (96 GB): \n\n\n Modelnummer: F5-6400J3239F48GX2-TZ5RK Capaciteit: 96 GB (2x 48 GB modules) Snelheid & Timings: 6400 MT/s | CL32-39-39-102 | 1.40V Kleur: Zwart met RGB-verlichting (Intel XMP 3.0) \n Verkoopopties & Prijzen: \n\n\n Optie 1 (Voorkeur) – 1x 96 GB kit (2x 48 GB): € 2.750,- \nIk verkoop het liefst één kit van 96 GB, zodat ik zelf nog 96 GB overhoud om mijn eigen systeem draaiende te houden.\n\n Optie 2 – Volledige 192 GB set (4x 48 GB): (of met inruil) \nHeb je voor jouw project of AI-server echt de volledige 192 GB nodig? Dat is bespreekbaar voor € 6.750,- ( meerprijs bovenop de enkele kit omdat ik vervangende moet kopen), of met inruil van een net DDR5-setje met lagere capaciteit (bijv. 32 GB of 64 GB DDR5) met bijbetaling, zodat ik mijn eigen pc kan blijven gebruiken.\n\n Optioneel – ASUS ProArt Z890-CREATOR WIFI moederbord: + € 450,- \nBij overname van het geheugen is mijn bijpassende ASUS ProArt Z890-CREATOR WIFI moederbord optioneel mee over te nemen. Dit is een vervangend exemplaar dat ik via een officiële RMA-procedure rechtstreeks van het ASUS-servicecentrum in Tsjechië heb ontvangen. Het bord verkeert in absolute topstaat.\n Groot voordeel: Zie de bijgevoegde CPU-Z screenshot als bewijs dat alle vier de modules (192 GB) samen op dit exacte bord stabiel op de volle 6400 MT/s CL32 draaien (wat normaal gesproken erg lastig is bij 4x 48 GB).\n Staat & Levering: \n\n\n Het geheugen is 100% werkend en stabiel getest (zie screenshots van CPU-Z en systeemuitdraai). Wordt geleverd zonder aankoopfactuur. Ophalen in Zandvoort heeft gezien de waarde sterk de voorkeur, zodat je het werkend kunt zien. Verzekerd verzenden is uiteraard ook mogelijk op kosten en risico van de koper. \nBij serieuze interesse of een goed inruilvoorstel hoor ik het graag via een bericht!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-16T17:14:07Z",
    "price_history": [],
@@ -55748,7 +55748,7 @@
    "description": "Mac Mini M4 \n\n\n 16GB geheugen 1TB SSD 10Gb Ethernet poort 3 Thunderbolt 4-poorten, 1 HDMI-poort 2 USB‑C-poorten 1 mini-jack-aansluiting In perfecte staat In originele doos met originele stroomkabel Heeft nog AppleCare+ tot 27 december 2027 Uitsluitend ophalen zodat u ziet wat u koopt",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-16T17:14:07Z",
    "price_history": [],
@@ -55803,7 +55803,7 @@
    "description": "Opel Vivaro dubbel cabine Bus is goed onderhouden, is gebruikt voor personenvervoer ( woon / werkverkeer )\n\nprijs € 17.500 excl. BTW",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-16T17:14:07Z",
    "price_history": [],
@@ -55831,7 +55831,7 @@
    "description": "Een goed werkende IROAD X10 4K Dual Dashcam set. Deze hoogwaardige dashcam filmt zowel voor als achter de auto in haarscherpe resolutie en is ideaal voor tijdens het rijden én voor 24/7 parkeerbeveiliging.\nBelangrijkste kenmerken:\n• Beeldkwaliteit: Voorcamera in 4K UHD (3840x2160p) en achtercamera in Full HD (1080p) met Sony STARVIS-sensoren voor helder nachtzicht.\n• Parkeermodus: Ondersteunt 24/7 bewaking met bewegings- en impactdetectie (inclusief ingebouwde accubescherming).\n• GPS & ADAS: Inclusief externe GPS-module voor snelheids- en locatieregistratie en rijhulpsystemen (rijbaanassistentie en botsingswaarschuwing).\n• Wifi & App: Eenvoudig beelden terugkijken en downloaden op je smartphone via de gratis IROAD-app.\nComplete inhoud:\n• IROAD X10 4K voorcamera + raamhouder\n• IROAD Full HD achtercamera + verbindingskabel\n• Externe GPS-module\n• IROAD 32GB microSD-kaart\n• Originele doos, Quick Start-handleiding en garantiekaart\nDe gehele set verkeert in uitstekende staat en zit netjes in de originele verpakking.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-16T17:14:07Z",
    "price_history": [
@@ -55868,8 +55868,8 @@
    "description": "Apple Mac Studio (2022), M1 Max, 32GB RAM, 512GB SSD\n\nTe koop: mijn Apple Mac Studio uit 2022 met M1 Max chip, 32GB RAM en 512GB SSD. Gebruikt voor lichte videobewerking, dus nooit zwaar belast. Werkt perfect.\n\n• Apple toetsenbord en Apple muis gratis erbij\n• Lichte gebruikssporen op de behuizing doordat hij in een rack heeft gestaan (zie foto's), geen invloed op de werking\n• Rookvrije omgeving\n• Zonder originele doos\n• Volledig gewist en opnieuw geïnstalleerd",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-17T05:51:41Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-12-16T17:14:07Z",
    "price_history": [],
    "price_drop": false,
@@ -55929,8 +55929,8 @@
    "description": "Kingston HP26D4S9S8ME-8 (HP Spare: 937236-855 / 9995624-E53.A00G)\n+\nKingston HP26D4S9S8MD-8 (HP Spare: 937236-855 / 9995624-E47.A00G)\n\n• Capacity: 16GB total (2x 8GB sticks)\n• Memory Type: DDR4 SDRAM (260-pin SO-DIMM for laptops & mini PCs)\n• Speed: 2666 MHz (PC4-2666V / PC4-21300)\n• Timings & Latency: CL19\n• Rank: 1Rx8 (Single Rank)\n• Error Checking: Non-ECC, Unbuffered\n• Voltage: 1.2V\n\n2x SK hynix HMA81GS6DJR8N-VK\n• Capacity: 16GB total (2x 8GB sticks)\n• Memory Type: DDR4 SDRAM (260-pin SO-DIMM for laptops & mini PCs)\n• Speed: 2666 MHz (PC4-2666V / PC4-21300)\n• Timings & Latency: CL19\n• Rank: 1Rx8 (Single Rank)\n• Error Checking: Non-ECC, Unbuffered\n• Voltage: 1.2V",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T00:34:47Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-12-17T00:04:59Z",
    "price_history": [
     [
@@ -56032,7 +56032,7 @@
    "description": "Aangeboden i.v.m. vervanging door nieuwe type en is incl. orginele koeling fan. Specs AMD Ryzen 5 2600X;\n\n- Socket: AM4\n- Cores: 6\n- Klokfrequentie: 3,6 tot 4,2 max GHz\n- RAM: DDR4-2933 max. 64 Gb\n- Watt: 95W\n- GPU: onboard Nee\n- CPU fan: JA\n\nCPU is niet gebruikt voor overclocking en/of mining!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-17T00:04:59Z",
    "price_history": [
@@ -56127,7 +56127,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-17T00:04:59Z",
    "price_history": [],
    "price_drop": false,
@@ -56155,7 +56155,7 @@
    "description": "Samsung 32 inch Full HD LED-televisie, type UE32D5000, inclusief afstandsbediening en tv-voet.\n\nDe tv werkt nog, maar het beeld knippert af en toe. Mogelijk door verouderde of defecte LED-strips van de achtergrondverlichting, maar een diagnose is niet gesteld.\n\nIdeaal als reservetoestel of voor iemand die graag knutselt of onderdelen nodig heeft.\n\nGegevens:\n- Merk: Samsung\n- Typenummer: UE32D5000\n- Modelcode: UE32D5000PWXXN\n- Versie: 02\n- Schermgrootte: 32 inch (Full HD, 1920x1080)\n- Inclusief afstandsbediening en voet",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-17T00:04:59Z",
    "price_history": [
@@ -56169,7 +56169,7 @@
    "price_each": 50.0,
    "price_total": 50.0,
    "metric": 50.0,
-   "deal": true
+   "deal": false
   },
   "mp-m2477511130": {
    "title": "SK Hynix 8GB DDR4 SO-DIMM Laptop Geheugen",
@@ -56178,7 +56178,7 @@
    "city": "Groningen",
    "seller": "steef",
    "source": "marktplaats",
-   "posted": "Eergisteren",
+   "posted": "15 dec 26",
    "price": 27.5,
    "price_type": "MIN_BID",
    "reserved": false,
@@ -56188,8 +56188,8 @@
    "description": "Te koop aangeboden: een betrouwbare SK Hynix 8GB DDR4 SO-DIMM RAM module Ideaal voor het upgraden van uw laptop of mini-PC. Het geheugen is in uitstekende staat en werkt volledig naar behoren. Perfect om uw systeem sneller en responsiever te maken bij multitasking.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-17T19:44:41Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-12-17T05:51:41Z",
    "price_history": [
     [
@@ -56202,7 +56202,7 @@
    "price_each": 27.5,
    "price_total": 27.5,
    "metric": 27.5,
-   "deal": false
+   "deal": true
   },
   "mp-m2467367827": {
    "title": "Sodimm modules, 8GB, 16gb  (laptop)",
@@ -56214,14 +56214,14 @@
    "posted": "Vandaag",
    "price": 25.0,
    "price_type": "FIXED",
-   "reserved": false,
+   "reserved": true,
    "attrs": {
     "condition": "Gebruikt"
    },
    "description": "Meerdere modules is het aanbod.\n\n8GB module = €25,00\n16GB module = €59,00\nZie afbeeldingen en maak Uw keuze\n\nZie tevens mijn andere advertenties",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-17T13:03:23Z",
    "price_history": [
@@ -56235,7 +56235,7 @@
    "price_each": 25.0,
    "price_total": 25.0,
    "metric": 25.0,
-   "deal": true
+   "deal": false
   },
   "mp-m2456285346": {
    "title": "HP OMEN 15 gaminglaptop | Ryzen 7 | 16 GB RAM | 512 GB SSD",
@@ -56254,7 +56254,7 @@
    "description": "HP OMEN 15 gaminglaptop | Ryzen 7 | 16 GB RAM | 512 GB SSD\n\nHP OMEN 15-dc0800nd gaminglaptop.\n\nDe laptop is teruggezet naar fabrieksinstellingen, zodat de nieuwe eigenaar hem zelf kan instellen.oplader en accessoires zitten erbij. De behuizing heeft enkele gebruikssporen, zie de foto’s.\n\nSpecificaties:\n\n- AMD Ryzen 7 4800H-processor\n- 16 GB DDR4-werkgeheugen\n- 512 GB SSD-opslag\n- NVIDIA GeForce GTX-videokaart\n- 15,6 inch Full HD-scherm\n- QWERTY-toetsenbord\n- Bang & Olufsen-audio\n- USB-A, USB-C, HDMI en netwerkaansluiting\n\nBij interesse of vragen kun je gerust een bericht sturen!",
    "detail": 2,
    "highest_bid": 400.0,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-17T13:03:23Z",
    "price_history": [],
@@ -56315,7 +56315,7 @@
    "description": "Apple iPhone 16 Pro – 128GB – Wit Titanium – 91% batterijconditie\n\nBij deze aangeboden: een Apple iPhone 16 Pro met 128GB opslag in de kleur Wit Titanium (White Titanium).\n\nDe iPhone is altijd zorgvuldig behandeld en vanaf de eerste dag gebruikt met een beschermhoesje en screenprotector. Het toestel verkeert in nette staat en heeft nog een goede batterijconditie van 91%.\n\nSpecificaties:\n\nModel: Apple iPhone 16 Pro\nKleur: Wit Titanium\nOpslagcapaciteit: 128GB\nBatterijconditie: 91%\nAantal laadcycli: 698\nScherm: 6,3 inch Super Retina XDR OLED met 120Hz ProMotion\nProcessor: Apple A18 Pro\nCamera: 48 MP Pro-camerasysteem\nAansluiting: USB-C\nOndersteuning voor Face ID, 5G en MagSafe\n\nWordt geleverd inclusief:\n\nApple iPhone 16 Pro 128GB\nOriginele verpakking\nZwart beschermhoesje\n\nDe batterijconditie en opslagcapaciteit zijn zichtbaar op de bijgevoegde foto’s.\n\nHet toestel mag bij het ophalen uiteraard worden bekeken en getest.\n\nBij interesse of vragen mag je gerust een bericht sturen. Graag alleen serieuze biedingen.",
    "detail": 2,
    "highest_bid": 575.0,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-17T13:03:23Z",
    "price_history": [],
@@ -56343,7 +56343,7 @@
    "description": "Nintendo Switch OLED in goede staat en werkt volledig naar behoren.\n\nDe bundel wordt geleverd met:\n\n- Mario Kart-game\n- 2 Joy-Con-stuurwielhouders\n- Nieuwe screenprotector\n- 32GB SD-kaart voor extra opslagruimte\n\nHet scherm is krasvrij.\n\nPrijs: €200 (vaste prijs, exclusief verzendkosten).\n\nOphalen is ook mogelijk in Eindhoven.\n\nBekijk ook mijn andere advertenties voor meer Nintendo Switch-consoles en games!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-17T13:03:23Z",
    "price_history": [
@@ -56404,7 +56404,7 @@
    "description": "Vandaag een nieuwe laptop gekocht en meteen geheugen geupgrade. Het originele reepje ram is nu over. Komt uit een acer aspire al15-47p-r2lk",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-17T19:44:41Z",
    "price_history": [
@@ -56418,7 +56418,7 @@
    "price_each": 50.0,
    "price_total": 50.0,
    "metric": 50.0,
-   "deal": true
+   "deal": false
   },
   "mp-m2478046917": {
    "title": "5x 8GB DDR3 / DDR4 So-Dimm Laptop RAM Geheugen",
@@ -56568,7 +56568,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-17T19:44:41Z",
    "price_history": [],
    "price_drop": false,
@@ -56595,7 +56595,7 @@
    "description": "Compacte, betrouwbare Mac mini voor thuis, studie, administratie en licht zakelijk gebruik. Ook geschikt als mediaserver , thuisserver - home-assistant of voor AI-toepassingen zoals Clawdbot. macOS Monterey (12.7.6) staat erop en hij is direct klaar voor gebruik.\n\n Specificaties \nApple Mac mini (Late 2014)2.6 GHz dual-core Intel Core i58GB DDR31TB HDD\n Inbegrepen: Mac mini + voedingskabel\n\nStaffel:\n4 of meer - €90,00\n10 t/m 20 - €75,00\n20+ - €65,00\n\nPrijs per stuk, inclusief btw en gratis aangetekende verzending . Ophalen in Moordrecht op afspraak. Meerdere stuks beschikbaar.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-17T19:44:41Z",
    "price_history": [
@@ -56688,8 +56688,8 @@
    "description": "Hierbij aangeboden een set van in totaal 12 stuks DDR4 SODIMM geheugenmodules van elk 4GB, geschikt voor laptops. Het betreft de volgende specificaties: 8 stuks DDR4 SODIMM 2400T en 4 stuks DDR4 SODIMM 2666. Ideaal voor het upgraden van meerdere laptops of het uitbreiden van je werkgeheugen. Werken uitstekend en worden bij voorkeur in één koop aangeboden, maar los overnemen is in overleg ook mogelijk.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T00:34:47Z",
-   "active": false,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
    "first_seen": "2026-12-18T00:34:47Z",
    "price_history": [],
    "price_drop": false,
@@ -56717,7 +56717,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-18T00:34:47Z",
    "price_history": [
     [
@@ -56806,7 +56806,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-18T00:34:47Z",
    "price_history": [
     [
@@ -56871,7 +56871,7 @@
    "description": "In Empire Gaming behuizing:\n\nAsrock itx moederbord met WIFI en Bluetooth \n\nIntel Core i5 10400F cpu 4.3 ghx\n\nCorsair 16 GB DDR4 RAM\n\n Naar keuze AMD RX 480 8 GB DDR5 of MSI GTX 1650 4 GB DDR6 \n\nSamsung M2 Nvme EVO 970 1 TB SSD\n Er is een 2e M2 slot nog vrij! \n\nCoolerMaster MWE voeding 550 watt GOLD\n Volledig modulair en met alle kabels\n\n4 ARGB Fans regelbaar in kleur\n\nWindows 11 26H2 en Office 2024\n\nNieuwstaat\n\n Bieden naar waarde graag!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-18T09:35:24Z",
+   "last_seen": "2026-12-18T17:43:06Z",
    "active": true,
    "first_seen": "2026-12-18T09:35:24Z",
    "price_history": [],
@@ -56900,7 +56900,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-18T09:35:24Z",
    "price_history": [
     [
@@ -56933,7 +56933,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-18T09:35:24Z",
    "price_history": [],
    "price_drop": false,
@@ -56961,7 +56961,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-18T09:35:24Z",
    "price_history": [
     [
@@ -56995,7 +56995,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-18T09:35:24Z",
    "price_history": [],
    "price_drop": false,
@@ -57023,7 +57023,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-18T09:35:24Z",
    "price_history": [],
    "price_drop": false,
@@ -57051,7 +57051,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-18T09:35:24Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-18T09:35:24Z",
    "price_history": [
     [
@@ -57064,6 +57064,377 @@
    "price_each": 100.0,
    "price_total": 100.0,
    "metric": 100.0,
+   "deal": false
+  },
+  "mp-m2478353974": {
+   "title": "Verschillende DDR4 SODIMM 4GB - €10 per stuk",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2478353974-verschillende-ddr4-sodimm-4gb-10-per-stuk",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4b7a5108-a247-46f3-a4af-210f249ef23b?rule=ecg_mp_eps$_82.jpg",
+   "city": "Wateringen",
+   "seller": "Bram van der Velde",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 110.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "Een verzameling van diverse 4GB DDR4 SODIMM RAM geheugenmodules, geschikt voor laptops. Merken omvatten onder andere Micron, Samsung en Ramaxel, met snelheden variërend van 2400MHz tot 3200MHz. Alle modules verkeren in goede en werkende staat, ideaal voor het upgraden van uw laptop.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [
+    [
+     "2026-12-18T17:43:06Z",
+     110.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 110.0,
+   "price_total": 110.0,
+   "metric": 110.0,
+   "deal": false
+  },
+  "mp-m2478333385": {
+   "title": "2x 8GB DDR4 laptop RAM (16GB) – Micron 2400",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2478333385-2x-8gb-ddr4-laptop-ram-16gb-micron-2400",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5c739202-584e-4ba9-9f90-a001cb3a9089?rule=ecg_mp_eps$_82.jpg",
+   "city": "Breda",
+   "seller": "Bas Moerland",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "2x 8gb micron ddr4-2400 so-dimm (mta8atf1g64hz-2g3b1). Uit mijn hp pavilion 15-bc076nd uit 2016",
+   "detail": 2,
+   "highest_bid": 20.0,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "price_each": null,
+   "price_total": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2478311910": {
+   "title": "SK Hynix 8GB DDR4 2666MHz SODIMM laptop geheugen",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2478311910-sk-hynix-8gb-ddr4-2666mhz-sodimm-laptop-geheugen",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/89f6aaf2-fdb7-4ad8-a3ea-71ab66d42969?rule=ecg_mp_eps$_82.jpg",
+   "city": "Oostdijk",
+   "seller": "Bennie",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 30.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "SK Hynix 8GB DDR4 2666MHZ sodimm laptop geheugen.\n\nExacte type HMA81GS6DJR8N-VK N0 AD\n\nVaste prijs exclusief eventuele verzendkosten. Kan al verzonden worden voor 3 euro met postzegels.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [
+    [
+     "2026-12-18T17:43:06Z",
+     30.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 30.0,
+   "price_total": 30.0,
+   "metric": 30.0,
+   "deal": true
+  },
+  "mp-m2478305074": {
+   "title": "Ramaxel 8GB DDR4 SO-DIMM 2666MHz Laptop Geheugen",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2478305074-ramaxel-8gb-ddr4-so-dimm-2666mhz-laptop-geheugen",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5be4616b-488e-43d1-a41d-4b28a2aff9f0?rule=ecg_mp_eps$_82.jpg",
+   "city": "Bennekom",
+   "seller": "Bas Rietveld",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 18.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "Te koop aangeboden: een gebruikte Ramaxel 8GB DDR4 SO-DIMM geheugenmodule (RAM). Dit werkgeheugen heeft een snelheid van 2666MHz en is ideaal voor het upgraden van je laptop. De module is getest en werkt volledig naar behoren. Perfect om je laptop sneller te maken voor multitasking of alledaags gebruik.",
+   "detail": 2,
+   "highest_bid": 12.0,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [
+    [
+     "2026-12-18T17:43:06Z",
+     18.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 18.0,
+   "price_total": 18.0,
+   "metric": 18.0,
+   "deal": true
+  },
+  "mp-m2478185832": {
+   "title": "2x 16GB DDR4 SO-DIMM Laptop Geheugen (32GB Totaal)",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2478185832-2x-16gb-ddr4-so-dimm-laptop-geheugen-32gb-totaal",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/772321dd-2192-4faa-b621-0c67c3457ef6?rule=ecg_mp_eps$_82.jpg",
+   "city": "Nijmegen",
+   "seller": "Dero",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 95.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Te koop aangeboden: een set van twee SO-DIMM RAM modules van elk 16GB, goed voor in totaal 32GB aan geheugen. Het betreft DDR4 geheugenmodules (PC4-2666V en PC4-2400T van respectievelijk SK hynix en Samsung) specifiek geschikt voor laptops. Beide modules verkeren in uitstekende, werkende staat en zijn ideaal om je laptop te upgraden voor betere prestaties en multitasking.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [
+    [
+     "2026-12-18T17:43:06Z",
+     95.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 95.0,
+   "price_total": 95.0,
+   "metric": 95.0,
+   "deal": false
+  },
+  "mp-m2478158232": {
+   "title": "3x 8GB DDR4 SO-DIMM Laptop Geheugen (24GB Totaal)",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2478158232-3x-8gb-ddr4-so-dimm-laptop-geheugen-24gb-totaal",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0701995d-f869-495f-9ab6-39b394a8f19f?rule=ecg_mp_eps$_82.jpg",
+   "city": "Amsterdam",
+   "seller": "IT-Experts Amsterdam",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 119.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Te koop aangeboden: een set van drie SO-DIMM DDR4 geheugenmodules van elk 8GB (totaal 24GB). Het gaat om betrouwbare modules van bekende merken zoals SK hynix, Samsung en Ramaxel, ideaal voor het upgraden van een laptop of mini-PC. Alle modules verkeren in uitstekende en werkende staat.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [
+    [
+     "2026-12-18T17:43:06Z",
+     119.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 119.0,
+   "price_total": 119.0,
+   "metric": 119.0,
+   "deal": false
+  },
+  "mp-m2478286333": {
+   "title": "HPE / Samsung 16GB DDR4-2133 ECC Registered RDIMM",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2478286333-hpe-samsung-16gb-ddr4-2133-ecc-registered-rdimm",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bc365f52-4782-48dd-87ff-6ac78ee1a7a6?rule=ecg_mp_eps$_82.jpg",
+   "city": "Tiel",
+   "seller": "jess Brinck",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "Te koop aangeboden: 16 STUKS! etrouwbare HPE / Samsung 16GB DDR4-2133 ECC Registered servergeheugenmodule (RDIMM). Onderdeelnummer 752369-081 / Samsung M393A2G40DB0-CPB0Q. Ideaal voor het uitbreiden of upgraden van servers en enterprise-systemen. Verkeert in goede en werkende staat.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "price_each": null,
+   "price_total": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2478276525": {
+   "title": "2x Acer Aspire 3 Laptops (A315-31 & A315-21)",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/windows-laptops/m2478276525-2x-acer-aspire-3-laptops-a315-31-a315-21",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9c0ec368-1265-4e53-98e7-4719e89bf488?rule=ecg_mp_eps$_82.jpg",
+   "city": "Eindhoven",
+   "seller": "blokje",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 75.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "Hierbij worden twee Acer Aspire 3 laptops aangeboden. Het betreft model A315-31-C3PK (met Intel Celeron N3350 en 4GB DDR3L RAM) en model A315-21-24HD (met AMD E2-9000 en 4GB DDR4 RAM). Één met Windows en één met linux unbunti Beide laptops zijn voorzien van een snelle 128GB SSD en een 15 inch scherm. Ideaal voor alledaagse taken zoals surfen, tekstverwerking en studie. Ze verkeren in goede, gebruikte staat en worden geleverd met één oplader.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [
+    [
+     "2026-12-18T17:43:06Z",
+     75.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 75.0,
+   "price_total": 75.0,
+   "metric": 75.0,
+   "deal": false
+  },
+  "mp-m2478389730": {
+   "title": "Gaming PC | RTX 2070 Super | intel i7-10700K | 16 GB DR4",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/desktop-pc-s/m2478389730-gaming-pc-rtx-2070-super-intel-i7-10700k-16-gb-dr4",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8ceb3b34-e36f-4b70-9431-6b24d18e7212?rule=ecg_mp_eps$_82.jpg",
+   "city": "'s-Gravenhage",
+   "seller": "DB",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "A gaming PC in good condition. Full specifications:\nEen gaming-pc in goede staat. Volledige specificaties:\n\nGPU: Gigabyte rtx 2070 super\n\nCPU: Intel i7-10700K\n\nRAM: 16GB DDR4\n\nStorage: 512 GB\n\nMotherboard: Asus b650\n\nPSU: Antec VP600P (600 W)\n\nThe computer was taken apart and cleaned, CPU and GPU recently repasted. The last picture has recent GPU benchmarks on Steel Nomad.\n\nDe computer is uit elkaar gehaald en schoongemaakt; de CPU en GPU zijn onlangs voorzien van nieuwe koelpasta. De laatste afbeelding toont recente GPU-benchmarks in Steel Nomad.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "price_each": null,
+   "price_total": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2478364014": {
+   "title": "16 gb 3200mhz ddr4 ram",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/desktop-pc-s/m2478364014-16-gb-3200mhz-ddr4-ram",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5b6ae12d-5601-43f8-9fc5-fec0417c4a15?rule=ecg_mp_eps$_82.jpg",
+   "city": "Driebergen-Rijsenburg",
+   "seller": "Jille",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Ddr4 3200mhz weinig gebruikt werkt perfect",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "price_each": null,
+   "price_total": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2476742761": {
+   "title": "i7-6700K + MSI Z170A Tomahawk + 16GB Corsair DDR4 3000MHz",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/moederborden/m2476742761-i7-6700k-msi-z170a-tomahawk-16gb-corsair-ddr4-3000mhz",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8870b4d9-8caf-42b9-afb3-52e49bd0a8eb?rule=ecg_mp_eps$_82.jpg",
+   "city": "Ommen",
+   "seller": "Jack jack",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 165.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "Te koop als set:\n- Intel Core i7-6700K processor (4 cores / 8 threads, 4.0GHz, turbo 4.2GHz, socket LGA1151)\n- MSI Z170A Tomahawk moederbord (LGA1151, DDR4, ATX)\n- Corsair Vengeance LPX 16GB (2x8GB) DDR4 3000MHz CL15\n\nDe set bestaat uit de processor, het moederbord en het RAM-geheugen samen. De prijs van €165 is vast, niet onderhandelbaar. Het RAM is apart te koop voor €75.\n\nDe set werkt 100% goed. Ik verkoop hem omdat ik ben overgestapt op een nieuw platform en deze onderdelen niet meer nodig heb.\n\nDe originele dozen zijn er niet meer bij, omdat de computer lang geleden is gekocht.\n\nLet op: de videokaart hoort niet bij deze set.\n\nOphalen in Ommen of verzenden op kosten van de koper.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [
+    [
+     "2026-12-18T17:43:06Z",
+     165.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 165.0,
+   "price_total": 165.0,
+   "metric": 165.0,
+   "deal": false
+  },
+  "mp-m2478378620": {
+   "title": "Macbook Air M1 13\" in nieuwstaat",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/apple-macbooks/m2478378620-macbook-air-m1-13-in-nieuwstaat",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a91dfcac-2c1a-4d6a-a034-380f66a0df74?rule=ecg_mp_eps$_82.jpg",
+   "city": "Brummen",
+   "seller": "beeage",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Ik verkoop mijn in perfecte staat verkerende MB Air M1. 8gb RAM,\n256 gb SSD\n\nLaptop is vanaf dag 1 ( 17 januari 2923) beschermd met een screenprotector, toetsenbord-protector en een hard plastic cover (zie foto's).\nBatterij % is 87. Inclusief USB-C kabel van 2 mtr.\nDe Apple watch series 5 komt er gratis bij en werkt nog prima, wel gebruikssporen.\nBiedingen vanaf € 300",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-18T17:43:06Z",
+   "active": true,
+   "first_seen": "2026-12-18T17:43:06Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "price_each": null,
+   "price_total": null,
+   "metric": null,
    "deal": false
   }
  }
