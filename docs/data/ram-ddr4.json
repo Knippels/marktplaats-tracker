@@ -12,9 +12,9 @@
   "16 GB",
   "32 GB"
  ],
- "deal_threshold": 25.0,
+ "deal_threshold": 33.75,
  "deal_rule": "goedkoopste 25%",
- "updated": "2026-12-26T09:58:10Z",
+ "updated": "2026-12-26T17:40:32Z",
  "last_run_complete": true,
  "history": [
   {
@@ -299,10 +299,10 @@
   },
   {
    "date": "2026-12-26",
-   "count": 37,
+   "count": 40,
    "min": 2.0,
-   "p25": 25.0,
-   "median": 60.0
+   "p25": 33.75,
+   "median": 62.5
   }
  ],
  "listings": {
@@ -812,7 +812,7 @@
    "description": "Sodim Ram 8GB DDR4 Geheugen\n\n\nSamsung 2666Mhz DDR4 8GB (Werkt)\nCrucial 2400Mhz DDR4 8 GB (Werkt) CL17\nMicron 3200Mhz DDR4 8GB (Werkt)\n\n\n\n\n(Los is mogelijk)\nSodim RAM 8 GB Samsung Crucial Micron 8GB Geheugen Ram Dimm Ram DDR4",
    "detail": 2,
    "highest_bid": 20.0,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [],
@@ -896,7 +896,7 @@
    "description": "1x8gb sodim ram laptop geheugen snelheid onbekend uit laptop gehaald door upgrade",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [],
@@ -924,7 +924,7 @@
    "description": "2x4gb laptop geheugen 2 verschillende sticks met verschillende snelheden",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [],
@@ -952,7 +952,7 @@
    "description": "Te koop: laptop geheugen 1x 16gb 3200mhz\n\nSpecificaties:\n\nTotaal geheugen: 16 GB\nDDR4\n3200MHZ\nGeschikt voor laptops met ddr4 ondersteuning\n\nHad er twee gekocht voor mijn laptop, een is overbodig.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [
@@ -985,7 +985,7 @@
    "description": "I am selling this ram. They are in best condition. I used them for a while in my laptop. One is samsung other one is apacer. They work together good because they have same specs.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [
@@ -1252,7 +1252,7 @@
    "description": "Zo goed als nieuw en helemaal gewist met weer een schone Windows 11 Pro installatie erop. Bios, Drivers en Windows zijn ook helemaal up to date. De laptop is alleen op te halen.\n\n Specificaties; \n\nProcessor; Tiende Generatie Intel Core i5 10310U bij 4,4 GHz\n\nOpslag; 256GB M.2 NVME SSD\n\nWerkgeheugen; 16GB DDR4\n\nVideokaart; Intel UHD Graphics\n\nBeeldscherm; AntiGloss FHD van 14\"\n\nOplader en Accu; Origineel en zo goed als nieuw\n\nAansluitingen; Wifi6, Bluetooth, USB-C met Thunderbolt, HDMI, Smartcardreader, 2x USB-A, VGA, Ethernet, Koptelefoon/Microfoon en Oplaadport.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [
@@ -2738,7 +2738,7 @@
    "description": "Keuken wrappen – geef je keuken een compleet nieuwe uitstraling! ✨\nWij wrappen keukenkasten, deuren en zijpanelen met hoogwaardige folie. Water-, hitte- en krasbestendig en makkelijk schoon te maken.\nStuur gerust foto’s van je keuken voor een vrijblijvende prijsopgave. 📸\n📞 WhatsApp: 0639072436",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-16T22:43:13Z",
    "price_history": [],
@@ -10990,7 +10990,7 @@
    "description": "DRK GPS® 7” & 9” Camper / Vrachtwagen Navigatie – Europa 2026.Q2 – Bluetooth – 16GB \n\nN OVEMBERACTIE: € 10 KORTING OP AL ONZE GPS-NAVIGATIESYSTEMEN! Geldig gedurende de hele maand november 2026. \n\n Kies zelf: 7 inch of 9 inch – Nu vanaf € 90! \n\nOp zoek naar een betrouwbaar navigatiesysteem voor uw camper, mobilhome, caravan, vrachtwagen of personenauto ?\n\nOntdek de DRK GPS® navigatiesystemen met de nieuwste HERE Europa 2026.Q2-kaarten , uitgebreide voertuiginstellingen,\nBluetooth handsfree bellen en ondersteuning voor een achteruitrijcamera.\n\nBeide modellen beschikken over dezelfde navigatiefuncties. U kiest eenvoudig het schermformaat dat het beste bij uw voertuig past.\n\n✅ 7 inch: Compact, overzichtelijk en gebruiksvriendelijk\n✅ 9 inch: Extra groot scherm voor maximaal overzicht onderweg\n\n DRK GPS® is een officieel geregistreerd merk. Met persoonlijke ondersteuning en gratis kaartupdate-service via DRK TECH.\n\n🗺️ Europa 2026.Q2 – HERE Navigatiekaarten\nBeide navigatiesystemen worden geleverd met de HERE Europa-kaartendatabase 2026.Q2.\n✓ Navigatie voor circa 50 Europese landen\n✓ Bijgewerkte wegen en nuttige plaatsen (POI's)\n✓ Campercontact en Campings Europa\n✓ Camperplaatsen, campings en overnachtingsplaatsen\n✓ Tankstations, parkeerplaatsen en servicestations\n✓ Snelheids- en flitspaalwaarschuwingen\n✓ Meertalige gesproken routebegeleiding\n✓ 2D- en 3D-kaartweergave\n✓ Automatische routeherberekening\n\nOnder andere geschikt voor reizen door België, Nederland, Duitsland, Frankrijk, Spanje, Italië, Oostenrijk, Zwitserland, Portugal en vele andere Europese landen.\n\n🚛 Speciale Navigatie voor Campers & Vrachtwagens\nDe DRK GPS® navigatiesystemen beschikken over uitgebreide voertuiginstellingen voor grotere voertuigen.\n\n Instelbare voertuiggegevens: \n✓ Hoogte\n✓ Breedte\n✓ Lengte\n✓ Gewicht\n✓ Aantal assen\n✓ Type lading\n\nDe navigatiesoftware kan op basis van beschikbare kaartgegevens rekening houden met lage bruggen, tunnels, gewichtsbeperkingen en wegen die minder geschikt zijn voor grotere voertuigen.\n\n Geschikt voor: \n✓ Campers en mobilhomes\n✓ Caravans en campervans\n✓ Vrachtwagens en transportvoertuigen\n✓ Personenauto's\n\n Belangrijk: voertuigspecifieke routes zijn afhankelijk van de beschikbare kaartgegevens. Volg altijd de officiële verkeersborden en wettelijke beperkingen. \n\n📍 Campercontact & Campings Europa Inbegrepen\nIdeaal voor camper- en caravanreizigers!\n Vind eenvoudig: \n✓ Camperplaatsen in Europa\n✓ Campings en kampeerterreinen\n✓ Overnachtingsplaatsen\n✓ Parkeerplaatsen voor mobilhomes\n✓ Camper-servicestations\n✓ Nuttige voorzieningen onderweg\n\n📱 Bluetooth Handsfree & Achteruitrijcamera\n\n Bluetooth handsfree bellen \nVerbind uw compatibele smartphone met het navigatiesysteem en telefoneer handsfree via de ingebouwde luidspreker.\n AV-IN aansluiting voor achteruitrijcamera \nBeide modellen ondersteunen een compatibele achteruitrijcamera. Ideaal voor campers, caravans en vrachtwagens.\n\n Optioneel verkrijgbaar: \n✓ Bedrade achteruitrijcamera – 12V/24V, nachtzich",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-18T20:31:12Z",
    "price_history": [
@@ -25092,7 +25092,7 @@
    "description": "16 gb 4x4gb",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-24T02:13:04Z",
    "price_history": [
@@ -27383,7 +27383,7 @@
    "description": "HP T630 Thin Client / Mini PC, compleet met voet en adapter.\n\nGrote aantallen beschikbaar: 50 stuks op voorraad!\n\nElke T630 wordt geleverd met originele voet en adapter. Alle apparaten zijn gewiped en klaar voor je eigen besturingssysteem (Windows, Linux, ThinPro, home assistant enz.).\n\nIdeaal als:\n\n• Home Assistant server\n• Pi-hole / AdGuard\n• Mediaspeler of kantoor-pc\n• Kiosk- of kassasysteem\n• Zuinige thuisserver\n\nSpecificaties:\n\n• AMD GX-420GI quad-core 2.0 GHz\n• AMD Radeon R7E graphics\n• 2x DisplayPort\n• Gigabit LAN\n• Volledig passief gekoeld, dus stil en zuinig\n\nKeuze uit:\n\n• 4GB RAM – 8GB SSD – €39,95\n• 4GB RAM – 32GB SSD – €49,95\n• 8GB RAM – 32GB SSD – €59,95\n• 8GB RAM – 128GB SSD – €79,95\n• 8GB RAM – 256GB SSD – €99,95\n\nDe HP T520 zowel de HP T620 Thinclient is ook in klein aantal beschikbaar.\n\nInteresse in meerdere stuks? neem contact op voor een staffelprijs.\n\nOphalen in Haarlem of verzenden is beide mogelijk.\n\nZakelijke verkoper, alles is getest\nTesten mag altijd\n\nGroet, Jaap",
    "detail": 2,
    "highest_bid": 59.95,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-24T13:42:54Z",
    "price_history": [
@@ -32563,7 +32563,7 @@
    "description": "Let op alleen geschikt voor laptop",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-11-26T16:53:41Z",
    "price_history": [
@@ -47805,7 +47805,7 @@
    "description": "Diverse So-Dimm geheugens te koop\n\n Kijk bij al mijn advertenties \n\n16GB (2x8GB)\nDDR3\n1600Mhz\n1,35 Volt\nDiverse merken en types\nGeteste geheugen",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-03T17:17:56Z",
    "price_history": [],
@@ -49603,7 +49603,7 @@
    "description": "27 RAM-modules (208 GB) te koop: DDR4 en DDR3 servergeheugen (ECC Registered), ECC unbuffered, desktop- en laptopgeheugen. Per stuk, per set of alles samen!\n\n📷 Op de foto's staat bij elke module een geel nummer, gelijk aan de nummers hieronder. Foto 1 is het overzicht van alles.\n\nOVERZICHT\n[1] 2x 8GB DDR4-2666 ECC REG – Samsung (foto 2)\n[2] 1x 16GB DDR4-2133 ECC REG – SK hynix (foto 2)\n[3] 1x 16GB DDR4-2133 ECC REG – Samsung (foto 2)\n[4] 4x 4GB DDR4-2400 desktop – Micron (foto 3 en 4)\n[5] 2x 4GB DDR4-2400 desktop – Kingston (foto 4)\n[6] 1x 8GB DDR4-2666 desktop – Kingston (foto 3)\n[7] 2x 16GB DDR3L-1600 ECC REG – SK hynix/HP (foto 5)\n[8] 2x 16GB DDR3L-1333 ECC REG – Nanya/HP (foto 5)\n[9] 4x 8GB DDR3-1600 ECC unbuffered – Kingston (foto 6)\n[10] 4x 2GB DDR3-1333 ECC unbuffered – Elpida (foto 7)\n[11] 2x 4GB DDR3-1600 desktop – Samsung (foto 6)\n[12] 2x 8GB DDR3L-1600 laptop SO-DIMM – Samsung (foto 8)\n\n■ DDR4 SERVER – ECC REGISTERED (RDIMM)\n288-pin · 1,2V\n\n[1] 2x Samsung 8GB 1Rx8 PC4-2666V · foto 2\nM393A1K43BB1-CTD · DDR4-2666 · CL19\n€27,50 per stuk · 2 voor €50\n\n[2] 1x SK hynix 16GB 2Rx4 PC4-2133P · foto 2\nHMA42GR7MFR4N-TF · DDR4-2133 · CL15\n€40\n\n[3] 1x Samsung 16GB 2Rx4 PC4-2133P · foto 2\nM393A2G40DB0-CPB · DDR4-2133 · CL15\n€40 · [2] + [3] samen (32GB) €75\n\nAlle 4 DDR4-servermodules (48GB): €120\n\nGeschikt voor o.a.:\n- Dell PowerEdge 13e/14e gen: R430, R630, R730(xd), T430, T630, R640, R740\n- HPE ProLiant Gen9: DL360, DL380, ML350\n- Supermicro X10DR/X10SR, X11DP/X11SP\n- Lenovo System x M5 / ThinkSystem\n- HP Z440/Z640/Z840\n- Dell Precision T5810/T7810/T7910\n- Lenovo ThinkStation P510/P710/P910\n- Chinese X99-borden (Huananzhi, Machinist, Jingsha) met Xeon E5 v3/v4\n- AMD EPYC\n⚠️ Werkt NIET in een gewone desktop of game-pc.\n\n■ DDR4 DESKTOP – NON-ECC (UDIMM)\n288-pin · 1,2V\n\n[4] 4x Micron 4GB 1Rx16 PC4-2400T · foto 3 en 4\nMTA4ATF51264AZ-2G3B1 · DDR4-2400 · CL17\n€10 per stuk · 2 voor €18 · 4 voor €35\n\n[5] 2x Kingston 4GB 1Rx16 PC4-2400 (HP) · foto 4\nHP24D4U7S1MBP-4 · DDR4-2400\n€10 per stuk · 2 voor €18\n\n[6] 1x Kingston 8GB 1Rx8 PC4-2666V (HP) · foto 3\nHP26D4U9S8HJ-8 · DDR4-2666 · CL19\n€25\n\nAlle 7 DDR4-desktopmodules (32GB): €70\n\nGeschikt voor o.a.:\n- Intel Core 6e t/m 11e gen (H110, B250, B360, Z390, B460, B560, Z590 enz.)\n- Intel 12e t/m 14e gen op DDR4-moederborden\n- AMD Ryzen AM4 (A320, B350, B450, B550, X470, X570)\n- Kantoor-pc's: HP ProDesk/EliteDesk, Dell OptiPlex, Lenovo ThinkCentre (tower/SFF, niet de Mini/Micro)\nDe HP-versies werken gewoon in elk merk pc.\nNiet voor laptops (die gebruiken SO-DIMM).\n\n■ DDR3 SERVER – ECC REGISTERED (RDIMM)\n240-pin · PC3L = 1,35V (werkt ook op 1,5V)\n\n[7] 2x SK hynix 16GB 2Rx4 PC3L-12800R · foto 5\nHMT42GR7AFR4A-PB · HP P/N 713756-081\nDDR3L-1600 · CL11 · HP SmartMemory\n€15 per stuk · 2 voor €27,50\n\n[8] 2x Nanya 16GB 2Rx4 PC3L-10600R · foto 5\nNT16GC72C4NB0NL-CG · HP P/N 628974-181\nDDR3L-1333 · CL9\n€12,50 per stuk · 2 voor €22,50\n\nAlle 4 DDR3-servermodules (64GB): €45\n\nGeschikt voor o.a.:\n- [7] HP ProLiant Gen8: DL360p, DL",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-06T02:20:47Z",
    "price_history": [],
@@ -53226,7 +53226,7 @@
    "description": "Dell Wyse 5070 Home Assistant Server – 8GB RAM, 128GB SSD inclusief Zigbee-coördinator\n\nComplete Dell Wyse 5070 Home Assistant server voor een stille, compacte en energiezuinige smart-home installatie.\n\nDeze Dell Wyse 5070 is uitgerust met een Intel Celeron J4105 Quad-Core processor, 8 GB DDR4 RAM en een 128 GB M.2 SATA SSD. Home Assistant OS is vooraf geïnstalleerd, zodat je snel met je domotica-installatie aan de slag kunt.\n\nDe passieve koeling zorgt ervoor dat de 5070 stil werkt. Het stroomverbruik ligt bij gebruik met Home Assistant rond de 4–8 watt.\n\nGeschikt voor onder andere:\n\nHome Assistant, Zigbee, Matter, Thread, ZHA, MQTT, HACS, Node-RED, Philips Hue, IKEA Tradfri, Apple HomeKit, zonnepanelen, P1 slimme meter, DSMR 5, energiemeting, slimme stekkers, domotica en automatiseringen.\n\nSpecificaties\n\nDell Wyse 5070 Thin Client\nIntel Celeron J4105 Quad-Core 1.5 GHz (turbo tot 2.5 GHz)\n8 GB DDR4 RAM\n128 GB M.2 SATA SSD\nGigabit Ethernet\n5× USB 3.0\n2× USB 2.0\n1× USB-C\n2× DisplayPort\nIntel UHD Graphics 600\nPassieve koeling\nOriginele Dell-voedingsadapter inbegrepen\n\nDirect gebruiken\n\nHome Assistant OS 18.x staat al geïnstalleerd. Na het aansluiten op je netwerk kun je de Home Assistant-interface openen via:\n\nhomeassistant.local:8123\n\nof via het IP-adres van de server.\n\nDe server is bovendien ingesteld om na een stroomonderbreking automatisch opnieuw op te starten.\n\nOptioneel:\n\n- P1-kabel Landis+Gyr DSMR 5 (180 cm) – €15\n- Zigbee slimme stekker met energiemeting – €9,95\n- Zigbee rookmelder – €19,95\n- Zigbee bewegings-/lichtsensor – €9,95\n- Zigbee magneet deur-/raamsensor – €9,95\n\nEen complete en compacte basis voor je Home Assistant smart home.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-13T21:35:12Z",
    "price_history": [
@@ -53599,7 +53599,7 @@
    "description": "Beide toestellen zijn in perfecte originele staat, ze zijn niet opengebroken om schermen of iets dergelijks te vervangen.\nBij het openbreken beschadigt men de zijkant en breekt men alle plastic rivetten door binnenin het toestel waardoor je flex op de randen van je toestel krijgt en mogelijks ook op het toetsenbord.\nDeze zijn dus volledig origineel.\nBeide zijn getest en doorlopen de geheugen - en toetsenbordtesten.\n\nFoto's 1-9: Toestel 1 is nieuw en ongebruikt, ook de tas is nog niet eens verkleurd.\nKomt met:\n- 128K RAM kaart\n- Solve Equation kqqrt\n- doos\n- tas met flap (beter dan die met rits die te nauw is)\n- bureelstand\n- USB kabel en software\n- 2 extra dekseltjes\n- HP 48 Quick Reference Guide\n- HP 48SX Quick Reference Guide\n- HP 48SX Overlay Kit\n- HP 48 Owner's Manual\n- HP 48 Programmer's Reference Manual\n- HP Solve Equation Library Application Card Owner's Manual\n- Serial Interface Kit User's Guide\n- The HP 48 Handbook - Donnelly\n- An Easy Course in Using the HP-48SX - Coffin\n- HP 48 Graphics - Depew\n\nFoto's 10-12: Toestel 2 is in absoluut perfecte staat en komt met:\n- 128K RAM kaart\n- Solve Equation kaart\n- tas met flap (beter dan die met rits die te nauw is)\n- HP 48 Quick Reference Guide\n- HP 48 Owner's Manual\n- The HP 48 Handbook - Donnelly\n\nToestel 1 €300, toestel 2 €200.\n\nIk zet in totaal 5 HP Calculators te koop, allemaal met vele accessoires: 1 x HP 28S, 2 x HP 19BII, 2 x HP 48SX\n\nKan opgehaald worden te Kortrijk (België) of verzending op kosten van de koper mogelijk.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-13T21:35:12Z",
    "price_history": [],
@@ -54986,7 +54986,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-15T12:00:04Z",
    "price_history": [
     [
@@ -56176,7 +56176,7 @@
    "description": "Goedwerkende, zeer complete Undercover Tonneau bedcover met kleine repareerbare scheurtje, komt van een Dodge RAM 1500 5e generatie uit 2023.\n\ncover past op een 5,7\" bed\nheeft slot met 2 sleutels\nkleur is PXJ Diamond Black Crystal Pearl\n2 stuks originelen gasveren\n2 stuks scharnieren\nbevestiging materiaal\noriginele bagage haak\nuitneembare originele verlichting\nnette bekleding afwerking binnenzijde cover\n\nCover is gedemonteerd ivm plaatsing huif\n\nNieuw prijs is € 2400,--\nPrijs is € 950,--",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-17T00:04:59Z",
    "price_history": [],
@@ -56482,7 +56482,7 @@
    "description": "Vandaag een nieuwe laptop gekocht en meteen geheugen geupgrade. Het originele reepje ram is nu over. Komt uit een acer aspire al15-47p-r2lk",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-17T19:44:41Z",
    "price_history": [
@@ -59780,7 +59780,7 @@
    "description": "Selling 2x ADATA 4GB DDR4 laptop RAM sticks = 8GB total. Pulled from a working laptop after an upgrade. Both modules are fully functional and in great condition.\n\nSpecs:\n- Brand: ADATA (AO1P26KC4U1-BXOS)\n- Capacity: 2x 4GB (8GB total)\n- Type: DDR4 SO-DIMM (laptop / mini PC / NUC)\n- Speed: 2666MHz (PC4-21300), also works at 2400/2133\n- 1Rx16, 1.2V, 260-pin, non-ECC\n\nPerfect for a cheap laptop upgrade or putting dual-channel back into an old notebook.\n\nPrice is for the pair. Pickup in Amsterdam, or shipping possible at the buyer's cost.\nNot selling them separately unless the other one is already gone.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-21T15:19:53Z",
    "price_history": [],
@@ -60216,7 +60216,7 @@
    "description": "Te koop. 5 Stuks 4 pc4 - 2666v sodim modules / laptopgeheugen, diverse merken , allemaal getest en goed werkend ! Per stuk 12.00 Euro , verzenden mogelijk prijzen staan vast, per 5 stuks in 1 koop 55",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-22T00:34:55Z",
    "price_history": [
@@ -60499,7 +60499,7 @@
    "description": "2x 8gb DDR4 SODIM 2400T SAMSUNG (IN GEBRUIKTE STAAT !)\n Telefoon: 0687955974\n\n Werken nog 100% , maar zien er niet als nieuw meer uit.\n Vandaar een zacht VAST prijsje van € 50,00 \n\nZijn ook niet identiek, maar daar had ik zelf nooit een probleem mee ondervonden.\n\nZoekt u ZO GOED ALS NIEUWE sodimm bankjes voor uw Laptop of Mini-PC? Zie dan mijn overige advertenties.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-22T10:12:58Z",
    "price_history": [
@@ -60843,7 +60843,7 @@
    "description": "Nieuw en ongebruikt Kingston Server Premier 32GB geheugenmodule (KSM26ED8/32MF).\n\nHet betreft een DDR4 2666MHz ECC UDIMM geheugen, ideaal voor servers en workstations\n\n Kingston KSM26ED8/32MF 32 GB DDR4-2666 (PC4-21300), CL19, 1,2 V ECC unbuffered (UDIMM), 2Rx8, 288-pin Micron-chips \n\n\nNog volledig in de originele verpakking. Verkeerd gekocht vorig jaar.\n\nVoorkeur gaat naar afhalen ipv versturen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-22T19:19:25Z",
    "price_history": [
@@ -61128,7 +61128,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-22T19:19:25Z",
    "price_history": [
     [
@@ -61679,7 +61679,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
     [
@@ -61692,7 +61692,7 @@
    "price_each": 15.0,
    "price_total": 15.0,
    "metric": 15.0,
-   "deal": true
+   "deal": false
   },
   "mp-m2480138464": {
    "title": "thinCloud 4GB DDR4-2666 SO-DIMM Laptopgeheugen PC4-21300",
@@ -61711,7 +61711,7 @@
    "description": "thinCloud 4GB DDR4-geheugen voor laptops, mini-pc’s en compacte computers met ondersteuning voor DDR4 SO-DIMM.\nSpecificaties:\nMerk: thinCloud\n\nArtikelnummer: 400SO51208-2666A\n\nCapaciteit: 4GB\n\nType: DDR4 SDRAM\n\nSnelheid: 2666MHz (PC4-21300)\n\nUitvoering: 260-pin SO-DIMM\n\nSpanning: 1,2V\n\nGebruikt geheugen, niet recent getest.\nAfhalen of verzenden mogelijk.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -61775,7 +61775,7 @@
    "description": "Te koop wegens overcompleet\n\nMerk:Crucial\nType CT8G4SFS8266.M8FD\nSpecificaties: 8GB DDR4-2666 SODIMM 1.2v CL19",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [],
@@ -61803,7 +61803,7 @@
    "description": "Te koop aangeboden: een goed werkende Samsung 4GB DDR4 SO-DIMM geheugenmodule (M471A5143EB0 - PC4-2133P). Ideaal om de snelheid van je laptop of mini-pc te upgraden. Het geheugen is getest en verkeert in uitstekende staat. Specificaties: 4GB capaciteit, DDR4 type, 2133 MHz snelheid. Perfect als vervanging of uitbreiding voor compatibele HP en andere laptops.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -61837,7 +61837,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
     [
@@ -62029,7 +62029,7 @@
    "description": "13 Jonge Hollanders te koop\n\n€5,- per stuk.\n\nEr zijn verschillende voedsters en rammen.\nAlleen bellen op 0620313476. Op berichten wordt niet gereageerd.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -62256,7 +62256,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-24T01:28:34Z",
    "price_history": [
     [
@@ -62269,7 +62269,7 @@
    "price_each": 10.0,
    "price_total": 10.0,
    "metric": 10.0,
-   "deal": true
+   "deal": false
   },
   "mp-m2480202769": {
    "title": "2x Corsair Vengeance LPX DDR4 32GB 3000MHz RAM geheugen",
@@ -62444,7 +62444,7 @@
    "description": "Te koop aangeboden: een set van twee identieke Ramaxel geheugenmodules van elk 4GB (totaal 8GB). Het betreft DDR4 SO-DIMM geheugen, speciaal geschikt voor laptops en compacte systemen. Snelheid is PC4-2400T (2400MHz). Modules verkeren in uitstekende en werkende staat.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-24T10:22:41Z",
    "price_history": [
@@ -62510,7 +62510,7 @@
    "description": "Sk Hynix 32GB DDR4 SO-DIMM, meerdere op voorraad en met 1 jaar garantie! \n\nKrachtig 32 GB DDR4 SO-DIMM werkgeheugen met 3200MHz, CL22, 1Rx16 en 1,2 V. Ideaal voor extra vermogen thuiskantoor, business, gaming, ontwikkeling, CAD, AI-toepassingen en professionele multimedia-software.\n\n KLIK OP DE WEBSITE KNOP EN BESTEL VIA ONZE WEBSHOP of kom gerust langs in onze winkel!\n\n WINKELADRES: \nMicMac-Computers & Onderdelen\nARKANSASDREEF 10\n3565 AR - Utrecht\n Gratis parkeren \n\n WEBSITE \nWWW.MICMAC-COMPUTERS.NL\n\n OPENINGSTIJDEN \nMaandag: 11.00 uur - 17.00 uur\nDinsdag: 10:00 uur - 17:00 uur\nWoensdag: 10:00 uur - 17:00 uur\nDonderdag: 10:00 uur - 17:00 uur\nVrijdag: 10:00 uur - 17.00 uur\nZaterdag: 10:00 uur - 17:00 uur\nZondag: Gesloten\n\n ZIE OOK AL ONZE ANDERE ADVERTENTIES \n\n Voordelen van MicMac-Computers & Onderdelen \n+ Al 18 jaar het vertrouwde adres voor particulieren, bedrijven en scholen\n+ Deskundig en ervaren personeel met de beste service\n+ Fysieke winkel in Utrecht\n+ 14 Dagen Bedenktermijn\n+ Niet goed = Geld terug\n+ Flexibele garantieregeling\n+ Uitsluitend A Merk refurbished hardware\n+ Volgende werkdag bezorgd\n+ Levering uit eigen voorraad\n+ Veilig betalen! met SSL verbinding\n+ Aantrekkelijke aanbiedingen\n+ Groot assortiment\n+ Ruime Openingstijden",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-24T10:22:41Z",
    "price_history": [
@@ -62724,7 +62724,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-24T10:22:41Z",
    "price_history": [
     [
@@ -62817,7 +62817,7 @@
    "description": "16 GB (2×8 GB) DDR4 2666 MHz SO-DIMM RAM – slechts 6 maanden gebruikt\n\nTwee identieke geheugenmodules van elk 8 GB, samen 16 GB. In uitstekende staat, slechts 6 maanden gebruikt en volledig werkend verwijderd vanwege een geheugenupgrade.\n\nSpecificaties:\n\n Merk: Wooposit Model: WPBH26D408SWA-8G Totale capaciteit: 16 GB (2×8 GB) Geheugentype: DDR4 SDRAM Formaat: SO-DIMM (260-pins) Snelheid: 2666 MHz (PC4-21300) CAS-latency: CL19 Geheugenorganisatie: 1Rx8 (Single Rank) Voltage: 1,2 V Non-ECC, unbuffered Geschikt voor dual-channel \nGeschikt voor laptops en mini-pc’s met DDR4 SO-DIMM geheugensloten.\n\nWordt zorgvuldig verpakt en netjes opgestuurd.\n\nVraagprijs: €60 voor beide modules samen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-24T18:44:25Z",
    "price_history": [
@@ -63038,7 +63038,7 @@
    "description": "Maandag 28 December Extra Geopend van 12.00 tot 16.00 uur. \n\n 8 Nieuwe Stoelen, model Luna in de kleur oker geel. De stoel Luna wordt gekenmerkt door een organische vorm, een leuk tubeframe en een dubbele bekleding. De rugleuning is bekleed met de stof Ponti, terwijl de zitting is bekleed in de zachte microvezelstof Calabria. De stoffen zijn wel in dezelfde okergele kleurtinten opgemaakt. Het frame en handgreep zijn van metaal rough off black. \n Model Luna van Henders & Hazel \n Normale verkoopprijs € 119,- per stuk ...... Bij ons € 65,= per stuk !! \n( per stuk, ook andere aantallen mogelijk )\n\n.\n\n G&B Woonidee \n Handelskade 6 \n 1723 MX Noord-Scharwoude \n Tel: 0226-356020 / Mob: 06-50694735 \n\n.\n Openingstijden; \n Maandag ........... Gesloten \n Dinsdag .............11.00 - 17.00 \n Woensdag..........11.00 - 17.00 \n Donderdag.........11.00 - 17.00 \n Vrijdag................11.00 - 17.00 \n Zaterdag............10.00 - 16.00 \n.\n\n 500m² Partij Aanbiedingen, nieuwe meubelen rechtstreeks van de fabriek, voor Outlet prijzen, tafels, stoelen enz.... \n\n ALTIJD VOORDELIG !!! \n\n Vaste lage prijzen ! zelf ophalen en voor meer info Bellen. \n\n Steeds wisselende collectie !! \n\n Direkt mee te nemen !! \n\n.\n Kijk ook eens bij alle advertenties, voor nog meer voordeel !! \n\nTot ziens bij G&B Woonidee",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-24T18:44:25Z",
    "price_history": [
@@ -63132,7 +63132,7 @@
    "description": "Maandag 28 December zijn wij Extra geopend van 12.00 tot 16.00 uur\n\n 6 Nieuwe stoelen, Stoel Luna van Henders & Hazel in de kleur Creme – een moderne eetkamerstoel waarin organische vormen, luxe materialen en speels design samenkomen. Dankzij het zwarte tubeframe en de elegante rondingen heeft Luna een eigentijdse uitstraling die elke eethoek direct naar een hoger niveau tilt.\nDe stoel is voorzien van een dubbele bekleding: de rugleuning is uitgevoerd in de stof Ponti, de zitting is bekleed met de zachte stof Calabria. Beide stoffen delen dezelfde kleurtinten, waardoor een prachtig harmonieus geheel ontstaat. Deze combinatie zorgt voor zowel visueel als voelbaar comfort.\n Model Luna van Henders & Hazel \n Normale verkoopprijs € 119,- per stuk ...... Bij ons € 65,= per stuk !! \n( per stuk, ook andere aantallen mogelijk )\n\n.\n\n G&B Woonidee \n Handelskade 6 \n 1723 MX Noord-Scharwoude \n Tel: 0226-356020 / Mob: 06-50694735 \n\n.\n Openingstijden; \n Maandag ........... Gesloten \n Dinsdag .............11.00 - 17.00 \n Woensdag..........11.00 - 17.00 \n Donderdag.........11.00 - 17.00 \n Vrijdag................11.00 - 17.00 \n Zaterdag............10.00 - 16.00 \n.\n\n 500m² Partij Aanbiedingen, nieuwe meubelen rechtstreeks van de fabriek, voor Outlet prijzen, tafels, stoelen enz.... \n\n ALTIJD VOORDELIG !!! \n\n Vaste lage prijzen ! zelf ophalen en voor meer info Bellen. \n\n Steeds wisselende collectie !! \n\n Direkt mee te nemen !! \n\n.\n Kijk ook eens bij alle advertenties, voor nog meer voordeel !! \n\nTot ziens bij G&B Woonidee",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-24T18:44:25Z",
    "price_history": [
@@ -63165,7 +63165,7 @@
    "description": "Maandag 28 December Extra Geopend van 12.00 tot 16.00 uur. \n\n6 Nieuwe Armleuning stoelen. Model Olivera van Henders & Hazel.\nDe eetkamerstoel is bekleed met de stof Pala in de kleur Groen. De stoel heeft houten poten, kleur naturel en een handgreep zwart.\nModel Olivera van Henders & Hazel\n Normale verkoopprijs € 399,=per stuk ......Bij ons à € 189,= per stuk !! \n( per 6 stuks)\n\n.\n\nG&B Woonidee\nHandelskade 6\n1723 MX Noord-Scharwoude\nTel: 0226-356020 / Mob: 06-50694735\n\n.\n Openingstijden; \n Maandag ........... Gesloten \n Dinsdag .............11.00 - 17.00 \n Woensdag..........11.00 - 17.00 \n Donderdag.........11.00 - 17.00 \n Vrijdag................11.00 - 17.00 \n Zaterdag............10.00 - 16.00 \n\n.\n 500m² Partij Aanbiedingen, nieuwe meubelen rechtstreeks van de fabriek, voor Outlet prijzen, tafels, stoelen enz.... \n\n ALTIJD VOORDELIG !!! \n\n Vaste lage prijzen ! zelf ophalen en voor meer info Bellen. \n\n Steeds wisselende collectie !! \n\n Direkt mee te nemen !! \n\n.\nKijk ook eens bij alle advertenties, voor nog meer voordeel !!\n\nTot ziens bij G&B Woonidee",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-24T18:44:25Z",
    "price_history": [
@@ -63210,14 +63210,14 @@
    "deal": false
   },
   "mp-m2480443119": {
-   "title": "Samsung 16GB DDR4 2400MHz SO-DIMM Laptop\n\nRAM",
-   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2480443119-samsung-16gb-ddr4-2400mhz-so-dimm-laptop-ram",
+   "title": "Samsung 16GB DDR4 2400MHz SO-DIMM LaptopRAM",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2480443119-samsung-16gb-ddr4-2400mhz-so-dimm-laptopram",
    "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/170c0bc1-43a4-45dd-a995-9c7fc264320a?rule=ecg_mp_eps$_82.jpg",
    "city": "Eindhoven",
    "seller": "Volkan Kandemir",
    "source": "marktplaats",
    "posted": "Eergisteren",
-   "price": 50.0,
+   "price": 70.0,
    "price_type": "MIN_BID",
    "reserved": false,
    "attrs": {
@@ -63226,20 +63226,24 @@
    "description": "Te koop aangeboden wegens overstap naar een nieuwe computer. Origineel Samsung 16GB DDR4 werkgeheugen, afkomstig uit mijn Lenovo IdeaCentre All-in-One.\nGeschikt voor compatibele laptops, mini-pc's en All-in-One computers.\nSpecificaties\nMerk Samsung\nCapaciteit 16 GB (1x16 GB)\nDDR4 SO-DIMM 260-pin\n2400 MHz (PC4-19200)\nCL17\n1,2V\nDual Rank 2Rx8\nModel M471A2K43CB1-CRC\nOphalen in Eindhoven of verzenden op kosten van de koper.\nEen serieus bod is welkom.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
     [
      "2026-12-25T01:19:47Z",
      50.0
+    ],
+    [
+     "2026-12-26T17:40:32Z",
+     70.0
     ]
    ],
    "price_drop": false,
    "brand": null,
-   "price_each": 50.0,
-   "price_total": 50.0,
-   "metric": 50.0,
+   "price_each": 70.0,
+   "price_total": 70.0,
+   "metric": 70.0,
    "deal": false
   },
   "mp-m2480358609": {
@@ -63259,7 +63263,7 @@
    "description": "Te koop aangeboden: een set van vier Samsung SO-DIMM DDR4 geheugenmodules van elk 8GB, goed voor een totale capaciteit van 32GB. De modules zijn gebruikt maar verkeren in werkende staat. los verkoop mogelijk",
    "detail": 2,
    "highest_bid": 60.0,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [],
@@ -63287,7 +63291,7 @@
    "description": "Te koop aangeboden: diverse 8GB DDR4 SODIMM geheugenmodules van merken zoals SK Hynix en Samsung. De modules komen uit laptops en verkeren in uitstekende, werkende staat. Specificaties: 8GB DDR4, geschikt voor laptops.\nPrijs is 27,50 euro per stuk of 25 euro per stuk bij afname van twee of meer stuks. Vaste prijs.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
@@ -63321,7 +63325,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
     [
@@ -63354,7 +63358,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [],
    "price_drop": false,
@@ -63443,7 +63447,7 @@
    "description": "OnePlus 15R 5G 256 GB + 2 nieuwe accessoires | €550\nNog op zoek naar een kerstcadeau? Deze donkergrijze OnePlus 15R 5G (256 GB) is ongebruikt en wordt zonder originele doos geleverd. Ik ben gehecht aan mijn iPhone, dus deze mag naar een nieuwe eigenaar.\nJe krijgt er een nieuw transparant beschermhoesje met zwarte rand en verstevigde hoeken bij, plus een nieuw Ringke-waterdicht zakje (IPX8) . Het zakje blijft drijven en heeft een verstelbaar draagkoord.\n €550 voor de complete set. Interesse? Stuur gerust een bericht.\nDe grote accu, het snelle scherm en de krachtige processor maken jouw OnePlus 15R 5G bijzonder.\n\n 7.400 mAh accu met snelladen tot 80 W met een geschikte OnePlus-lader. oneplus.com 6,83-inch scherm tot 165 Hz voor vloeiende beelden in ondersteunde apps en games. oneplus.com Snapdragon 8 Gen 5 , 12 GB werkgeheugen en 256 GB opslag . oneplus.com 50 MP hoofdcamera met optische beeldstabilisatie en IP68/IP69K -certificering voor stof- en waterbestendigheid.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [],
@@ -63600,7 +63604,7 @@
    "description": "EXTREMEGAMER Classic Level 3 gaming PC (nieuwprijs € 949,- bij MediaMarkt). De computer is ongeveer 2 jaar oud, werkt 100% naar behoren.\n\nDankzij de snelle AMD Ryzen 7 5700X processor, NVIDIA GeForce RTX 4060 videokaart en 32GB werkgeheugen draait deze PC moeiteloos moderne games op 1080p/1440p, zoals Fortnite, Warzone, GTA V, EA FC, Valorant en Cyberpunk 2077.\n\n specificaties: \n\n\n Videokaart (GPU): MSI GeForce RTX 4060 Ventus 2X Black 8G OC Processor (CPU): AMD Ryzen 7 5700X (8-core, tot 4.6 GHz) Werkgeheugen (RAM): 32GB DDR4 (2x 16GB) Opslag: MSI M371 1TB M.2 NVMe SSD Moederbord: MSI A520M-A PRO Netwerk: Bekabeld internet (RJ45 LAN-poort, geen ingebouwde wifi/bluetooth) Uiteraard eenvoudig uit te breiden met een goedkope USB wifi/bluetooth-dongle Behuizing: ExtremeGamer Classic Level 3 met mesh-voorzijde, glazen zijpaneel en RGB-ventilatoren Besturingssysteem: Windows 11 Home (schone installatie, klaar voor gebruik)",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-25T10:31:23Z",
    "price_history": [],
@@ -63654,7 +63658,7 @@
    "description": "Verkoop van geheugen (RAM) voor laptops (SODIMM) en desktop-pc's (DIMM)\n\nVoor laptops / notebooks (SODIMM)\n---DDR3---\n1 GB - 1066 MHz - PC8500 - €5 - (8 beschikbaar)\n2 GB - 1066 MHz - PC8500 - €8 - (5 beschikbaar)\n2 GB - 1333 MHz - PC10600 - €9 - (7 beschikbaar)\n2 GB - 1600 MHz - PC12800 - €9 - (6 beschikbaar)\n\n---DDR2---\n512 MB - 667/666 MHz - PC5300 - €2 - (12 beschikbaar)\n1 GB - 533 MHz - PC4200 - €5 - (2 beschikbaar)\n1 GB - 667/666 MHz - PC5300 - €5 - (5 beschikbaar)\n\nVoor desktop-pc's (DIMM)\n---DDR3---\n1 GB - 1066 MHz - PC8500 - €5 - (2 beschikbaar)\n1 GB - 1066 MHz - PC8500 - ECC - €5 - (2 beschikbaar)\n1 GB - 1333 MHz - PC10600 - €5 - (20 beschikbaar)\n2 GB - 1066 MHz - PC8500 - ECC - €8 - (4 beschikbaar)\n2 GB - 1333 MHz - PC10600 - €8 - (2 beschikbaar)\n8 GB - 1666 MHz - PC12800 - ECC - €15 - (2 beschikbaar)\n1 GB - 1066 MHz - PC8500 - ECC - SPECIAAL VOOR MAC - €5 - (3 beschikbaar)\n---DDR2---\n256 MB - 533 MHz - PC4200 - 1€\n512MB - 400MHz - PC3200 - ECC - 2€ - (2 beschikbaar)\n512MB - 666MHz - PC5300 - 3€\n1GB - 666MHz - PC5300 - 5€\n---DDR1---\n256MB - 266MHz - PC2100 - 1€\n\nAankoop via:\n- Marktplaats\n- Wero / Paypal (Verzending via Mondial Relay €8) (Ik woon in Frankrijk)\n\nAdvertentie zichtbaar = artikel beschikbaar",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [
@@ -63687,7 +63691,7 @@
    "description": "Te koop aangeboden: een gebruikte Samsung 8GB DDR4 SO-DIMM RAM module (model M471A1K43CB1-CRC). Dit geheugenmodule werkt uitstekend en is ideaal voor het upgraden van je laptop of compatibele mini-PC. Specificaties: 8GB capaciteit, DDR4 type, 2400MHz snelheid.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [
@@ -63753,7 +63757,7 @@
    "description": "Te koop: twee krachtige HP ProLiant DL360 Gen9 enterprise servers. Beide servers hebben dezelfde specificaties en zijn afzonderlijk verkrijgbaar.\n\nSpecificaties per server:\n\n- Model: HP ProLiant DL360 Gen9\n- Processoren: 2x Intel Xeon E5-2699 v4\n- 44 fysieke cores en 88 threads\n- 256 GB DDR4 ECC RDIMM RAM\n- Dubbele redundante voedingen\n- 2x drive caddy inbegrepen (zonder HDD of SSD)\n- 1U rackmount-behuizing\n- Uitbreidbaar werkgeheugen\n- Rackrails optioneel verkrijgbaar tegen meerprijs\n\nUitermate geschikt voor:\n\n- Virtualisatie met Proxmox, VMware en Hyper-V\n- VPS- en gameserverhosting\n- Lokale AI-modellen\n- Databases en zware workloads\n- Homelabs en zakelijke toepassingen\n\nOphalen en testen\n\nDe servers worden uitsluitend op afspraak opgehaald. Verzending is niet mogelijk.\n\nBij het ophalen mag u de server uitgebreid testen en de specificaties en werking zelf controleren.\n\nPas wanneer u tevreden bent, betaalt u ter plaatse via een betaalverzoek. Vooraf betalen is niet nodig.\n\nPrijs en beschikbaarheid\n\n- Bieden vanaf €1.499 per server\n- Twee identieke servers beschikbaar\n- Rackrails tegen meerprijs in overleg verkrijgbaar\n- Samen beschikken de servers over 88 fysieke cores, 176 threads en 512 GB DDR4 ECC RAM.\n\nBij interesse of vragen kunt u gerust een bericht sturen via Marktplaats. Serieuze biedingen zijn welkom.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [],
@@ -63782,7 +63786,7 @@
    "description": "MSI Katana 17 Gaming Laptop – RTX 4070 – Intel i7 – 16GB – 1TB SSD\n\nGeef jezelf een kerstcadeautje...!\n\nKrachtige MSI Katana 17 gaminglaptop (B13VGK-1058NL), geproduceerd in augustus 2024.\nDankzij de NVIDIA GeForce RTX 4070 en Intel Core i7-processor is deze laptop uitstekend geschikt voor gaming, videobewerking, 3D-rendering en grafische toepassingen.\n\nSpecificaties:\n\nIntel Core i7-13620H\nNVIDIA GeForce RTX 4070 – 8 GB\n16 GB DDR5 RAM\nSamsung 1 TB NVMe SSD\n17,3 inch Full HD-scherm\n144 Hz verversingssnelheid\nRGB-verlicht toetsenbord\n\nDe laptop is afkomstig van een veiling. Ik heb de laptop onmiddellijk naar PC Professionals (Javastraat, Amsterdam) gebracht voor installatie van de nieuwste windows (+updates) en controle van de accuduur. Vanwege de accuduur heb ik 'm de conditie 'gebruikt' gegeven.\n\nNieuwe, schone Windows 11-installatie\nIndicatieve accuduur: 2 uur en 33 minuten, afhankelijk van gebruik\nInclusief adapter en laadsnoer\n\n\nOorspronkelijke nieuwprijs: € 1.699.\n\nVoor 875,- is 'ie van jou.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [],
@@ -63844,7 +63848,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [
     [
@@ -63970,8 +63974,8 @@
    "description": "Te koop aangeboden: een zo goed als nieuwe SK Hynix 8GB DDR4 laptop geheugenmodule (SO-DIMM). Specificaties: 8GB capacity, PC4-2400T snelheid (2400 MHz). Ideaal om uw trage laptop of mini-pc weer snel te maken. Het geheugenmodule is zorgvuldig bewaard in de originele verpakking.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T01:10:38Z",
-   "active": false,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
    "first_seen": "2026-12-26T01:10:38Z",
    "price_history": [
     [
@@ -63984,7 +63988,7 @@
    "price_each": 30.0,
    "price_total": 30.0,
    "metric": 30.0,
-   "deal": false
+   "deal": true
   },
   "mp-m2480734242": {
    "title": "Medion PC – | Radeon RX 560 | 8GB RAM | SSD + 1TB HDD",
@@ -64003,7 +64007,7 @@
    "description": "Medion PC – Ryzen 5 1600 | Radeon RX 560 | 8GB RAM | SSD + 1TB HDD \nTe koop aangeboden: een goed werkende Medion desktop-pc, geschikt voor lichte gaming, thuiswerken, studie en dagelijks gebruik.\n Specificaties: \n\n Processor: AMD Ryzen 5 1600 (6 cores, 12 threads) Videokaart: AMD Radeon RX 560 Werkgeheugen: 8 GB DDR4 Moederbord: Medion P2A4-EM Opslag: 128 GB SSD + 1 TB Toshiba HDD Voeding: 350 watt Besturingssysteem: Windows 10 Home WiFi, Bluetooth en Ethernet DVD-drive \nHet werkgeheugen is uitbreidbaar tot 32 GB. Geschikt voor lichtere games zoals Minecraft, Roblox, League of Legends en oudere games.\nDe computer gaat weg omdat ik wil overstappen op een krachtiger systeem.\n Vraagprijs: €175 \nOphalen en testen in overleg. Bij vragen stuur gerust een bericht!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-26T01:10:38Z",
    "price_history": [
@@ -64036,7 +64040,7 @@
    "description": "Te koop aangeboden: een set van twee Corsair Vengeance RGB Pro DDR4 geheugenmodules van elk 8GB, wat neerkomt op een totaal van 16GB. Het geheugen werkt op een snelheid van 3200MHz en heeft RGB-verlichting die volledig naar wens in te stellen is via de Corsair software. De modules verkeren in uitstekende staat en zijn ideaal voor het upgraden van een gaming pc.\n\nDeze gaan weg aangezien ik een nieuwe gaming pc heb gebouwd met DDR5 RAM\n\nLet op: Dit is 2x8GB, dus 16 GB in totaal!",
    "detail": 2,
    "highest_bid": 70.0,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-26T01:10:38Z",
    "price_history": [
@@ -64070,7 +64074,7 @@
    "description": "Iiyama G-Master 32 inch Curved Gaming Monitor – 144Hz QHD 1ms\n\nBij deze verkoop ik mijn Iiyama G-Master GB3266QSU-B1 Red Eagle gaming monitor. Een groot curved beeldscherm met een scherpe beeldkwaliteit en hoge verversingssnelheid. Ideaal voor gaming, thuiswerken en dagelijks gebruik.\n\nSpecificaties:\n\n32 inch (31,5 inch)\nQHD resolutie (2560 x 1440)\n144 Hz verversingssnelheid\n1 ms reactietijd (MPRT)\n1800R Curved scherm\nVA-paneel\nAMD FreeSync Premium\nHDR Ready\n2x HDMI\n2x DisplayPort\n4x USB-aansluitingen\nIngebouwde luidsprekers\nIn hoogte verstelbaar, draaibaar en kantelbaar\n\nBij interesse of vragen stuur gerust een bericht. Serieuze biedingen zijn welkom!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-26T01:10:38Z",
    "price_history": [
@@ -64104,7 +64108,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-26T09:58:10Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T01:10:38Z",
    "price_history": [],
    "price_drop": false,
@@ -64129,7 +64133,7 @@
    "description": "8gb ddr4 -2400 sodimm ram voor laptop.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
@@ -64160,7 +64164,7 @@
    "description": "Partij ddr3 ram geheugen sodim\n\n10 keer 4.00 gb 12800 1600hz\n\n1 keer 4.00 gb 10600\n\n1 keer 2.00 gb 12800\n\nSamen in een koop\n\nLet op geen onderhandelingen mogelijk is een vaste verkoops prijs\n\nLet op geen enkele vorm van garantie of dergelijke het blijft een 2 de hands product en particuliere verkoop",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-26T09:58:10Z",
+   "last_seen": "2026-12-26T17:40:32Z",
    "active": true,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
@@ -64175,6 +64179,447 @@
    "price_total": 25.0,
    "metric": 25.0,
    "deal": true
+  },
+  "mp-m2481007353": {
+   "title": "Samsung 8GB DDR4 2400T kitt van 2x 4GB SO-DIMM",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2481007353-samsung-8gb-ddr4-2400t-kitt-van-2x-4gb-so-dimm",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0b52ce6b-9487-4eb2-88e4-1da47da151f4?rule=ecg_mp_eps$_82.jpg",
+   "city": "Naaldwijk",
+   "seller": "From That Guy",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 35.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Samsung 8GB DDR4 2400T kitt van 2x 4GB SO-DIMM\n\nIntern geheugen 8 GB\nIntern geheugen opbouw 2 x 4 GB\n• Geheugentype. DDR4 SDRAM.\n• Vormfactor. SO-DIMM (260-pins, compact formaat voor laptops en mini-pc's).\n• Snelheid. 2400 MHz (PC4-19200 / PC4-2400T).\n• CAS Latency. CL17.\n• Rank & opbouw. Single Rank (1Rx16).\n• Spanning. 1,2 V (Non-ECC, Unbuffered).\n\nProductinformatie\nMPN (Manufacturer Part Number) PH M471A5244CB0-CRC 1702\n\nVolledig getest op werking",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     35.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 35.0,
+   "price_total": 35.0,
+   "metric": 35.0,
+   "deal": false
+  },
+  "mp-m2480907111": {
+   "title": "SK hynix 8GB DDR4-2666 SO-DIMM laptopgeheugen",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2480907111-sk-hynix-8gb-ddr4-2666-so-dimm-laptopgeheugen",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2026898c-4725-4ea3-b164-e4a9e911cc14?rule=ecg_mp_eps$_82.jpg",
+   "city": "Vriezenveen",
+   "seller": "Jari",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 35.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "Ik verkoop één SK hynix van 8 GB voor een laptop met DDR4 SO-DIMM. Het is de 2666 MT/s-uitvoering, herkenbaar aan de code PC4-2666V op het etiket.\n\n• Capaciteit 1×8 GB\n• DDR4-2666, 1Rx8\n\nDe prijs geldt voor deze ene module.\n\nAlleen ophalen.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     35.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 35.0,
+   "price_total": 35.0,
+   "metric": 35.0,
+   "deal": false
+  },
+  "mp-m2480925569": {
+   "title": "Samsung DDR4 32Gb ECC 2400Mhz",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2480925569-samsung-ddr4-32gb-ecc-2400mhz",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0a356b0b-bbf2-40b0-8d60-23eb8033b843?rule=ecg_mp_eps$_82.jpg",
+   "city": "Vught",
+   "seller": "Nick",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 120.0,
+   "price_type": "FIXED",
+   "reserved": true,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Te koop\n\nSamsung DDR4 32Gb ECC 2400Mhz\n\nVerkeerd in zeer goede staat\n\nWeg is Weg\n\nPrijs: 120,00.-",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     120.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 120.0,
+   "price_total": 120.0,
+   "metric": 120.0,
+   "deal": false
+  },
+  "mp-m2480911518": {
+   "title": "Kingston FURY Impact 32GB (2x16GB) DDR4 2666MHz SODIMM",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2480911518-kingston-fury-impact-32gb-2x16gb-ddr4-2666mhz-sodimm",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/beed28d0-648f-47ef-a4ca-043e299c0262?rule=ecg_mp_eps$_82.jpg",
+   "city": "Zeist",
+   "seller": "Gabi Tzopa",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 145.0,
+   "price_type": "MIN_BID",
+   "reserved": true,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Goed werkende Kingston FURY Impact geheugenkit, bestaande uit twee 16GB DDR4 SODIMM modules (totaal 32GB). Ideaal voor het upgraden van je laptop of mini-PC / Intel NUC.\n• Modelnummer: KF426S15IB1K2/32\n• Snelheid: 2666MHz (CL15)\n• 1.2V, Plug N Play (geen XMP nodig)\nDe set is gebruikt maar verkeert in goede staat en wordt geleverd in de originele plastic verpakking. Ophalen in Zeist of verzenden als brievenbuspakje (kosten en risico voor de koper).",
+   "detail": 2,
+   "highest_bid": 110.0,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     145.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 145.0,
+   "price_total": 145.0,
+   "metric": 145.0,
+   "deal": false
+  },
+  "mp-m2481005650": {
+   "title": "Corsair Vengeance LPX 16GB DDR4-2400 CL14 (1x16GB)",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/ram-geheugen/m2481005650-corsair-vengeance-lpx-16gb-ddr4-2400-cl14-1x16gb",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/771aad42-2fd0-4258-ae81-a560672e13ea?rule=ecg_mp_eps$_82.jpg",
+   "city": "Geldrop",
+   "seller": "Jelle",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 60.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Te koop aangeboden: 1 losse module van 16 GB Corsair Vengeance LPX DDR4 desktop-werkgeheugen (zwart, low-profile).\n\nSpecificaties:\n\n• Merk & serie: Corsair Vengeance LPX (DDR4 U-DIMM, desktop)\n• Capaciteit: 16 GB (1× 16 GB)\n• Modelcode: CMK32GX4M2A2400C14\n• Snelheid & timings: 2400 MHz | CL14 (14-16-16-31) | 1.20V\n• Revisie: ver 4.31 (Samsung B-die chips)\n\nLos getest en 100% werkend. De contactpunten zijn volledig netjes (zie foto's).\n\nOphalen heeft de voorkeur, verzenden kan uiteraard ook netjes en stevig verpak.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     60.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 60.0,
+   "price_total": 60.0,
+   "metric": 60.0,
+   "deal": false
+  },
+  "mp-m2481043514": {
+   "title": "Samsung Galaxy Tab S6 Lite Nieuw in doos",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/android-tablets/m2481043514-samsung-galaxy-tab-s6-lite-nieuw-in-doos",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fa246f28-3cfd-4c5c-ab32-65aa5b5e1ce6?rule=ecg_mp_eps$_82.jpg",
+   "city": "Wellerlooi",
+   "seller": "Si***",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "brand": "Samsung"
+   },
+   "description": "Samsung Galaxy Tab S6 Lite LTE. Beeldschermdiagonaal: 26,4 cm (10.4\"), Resolutie: 2000 x 1200 Pixels. Interne opslagcapaciteit: 64 GB. Frequentie van processor: 2 GHz. Intern geheugen: 4 GB. Resolutie camera achterzijde (numeriek): 8 MP, Type camera achterzijde: Enkele camera, Resolutie camera voorzijde (numeriek): 5 MP, Camera voorzijde. Wifi-standaard: Wi-Fi 5 (802.11ac). Geïntegreerde geheugenkaartlezer. Gewicht: 467 g. Kleur van het product: Grijs",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": "Samsung",
+   "price_each": null,
+   "price_total": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2480996845": {
+   "title": "6 Nieuwe Armleuning stoelen, Ivoor, Draaibaar ! Jaxon xooon",
+   "url": "https://www.marktplaats.nl/v/huis-en-inrichting/stoelen/m2480996845-6-nieuwe-armleuning-stoelen-ivoor-draaibaar-jaxon-xooon",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/499fd45b-fb77-488b-b253-0184a4b62c57?rule=ecg_mp_eps$_82.jpg",
+   "city": "Noord-Scharwoude",
+   "seller": "G&B Woonidee",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 119.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Nieuw"
+   },
+   "description": "Maandag 28 December Extra Geopend van 12.00 tot 16.00 uur.\n\n 6 Nieuwe Armleuning Stoelen, DRAAIBAAR, kleur Ivoor. De stoel Jaxon is een aaibare eetkamerstoel met ronde vormen. De grove bouclé stof Brioni is heerlijk zacht en de ivoor kleur maakt het speels en vriendelijk. De 180 graden draaimogelijkheid met terugdraaifunctie maakt de eetkamerstoel erg praktisch. JAXON is voorzien van een centrale 4-poot in de kleur grafiet. \n Model Jaxon van Xooon \n Normale verkoopprijs € 219,- per stuk ...... Bij ons € 119,= per stuk !! \n( per 6 stuks )\n\n.\n\n G&B Woonidee \n Handelskade 6 \n 1723 MX Noord-Scharwoude \n Tel: 0226-356020 / Mob: 06-50694735 \n\n.\n Openingstijden; \n Maandag ........... Gesloten \n Dinsdag .............11.00 - 17.00 \n Woensdag..........11.00 - 17.00 \n Donderdag.........11.00 - 17.00 \n Vrijdag................11.00 - 17.00 \n Zaterdag............10.00 - 16.00 \n.\n\n 500m² Partij Aanbiedingen, nieuwe meubelen rechtstreeks van de fabriek, voor Outlet prijzen, tafels, stoelen enz.... \n\n ALTIJD VOORDELIG !!! \n\n Vaste lage prijzen ! zelf ophalen en voor meer info Bellen . \n\n Steeds wisselende collectie !! \n\n Direkt mee te nemen !! \n\n.\n Kijk ook eens bij alle advertenties, voor nog meer voordeel !! \n\nTot ziens bij G&B Woonidee",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     119.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 119.0,
+   "price_total": 119.0,
+   "metric": 119.0,
+   "deal": false
+  },
+  "mp-m2480991282": {
+   "title": "6 Nieuwe stoelen, Lever/grijs, grafiet frame, Kodi  xooon",
+   "url": "https://www.marktplaats.nl/v/huis-en-inrichting/stoelen/m2480991282-6-nieuwe-stoelen-lever-grijs-grafiet-frame-kodi-xooon",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fb3cf109-ecbf-452d-bee7-64b2ad99070d?rule=ecg_mp_eps$_82.jpg",
+   "city": "Noord-Scharwoude",
+   "seller": "G&B Woonidee",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 90.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Nieuw"
+   },
+   "description": "Maandag 28 December Extra Geopend van 12.00 tot 16.00 uur.\n\n6 Nieuwe Stoelen, in de kleur Lever/Grijs in de stof Brioni, model Kodi van Xooon\nDe stoel heeft een minimalistische, Scandinavische look en is uitgevoerd in de stoere, aaibare stof Brioni. Dankzij de goede curve, heeft KODI een heerlijk zitcomfort. Deze eetkamerstoel heeft een open rug en een laag, rank onderstel in de kleur grafiet\nModel Kodi van Xooon\nNormale verkoopprijs € 179,- per stuk ...... Bij ons € 90,= per stuk !!\n( per 6 stuks )\n\n.\nook leverbaar 4 x in de kleur Kiezel.\n\nG&B Woonidee\nHandelskade 6\n1723 MX Noord-Scharwoude\nTel: 0226-356020 / Mob: 06-50694735\n\n.\nOpeningstijden;\nMaandag ........... Gesloten\nDinsdag .............11.00 - 17.00\nWoensdag..........11.00 - 17.00\nDonderdag.........11.00 - 17.00\nVrijdag................11.00 - 17.00\nZaterdag............10.00 - 16.00\n.\n\n500m² Partij Aanbiedingen, nieuwe meubelen rechtstreeks van de fabriek, voor Outlet prijzen, tafels, stoelen enz....\n\nALTIJD VOORDELIG !!!\n\nVaste lage prijzen ! zelf ophalen en voor meer info Bellen.\n\nSteeds wisselende collectie !!\n\nDirekt mee te nemen !!\n\n.\nKijk ook eens bij alle advertenties, voor nog meer voordeel !!\n\nTot ziens bij G&B Woonidee",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     90.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 90.0,
+   "price_total": 90.0,
+   "metric": 90.0,
+   "deal": false
+  },
+  "mp-m2480976167": {
+   "title": "Nieuwe bar stoelen Draaibaar, Nu € 99,= p.st Uitzoeken Milva",
+   "url": "https://www.marktplaats.nl/v/huis-en-inrichting/barkrukken/m2480976167-nieuwe-bar-stoelen-draaibaar-nu-99-p-st-uitzoeken-milva",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1bdaf1f3-8613-4cd3-bb6a-bc995a1cde84?rule=ecg_mp_eps$_82.jpg",
+   "city": "Noord-Scharwoude",
+   "seller": "G&B Woonidee",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 99.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Nieuw"
+   },
+   "description": "Maandag 28 December Extra Geopend van 12.00 tot 16.00 uur.\n\n Nieuwe Keuken Barstoelen , Draaibaar !. UITZOEKEN NU PER STUK € 99,=, verschillende stoffen kleuren, met en zonder handgreep frame off-black,zwart of grafiet, uitzoeken de laatste stuks. \nHoogte 101 cm.\nBreedte 45 cm.\nDiepte 56 cm.\nZithoogte 68 cm.\n Model milva van Henders & Hazel \n Normale verkoopprijs van af € 249,- per stuk ...... Bij ons € 99,= per stuk !! \n\n.\n G&B Woonidee \n Handelskade 6 \n 1723 MX Noord-Scharwoude \n Tel: 0226-356020 / Mob: 06-50694735 \n\n.\n Openingstijden; \n Maandag ........... Gesloten \n Dinsdag .............11.00 - 17.00 \n Woensdag..........11.00 - 17.00 \n Donderdag.........11.00 - 17.00 \n Vrijdag................11.00 - 17.00 \n Zaterdag............10.00 - 16.00 \n . \n\n 500m² Partij Aanbiedingen, nieuwe meubelen rechtstreeks van de fabriek, voor Outlet prijzen, tafels, stoelen enz.... \n\n ALTIJD VOORDELIG !!! \n\n Vaste lage prijzen ! zelf ophalen en voor meer info Bellen. \n\n Steeds wisselende collectie !! \n\n Direkt mee te nemen !! \n\n.\nKijk ook eens bij alle advertenties, voor nog meer voordeel !!\n\nTot ziens bij G&B Woonidee",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     99.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 99.0,
+   "price_total": 99.0,
+   "metric": 99.0,
+   "deal": false
+  },
+  "mp-m2480950585": {
+   "title": "Finex Security Camera Pro - Buitencamera",
+   "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/videobewaking/m2480950585-finex-security-camera-pro-buitencamera",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/907253db-e35a-464f-936d-b6a9c48dbc5d?rule=ecg_mp_eps$_82.jpg",
+   "city": "Kerkdriel",
+   "seller": "Rovers",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 65.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "type": "Buitencamera",
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Te koop aangeboden: een zgan Finex Security Camera Pro. Deze hoogwaardige buitencamera zorgt voor haarscherpe beveiliging rondom je huis. Inclusief 32GB SD-kaart voor lokale opslag. Eenvoudig te installeren en te bedienen via je smartphone. Ideaal om met een gerust hart de woning te bewaken.\nGeen abonnement nodig!",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     65.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 65.0,
+   "price_total": 65.0,
+   "metric": 65.0,
+   "deal": false
+  },
+  "mp-m2481034779": {
+   "title": "Gaming PC | i7-13700K | GTX 1080Ti | 32GB RAM | Waterkoeling",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/desktop-pc-s/m2481034779-gaming-pc-i7-13700k-gtx-1080ti-32gb-ram-waterkoeling",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e4303844-7d7c-47c8-ad7e-5880b830cfed?rule=ecg_mp_eps$_82.jpg",
+   "city": "Almere",
+   "seller": "Tony Abdo",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "Wegens de overstap naar een nieuwe gaming-pc verkoop ik mijn huidige systeem.\nDe pc is sinds 2019 in gebruik en is door de jaren heen meerdere keren geüpgraded, waaronder de processor en het werkgeheugen. De pc werkt verder perfect en is nog prima geschikt voor gaming, multitasking en dagelijks gebruik.\nVeel moderne games zouden op 1080p met medium tot hoge instellingen speelbaar moeten zijn, afhankelijk van de systeemvereisten van de game. Daarnaast biedt het systeem een goede basis voor toekomstige upgrades.\n\nSpecificaties\n\n\n Processor: Intel Core i7-13700K (16 cores, 24 threads) Videokaart: Gigabyte AORUS GTX 1080 Ti 11GB GDDR5X Moederbord: Gigabyte Z690 UD DDR4 Werkgeheugen: Corsair Vengeance LPX 32GB (4×8GB) DDR4-3200 CL16 CPU-waterkoeling: Corsair iCUE H150i RGB PRO XT 360mm Voeding: 1000W modulair Behuizing: NZXT H700i \nBelangrijk om te weten\n\n\n De pc functioneert naar behoren en heeft geen bekende technische mankementen. De pc is nog enigszins stoffig en dient door de koper zelf schoongemaakt te worden. Normale gebruikssporen passend bij de leeftijd. Uitsluitend verkoop als complete set, geen losse verkoop. Inclusief de momenteel aangesloten interne bekabeling. Geen extra kabels, aansluitstukken, adapters of overige accessoires inbegrepen. Deze dienen indien nodig zelf aangeschaft te worden. Exclusief SSD, HDD en besturingssysteem. De zichtbare opslag op de foto's wordt voor verkoop verwijderd. \nDe pc is tot op heden in gebruik geweest. De opslag wordt verwijderd omdat ik deze meeneem naar mijn nieuwe systeem.\n\n Alleen ophalen. \n\nBij interesse of vragen mag je gerust een bericht sturen. Graag serieuze biedingen naar waarde.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "price_each": null,
+   "price_total": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2481028620": {
+   "title": "Apple watch SE 32gb 44mm incl lader",
+   "url": "https://www.marktplaats.nl/v/sieraden-tassen-en-uiterlijk/smartwatches/m2481028620-apple-watch-se-32gb-44mm-incl-lader",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/047988da-6c29-46d5-85a0-6982816ddf9e?rule=ecg_mp_eps$_82.jpg",
+   "city": "Bedum",
+   "seller": "Eric",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 125.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Goeie apple watch te koop. Ziet er nog goed uit!",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [
+    [
+     "2026-12-26T17:40:32Z",
+     125.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": null,
+   "price_each": 125.0,
+   "price_total": 125.0,
+   "metric": 125.0,
+   "deal": false
+  },
+  "mp-m2481024488": {
+   "title": "Galaxy Tab A 2019",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/android-tablets/m2481024488-galaxy-tab-a-2019",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0e4a537e-a11d-40e0-b01d-dc7bdd75ddf6?rule=ecg_mp_eps$_82.jpg",
+   "city": "Oostwoud",
+   "seller": "Yenthe Treep",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {},
+   "description": "Veel gebruikt, heb nu een nieuw en wil deze dus verkopen. Geen barsten of krassen op het scherm en het scherm met gebruik is ook niks mis. Is alleen soms wat traag met spelletjes zoals Roblox. Voor de rest is hij snel en laad niet lang. Batterij is nog goed. Bericht mij gerust voor meer vragen.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "price_each": null,
+   "price_total": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2481019677": {
+   "title": "Gaming Pc",
+   "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige/m2481019677-gaming-pc",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7acd6d01-5ffe-48f1-b6d6-099642389798?rule=ecg_mp_eps$_82.jpg",
+   "city": "Groningen",
+   "seller": "ineke",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Titel: Game PC | RTX 5070 12GB | Ryzen 7 5700X | 32GB | 1TB\n\nTe koop: snelle game-pc, geschikt voor gamen in 1440p, videobewerking en lokale AI.\n\nSpecificaties:\n\n• Videokaart: MSI GeForce RTX 5070 Gaming Trio 12GB\n• Processor: AMD Ryzen 7 5700X (8 cores)\n• Werkgeheugen: 32GB (3000 MT/s)\n• Opslag: 1TB\n• Moederbord: B550M\n• Windows 11 Pro\n\nVraagprijs: €1.600\n\nZit 1 oled scherm bij waarvan ik een foto heb\n\nLinker scherm is geen oled\n\nEn toetsenbord met muis\n\nOngeveer 3 a 4 maanden oud\n\n( ik heb geen bonnetje meer)",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-26T17:40:32Z",
+   "active": true,
+   "first_seen": "2026-12-26T17:40:32Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "price_each": null,
+   "price_total": null,
+   "metric": null,
+   "deal": false
   }
  }
 }
