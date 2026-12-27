@@ -18,9 +18,9 @@
   "crucial p3",
   "m.2 2230"
  ],
- "deal_threshold": 97.66,
+ "deal_threshold": 100.0,
  "deal_rule": "goedkoopste 25%",
- "updated": "2026-12-27T05:44:35Z",
+ "updated": "2026-12-27T13:15:44Z",
  "last_run_complete": true,
  "history": [
   {
@@ -158,10 +158,10 @@
   },
   {
    "date": "2026-12-27",
-   "count": 94,
-   "min": 50.0,
-   "p25": 97.66,
-   "median": 126.91
+   "count": 86,
+   "min": 55.0,
+   "p25": 100.0,
+   "median": 130.0
   }
  ],
  "listings": {
@@ -2290,7 +2290,7 @@
    "description": "Te koop: Gloednieuwe WD Black SN850X NVMe SSD's. Beschikbaar in 2TB en 4TB opslagcapaciteit. Deze SSD's bieden extreem hoge snelheden voor gaming en veeleisende toepassingen. Perfect voor desktops en laptops die een upgrade nodig hebben. De 4TB variant is te zien op de foto. Neem contact op voor prijzen en beschikbaarheid van de 2TB variant.",
    "detail": 2,
    "highest_bid": 320.0,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [],
@@ -2327,7 +2327,7 @@
    "description": "Te koop aangeboden: een WD Black SN770 NVMe SSD met een capaciteit van 2TB. De verpakking is geopend (open box), maar de SSD is werkelijk nooit gebruikt en verkeert in absolute nieuwstaat. Ideaal voor zowel gaming PC's als laptops dankzij de snelle PCIe Gen4 prestaties met leessnelheden tot 5150 MB/s. Inclusief originele verpakking.",
    "detail": 2,
    "highest_bid": 180.0,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
@@ -2497,7 +2497,7 @@
    "description": "Beste,\n\nTe koop wegens overcompleet. De WD Black SN770 NVMe SSD 2TB is een razendsnelle interne SSD, ideaal voor de echte desktop of laptop gamer. De SSD biedt niet alleen genoeg opslag voor zo'n 40 games van 50 gigabyte, maar laat ze ook sneller opstarten en laden. Zo begin je meteen aan je potje.\n\nHoge lees- en schrijfsnelheden van 5.150 MB/s en 4.850 MB/s. Ondanks deze hogere snelheden verbruikt de SSD op maximale snelheid zijn energie een stuk efficiënter dan zijn voorganger. Bovendien levert de SN770 extra goede prestaties door de PCIe 4.0 interface. Hiermee zet je bestanden sneller over dan met PCIe 3.0. Voor de beste game ervaring stel je de gaming mode in, waarmee de SSD zijn topprestaties behaalt.\n\nIn het WD Black Dashboard houd je de prestaties en levensduur van de SSD goed in de gaten.\n\nDe gezondheidstoestand / conditie is 100% en in nieuwstaat!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
@@ -2618,7 +2618,7 @@
    "description": "Te koop aangeboden: een set bestaande uit een 8GB DDR4 RAM stick van Raider Gaming met een snelheid van 3200MHz en een betrouwbare Kingston NV2 500GB M.2 NVMe SSD. Beide onderdelen verkeren in goede staat en zijn ideaal voor het upgraden van je desktop PC voor snellere prestaties en extra geheugen. Werkt uitstekend.",
    "detail": 2,
    "highest_bid": 50.0,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
@@ -2638,7 +2638,7 @@
    "price_total": 50.0,
    "price_per_tb": 100.0,
    "metric": 100.0,
-   "deal": false
+   "deal": true
   },
   "mp-m2467535554": {
    "title": "Kingston NV2 PCIe 4.0 NVMe SSD - 500GB - M.2",
@@ -2702,7 +2702,7 @@
    "description": "M.2 NVMe-SSD's, per stuk 50 euro (vaste prijs). Alle drie 125 euro.\n\n1x Kingston NV2 250GB (SNV2S/250G)\n- PCIe 4.0 x4 NVMe\n- Tot 3.000 MB/s lezen en 1.300 MB/s schrijven\n- Werkt ook in een PCIe 3.0-slot\n\n1x Samsung PM981 256GB (MZVLB256HAHQ-000H1)\n- PCIe 3.0 x4 NVMe\n- OEM-versie van de Samsung 970 EVO\n- Tot ca. 3.000 MB/s lezen\n- HP-onderdeelnummer L11634-001\n\nAlle drie: formaat M.2 2280 (M-key), geschikt voor pc's en laptops met een M.2-slot dat NVMe ondersteunt.\n\nOphalen of verzenden (verzendkosten voor de koper).",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
@@ -2783,7 +2783,7 @@
    "description": "Brand new ssd.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
@@ -2822,7 +2822,7 @@
    "description": "Crucial P3 4TB PCIe Gen4 NVMe M.2 2280 Interne Gaming SSD, tot 7.100 MB/s\nGetest en GOED!\n\nHeb je vragen of interesse, stuur een bericht!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
@@ -3194,7 +3194,7 @@
    "description": "Te koop aangeboden: een gloednieuwe Western Digital PC SN740 NVMe M.2 2230 SSD met een capaciteit van 1TB. Dit compacte formaat (2230) is ideaal voor handheld consoles zoals de Steam Deck en ASUS ROG Ally, of compacte laptops en mini-PCs. Biedt supersnelle laadtijden en betrouwbare opslagprestaties. De SSD is splinternieuw en nooit gebruikt.",
    "detail": 2,
    "highest_bid": 110.0,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
@@ -3284,7 +3284,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
     [
@@ -3321,7 +3321,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-08T15:29:33Z",
    "price_history": [
     [
@@ -5261,7 +5261,7 @@
    "description": "Crucial P3 500GB CT500P3SSD8 M.2 80mm SSD | Nette staat\n\n- In nette staat\n- 1 Maand garantie\nDirect bestellen? Klik op de link in deze advertentie en bestel het product, veilig, betrouwbaar en snel in onze webshop.\n\n VRAGEN OF ADVIES NODIG? \nBel of app ons, of stuur ons een berichtje via Marktplaats, we staan voor je klaar.\n\n IETS INRUILEN? \nLever je oude product in en krijg korting op je nieuwe aankoop. Neem contact met ons op voor de mogelijkheden.\n\n PRODUCT VERKOPEN? \nWij kopen vrijwel alles in wat je ook op onze webshop of Marktplaats-pagina ziet. Stuur ons een berichtje met foto's via WhatsApp of kom langs in de winkel.\n\n ADRES- EN CONTACTGEGEVENS \n\nUsed Products Almere\nSchoutstraat 9\n1315 EV, Almere\n\nTelefoon & WhatsApp: 036 - 841 79 62\n\n\n VERZENDING \nPakketten: € 6,95\nBrievenbuspost: € 3,95\n\nWij versturen altijd verzekerd en aangetekend.\n\n GARANTIE OP JE AANKOOP \nBij ons krijg je standaard garantie op elk product. De duur hangt af van het type artikel en staat op de bon. Mocht er iets niet goed werken, dan zorgen wij voor een snelle oplossing . Lukt reparatie niet, dan kun je het ruilen of een tegoedbon krijgen. Alleen in uitzonderlijke gevallen geven wij geld terug.\n\n BETAALMOGELIJKHEDEN \nContant of pin in de winkel\nOverboeking per bank\niDEAL | WERO via de webshop\niDEAL in3 – betaal in 3 rentevrije termijnen (alleen mogelijk tot € 600,-)",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-09T20:57:51Z",
    "price_history": [
@@ -5303,7 +5303,7 @@
    "description": "Te koop: crucial p3 plus 2tb (2000gb) interne nvme ssd (m.2 2280, Pcie gen4 x4).",
    "detail": 2,
    "highest_bid": 999999.0,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-10T09:36:43Z",
    "price_history": [
@@ -6950,7 +6950,7 @@
    "description": "Te koop aangeboden: een Micron 256GB NVMe M.2 2230 SSD. Dit compacte interne opslagstation is ideaal voor laptops, mini-PC's of handheld consoles zoals de Steam Deck. Verkerend in goede staat en volledig werkend.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-11T05:52:11Z",
    "price_history": [
@@ -6995,7 +6995,7 @@
    "description": "#####################################\n########### ENGLISH BELOW ###########\n#####################################\n\nVaste prijs, niet onderhandelbaar. Ruilen doe ik niet.\n\nSK hynix BC511 512GB NVMe SSD (M.2 2230, PCIe 3.0), volledig getest en alles werkt.\n\nSPECIFICATIES:\nMerk - SK hynix\nModel - BC511 512GB (HFM512GDGTNI-82A0A)\nDell P/N - 0TG8T0\nCapaciteit - 512GB (512,1 GB)\nFormaat - M.2 2230 (kort formaat)\nAansluiting - PCIe 3.0 x4 NVMe (NVMe 1.3)\nFirmware - 11001101\nProductiejaar - 2023\n\nSMART-STATUS (zie screenshot):\nGezondheid - Good, 99%\nIngeschakelde uren - 3774\nAantal keer ingeschakeld - 39\nTotaal geschreven - ca. 32,8 TB (32778 GB)\nMedia- en data-integriteitsfouten - 0\nTemperatuur bij uitlezen - 41 graden Celsius\n\nUitgelezen en volledig getest zonder fouten.\nGeschikt voor laptops, mini-pc's en handhelds met een M.2 2230 NVMe-slot (bijv. Steam Deck, ROG Ally, Surface). Let op: dit is een gebruikte SSD - maak altijd back-ups.\n\nVerzending is niet mogelijk, alleen ophalen!\nVragen over verzending beantwoord ik niet.\nBij ophalen kan het product ter plaatse bekeken en getest worden.\nRetourneren is niet mogelijk.\nNa betaling zijn er geen restituties mogelijk, ongeacht de reden!\nMet de aankoop ga je akkoord met deze voorwaarden.\n\nAls je vragen hebt, stuur me gerust een bericht!\n\n#####################################\n\nFixed price, not negotiable. No trades.\n\nSK hynix BC511 512GB NVMe SSD (M.2 2230, PCIe 3.0), fully tested and everything works.\n\nSPECIFICATIONS:\nBrand - SK hynix\nModel - BC511 512GB (HFM512GDGTNI-82A0A)\nDell P/N - 0TG8T0\nCapacity - 512GB (512.1 GB)\nForm factor - M.2 2230 (short form factor)\nConnection - PCIe 3.0 x4 NVMe (NVMe 1.3)\nFirmware - 11001101\nManufacturing year - 2023\n\nSMART STATUS (see screenshot):\nHealth - Good, 99%\nPower-on hours - 3774\nPower-on count - 39\nTotal written - approx. 32.8 TB (32778 GB)\nMedia and data integrity errors - 0\nTemperature at readout - 41 degrees Celsius\n\nRead out and fully tested without errors.\nSuitable for laptops, mini-PCs and handhelds with an M.2 2230 NVMe slot (e.g. Steam Deck, ROG Ally, Surface). Please note: this is a used SSD - always keep backups.\n\nShipping is not possible, only personal pickup!\nI will not answer questions about shipping.\nThe item can be inspected and tested on the spot at pickup.\nReturns are not accepted.\nAfter payment, no refunds are offered, regardless of the reason!\nBy purchasing, you agree to these conditions.\n\nIf you have any questions, feel free to message me!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-11T05:52:11Z",
    "price_history": [
@@ -13040,7 +13040,7 @@
    "description": "SK Hynix BC511 NVMe M.2 SSD 512GB – Zo goed als nieuw! \n\nTe koop aangeboden: een snelle en betrouwbare SK Hynix BC511 NVMe M.2 SSD met een opslagcapaciteit van 512GB.\n\nDe SSD verkeert in geheel nieuwe staat en is ideaal om je laptop of desktop een flinke snelheidsboost te geven! Profiteer van snelle opstarttijden, kortere laadtijden en uitstekende prestaties bij dagelijks gebruik.\n\n Specificaties en voordelen: \nMerk: SK Hynix\nModel: Gen4\nOpslagcapaciteit: 512GB\nType: NVMe M.2 SSD\nHoge lees- en schrijfsnelheden\nBetrouwbare opslag\nGeheel nieuwe staat\nIdeaal voor laptops en desktops\nKlaar voor direct gebruik\n\n⭐ Meer dan 2700 positieve reviews!\n⭐ Al 5 jaar actief op Marktplaats.\n⭐ Betrouwbare verkoper en snelle afhandeling.\n⭐ 1 jaar garantie op de SSD \n📦 Ophalen is mogelijk.\n📮 Verzenden is uiteraard ook mogelijk.\n⭐ Diverse SSD's voor laptop en desktop in voorraad. Bekijk ook eens de overige advertenties! \n\nDe SSD is klaar voor een nieuwe eigenaar!\n\n Interesse? Stuur gerust een berichtje. Snelle reactie gegarandeerd!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-14T14:03:55Z",
    "price_history": [
@@ -14575,7 +14575,7 @@
    "description": "5x 1TB Crucial P3 nvme ssd's. Health staat op foto 2. \n\n Wij hanteren vaste prijzen per stuk en reageren niet op lagere biedingen. Al onze producten zijn grondig getest, zodat je gegarandeerd kiest voor de beste kwaliteit en betrouwbaarheid. Zie je het ergens anders goedkoper? Dan staat het je uiteraard vrij daar te bestellen. \n\n 3x 100% \n 2x 99% \n\n🛡️ Garantie & service: \n• 7 dagen hardware garantie (Alleen bij het gebruik voor gaming. Bij het toepassen van AI of Mining vervalt de garantie direct!).\n• 1 maand gratis software ondersteuning\n• Testen bij afhalen mogelijk\n\n🔁 Inruil van oude PC’s, laptops en onderdelen mogelijk \n (géén consoles of Apple-producten) \n\n🚚 Ophalen of levering op locatie mogelijk \n💳 Betaling via bankoverschrijving of betaalverzoek\n💶 Optionele diensten op locatie: \n• Plaatsing & installatie: €40 per uur (inclusief reistijd tot 20 km)\n– Buiten 20 km: €0,30 per km (enkele reis)\n– Eerste uur volledig, daarna per kwartier\n• Alleen brengen: €25 tot 20 km, daarna €0,30 per km\n\n⏳ Wees er snel bij – snelle omloop, op = op! \n👉 Bekijk ook mijn andere advertenties voor meer systemen & onderdelen!\n\nMet vriendelijke groet,\n Siedo \n Fusion PC’s – Dé betrouwbare refurbished PC specialist \nKVK: 98047906\n\n Openingstijden (op afspraak): \nMaandag: 9:00 / 21:00\nDinsdag: 9:00 / 21:00\nWoensdag: 9:00 / 21:00\nDonderdag: 9:00 / 21:00\nVrijdag: 9:00 / 21:00\nZaterdag: 9:00 / 21:00\nZondag: Gesloten, wel bereikbaar via berichten of whatsapp",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-15T12:00:04Z",
    "price_history": [
@@ -14595,7 +14595,7 @@
    "price_total": 100.0,
    "price_per_tb": 100.0,
    "metric": 100.0,
-   "deal": false
+   "deal": true
   },
   "mp-m2475522626": {
    "title": "SSD Kioxia KBG40ZNS512G 512GB M.2 NVMe SSD",
@@ -16146,7 +16146,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-16T17:14:07Z",
    "price_history": [
     [
@@ -16177,7 +16177,7 @@
    "price_total": 25.0,
    "price_per_tb": 97.66,
    "metric": 97.66,
-   "deal": true
+   "deal": false
   },
   "mp-m2467338818": {
    "title": "HP EliteBook 830 G8/Intel Core i5/8GB/256GB NVMe/Windows 11",
@@ -17896,7 +17896,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-17T13:03:23Z",
    "price_history": [
     [
@@ -17915,7 +17915,7 @@
    "price_total": 25.0,
    "price_per_tb": 97.66,
    "metric": 97.66,
-   "deal": true
+   "deal": false
   },
   "mp-m2470242703": {
    "title": "Samsung 990 EVO Plus 2TB NVMe SSD",
@@ -18023,7 +18023,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-17T13:03:23Z",
    "price_history": [
     [
@@ -19846,7 +19846,7 @@
    "description": "Te koop aangeboden: een WD PC SN740 1TB NVMe SSD in M.2 2280 formaat. Deze supersnelle SSD verkeert in uitstekende staat en biedt een volle capaciteit van 1TB. Ideaal voor het upgraden van zowel desktop pc's als laptops voor snellere laadtijden en optimale prestaties.\n\nBieden naar waarde a.u.b., onzinbiedingen worden genegeerd.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-18T17:43:06Z",
    "price_history": [],
@@ -20188,7 +20188,7 @@
    "description": "Te koop aangeboden: een gebruikte Western Digital PC SN530 NVMe SSD met een opslagcapaciteit van 256GB. Dit is een snelle M.2 SSD die geschikt is voor zowel laptops als desktops. De schijf werkt nog uitstekend en is ideaal voor het upgraden van je pc of laptop voor snellere laadtijden en betere prestaties.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-18T17:43:06Z",
    "price_history": [
@@ -20748,7 +20748,7 @@
    "description": "Te koop aangeboden: een snelle Lexar NM790 2 TB M.2 NVMe SSD. Ideaal voor het upgraden van je desktop of laptop met enorme opslagruimte en hoge overdrachtssnelheden dankzij PCIe 4.0. Verkeert in uitstekende staat.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-19T12:06:29Z",
    "price_history": [
@@ -20795,7 +20795,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-19T12:06:29Z",
    "price_history": [
     [
@@ -21073,7 +21073,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-19T12:06:29Z",
    "price_history": [
     [
@@ -21930,7 +21930,7 @@
    "description": "Te koop: Kingston KC3000 512GB PCIe 4.0 NVMe M.2 SSD.\n\nDe SSD is volledig nieuw, ongebruikt en zit nog in de originele, ongeopende verpakking.\n\nSpecificaties:\n\n- Merk: Kingston\n- Model: KC3000\n- Opslagcapaciteit: 512GB\n- Aansluiting: PCIe 4.0 NVMe M.2\n- Leessnelheid: tot 7.000 MB/s\n- Schrijfsnelheid: tot 3.900 MB/s\n\nEen snelle en betrouwbare SSD, ideaal voor een gaming-pc, PS5, desktop of laptop die M.2 NVMe ondersteunt.\n\nDe winkelprijs ligt bij verschillende webshops boven de €250.\n\nBij interesse of vragen mag je gerust een bericht sturen!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-19T17:04:16Z",
    "price_history": [],
@@ -22010,7 +22010,7 @@
    "description": "Te koop: 3x Samsung 980 PRO 2TB PCIe 4.0 NVMe M.2 SSD.\n\nEén van de drie heeft ook een heatsink, foto volgt nog.\n\nGaan weg omdat ze overbodig zijn geworden.\n\nPrijs: € 275 per stuk, of € 750 voor alle drie.\n\nAlle drie de schijven zijn getest met CrystalDiskInfo (zie screenshots):\n- 0 mediafouten, 0 fouten in het foutlog\n- 100% reserveblokken beschikbaar\n- Nieuwste firmware (5B2QGXA7), dus mét de fix voor de bekende 980 PRO-bug\n\nSchijf 1 – 980 PRO 2TB (zonder heatsink)\nGezondheid 98%, 15,7 TB geschreven, 5712 draaiuren\n\nSchijf 2 – 980 PRO 2TB (zonder heatsink)\nGezondheid 99%, 16,5 TB geschreven, 5738 draaiuren\n\nSchijf 3 – 980 PRO 2TB met heatsink\nGezondheid 100%, slechts 0,6 TB geschreven, 959 draaiuren\nPast dankzij de heatsink direct in een PS5.\n\nSpecificaties:\n- Lezen tot 7.000 MB/s, schrijven tot 5.100 MB/s\n- M.2 2280, PCIe 4.0 x4, NVMe\n- Geschikt voor pc, laptop en PS5\n- Levensduur volgens Samsung 1.200 TBW; deze schijven zitten op circa 1% daarvan\n\nDe schijven worden volledig gewist geleverd.\n\nOphalen of verzenden (verzendkosten voor koper).",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-19T17:04:16Z",
    "price_history": [
@@ -22317,7 +22317,7 @@
    "description": "Te koop aangeboden: een zo goed als nieuwe Samsung 980 PRO 1TB NVMe M.2 SSD. Biedt razendsnelle prestaties met leessnelheden tot 7000 MB/s, ideaal voor zowel high-end gaming pc's als PlayStation 5 consoles. in originele verpakking.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-19T21:17:31Z",
    "price_history": [],
@@ -22564,7 +22564,7 @@
    "description": "Aangeboden: Gebruikte Samsung SSD van 2 TB.\nWordt gereset voordat hij wordt overhandigd.\n\nFijne dag!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-19T21:17:31Z",
    "price_history": [
@@ -22653,7 +22653,7 @@
    "description": "Western Digital PC SN740 NVMe SSD met een capaciteit van 256GB.\n\nHet betreft een compacte M.2 2230 form factor, ideaal voor bijvoorbeeld de Steam Deck, Microsoft Surface of compacte laptops en mini-PCs.\n\nMaakt gebruik van PCIe Gen4 x4 voor snelle prestaties.\nVerkeert in nette en werkende staat.\n\n€25",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-20T12:15:07Z",
    "price_history": [
@@ -23095,7 +23095,7 @@
    "description": "tka\n\nCrucial 500GB SSD 3500 MB/S PCIe 3.0 NVMe M.2\nCT500P3SSD8\nOngebruikt. In nieuwstaat.\nVaste prijs €100,-",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-20T17:22:39Z",
    "price_history": [
@@ -23466,7 +23466,7 @@
    "description": "Te koop aangeboden: een Western Digital PC SN530 256GB NVMe M.2 SSD. Het betreft een betrouwbare en snelle PCIe Gen3 x4 SSD die uitstekend geschikt is voor zowel laptops als desktops. De opslagcapaciteit bedraagt 256 GB. De SSD is in gebruikte maar volledig werkende staat. Ideaal als snelle upgrade of vervanging.\n\nUit laptop gehaald vanwege upgrade.\n\nGraag ophalen in Hengelo.\n\nGeen betaalverzoeken via marktplaats, dus verzenden met kopersbescherming is niet mogelijk",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-20T17:22:39Z",
    "price_history": [
@@ -23675,7 +23675,7 @@
    "description": "Kingston NV2 500GB NVMe SSD (SNV2S/500G), gebruikt en volledig werkend, daarom scherp geprijsd.\n\n- Interface: PCIe 4.0 x4 NVMe, M.2 2280 (werkt ook in een PCIe 3.0-slot)\n- Snelheid: tot 3500 MB/s lezen / 2100 MB/s schrijven\n- 1.846 gebruiksuren, 1,37 TB geschreven\n- SMART: PASSED, 0% slijtage, 100% reserveblokken, 0 mediafouten\n- Eerlijk vermeld: de SSD is in het verleden te warm geweest (35 min boven de waarschuwings- en 46 min boven de kritieke temperatuur)\n- Foutlog-teller: 6, zonder opgeslagen fout (zie SMART-rapport)\n\nSMART-rapport bij de foto's. Serienummer: 50026B76863EF2B8. Verzenden (PostNL) of ophalen.\n\nInteresse in meer dan één SSD? Ik heb meerdere SSD's te koop en kan ze samen in één zending versturen, zodat u maar één keer verzendkosten betaalt. Stuur me een bericht om dit te regelen.\n\n### Vanwege de vele berichten en biedingen van oplichters accepteer ik helaas geen biedingen. De vermelde prijs is definitief. Wilt u dit artikel kopen? Klik dan op \"Direct kopen\". Bedankt voor uw begrip! ###\n\nKingston NV2 500GB NVMe SSD (SNV2S/500G), used and fully working, priced accordingly.\n\n- Interface: PCIe 4.0 x4 NVMe, M.2 2280 (also works in a PCIe 3.0 slot)\n- Speed: up to 3500 MB/s read / 2100 MB/s write\n- 1,846 power-on hours, 1.37 TB written\n- SMART: PASSED, 0% wear, 100% spare blocks, 0 media errors\n- Stated honestly: the SSD ran too hot in the past (35 min above the warning and 46 min above the critical temperature)\n- Error log counter: 6, with no error stored (see SMART report)\n\nSMART report in the photos. Serial: 50026B76863EF2B8. Shipping (PostNL) or pickup.\n\nInterested in more than one SSD? I have several other SSDs listed and can combine them into one shipment, so you only pay for shipping once. Just send me a message to arrange it.\n\n### Because I receive many messages and offers from scammers, I'm sorry, but I don't accept bids. The listed price is final. If you'd like to buy this item, please click \"Direct kopen\". Thank you for your understanding! ###",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-20T17:22:39Z",
    "price_history": [
@@ -24413,7 +24413,7 @@
    "description": "Kingston NV2 500GB NVMe SSD (SNV2S/500G), licht gebruikt en in uitstekende staat.\n\n- Interface: PCIe 4.0 x4 NVMe, M.2 2280 (werkt ook in een PCIe 3.0-slot)\n- Snelheid: tot 3500 MB/s lezen / 2100 MB/s schrijven\n- Slechts 120 gebruiksuren, 694 GB geschreven\n- SMART: PASSED, 0% slijtage, 100% reserveblokken, 0 mediafouten, nooit oververhit\n- Foutlog-teller: 4, zonder opgeslagen fout (zie SMART-rapport)\n\nSMART-rapport bij de foto's. Serienummer: 50026B76866B3AE9. Verzenden (PostNL) of ophalen.\n\nInteresse in meer dan één SSD? Ik heb meerdere SSD's te koop en kan ze samen in één zending versturen, zodat u maar één keer verzendkosten betaalt. Stuur me een bericht om dit te regelen.\n\n### Vanwege de vele berichten en biedingen van oplichters accepteer ik helaas geen biedingen. De vermelde prijs is definitief. Wilt u dit artikel kopen? Klik dan op \"Direct kopen\". Bedankt voor uw begrip! ###\n\nKingston NV2 500GB NVMe SSD (SNV2S/500G), lightly used and in excellent condition.\n\n- Interface: PCIe 4.0 x4 NVMe, M.2 2280 (also works in a PCIe 3.0 slot)\n- Speed: up to 3500 MB/s read / 2100 MB/s write\n- Only 120 power-on hours, 694 GB written\n- SMART: PASSED, 0% wear, 100% spare blocks, 0 media errors, never overheated\n- Error log counter: 4, with no error stored (see SMART report)\n\nSMART report in the photos. Serial: 50026B76866B3AE9. Shipping (PostNL) or pickup.\n\nInterested in more than one SSD? I have several other SSDs listed and can combine them into one shipment, so you only pay for shipping once. Just send me a message to arrange it.\n\n### Because I receive many messages and offers from scammers, I'm sorry, but I don't accept bids. The listed price is final. If you'd like to buy this item, please click \"Direct kopen\". Thank you for your understanding! ###",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-20T17:22:39Z",
    "price_history": [
@@ -24852,7 +24852,7 @@
    "description": "Te koop aangeboden: een supersnelle Western Digital PC SN530 NVMe SSD met een capaciteit van 256GB in een compact M.2 2242 formaat.\n\nIdeaal voor het upgraden van laptops, mini PC's of specifieke systemen die dit formaat ondersteunen.\n\nDe SSD verkeert in uitstekende staat en is 100% health.\nWordt veilig verzonden in een antistatisch doosje met bubbelenvelop.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-21T05:39:57Z",
    "price_history": [
@@ -27240,7 +27240,7 @@
    "description": "Nieuw in doos",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-22T19:19:25Z",
    "price_history": [
@@ -27552,7 +27552,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-22T19:19:25Z",
    "price_history": [
     [
@@ -27592,7 +27592,7 @@
    "description": "Te koop aangeboden: een betrouwbare Kioxia 256GB M.2 NVMe SSD (voorheen Toshiba). Deze snelle interne solid-state drive is ideaal voor het upgraden van een laptop of desktop. De SSD verkeert in goede staat. Perfect voor een snelle opstarttijd en extra opslagruimte.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-22T19:19:25Z",
    "price_history": [
@@ -28045,7 +28045,7 @@
    "description": "WD Black SN770 NVMe SSD met een capaciteit van 1TB. Ik verkoop een aantal wat kleinere ssds omdat ik ben overgestapt naar een paar met wat grotere capiciteit... Zie 2e screenshot voor smartctl gegevens. Berichtje bij vragen mag altijd!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T01:23:55Z",
    "price_history": [
@@ -28461,7 +28461,7 @@
    "description": "Te koop aangeboden: een perfect werkende SSSTC CL4 512 GB NVMe SSD in het compacte M.2 2230-formaat, oorspronkelijk uit een Dell-systeem en geproduceerd in december 2022. Ideaal voor een Steam Deck, Microsoft Surface, ultrabook of mini-pc met een M.2 2230 NVMe-slot.\n\nSpecificaties:\n- Merk/model: SSSTC CL4-3D512-Q11 (Dell DP/N 06VFN3)\n- Capaciteit: 512 GB\n- Interface: PCIe Gen4 x4, NVMe (werkt ook in een Gen3-slot)\n- Vormfactor: M.2 2230 (22 x 30 mm), M-key\n- Geheugen: 3D TLC NAND\n- Snelheid: tot 3.700 MB/s lezen en 2.600 MB/s schrijven (opgave fabrikant)\n- Fabrikant: SSSTC, voorheen de SSD-tak van Lite-On, nu onderdeel van Kioxia\n\nStaat:\nWordt herkend en werkt naar behoren; de gezondheidsgegevens (SMART) konden niet worden uitgelezen. Let op: dit is een kort 2230-model (30 mm), controleer of je apparaat dit formaat ondersteunt.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -28545,7 +28545,7 @@
    "description": "Te koop aangeboden: een perfect werkende SK hynix BC511 512 GB NVMe SSD in het standaard M.2 2280-formaat, oorspronkelijk uit een HP-systeem en met een gezondheid van 100%. Een snelle SSD, ideaal voor een vlotte Windows-installatie of als upgrade voor een laptop of desktop.\n\nSpecificaties:\n- Merk/model: SK hynix BC511 HFM512GDJTNI-82A0A (HP P/N L61178-001)\n- Capaciteit: 512 GB\n- Interface: PCIe Gen3 x4, NVMe 1.3\n- Vormfactor: M.2 2280, M-key\n- Geheugen: SK hynix 3D TLC NAND\n\nStaat:\nGetest met CrystalDiskInfo: gezondheid Goed (100%), 431 bedrijfsuren, ca. 3,6 TB geschreven en geen media- of integriteitsfouten (zie screenshot).",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -28587,7 +28587,7 @@
    "description": "WD PC SN740 256GB NVMe SSD, M.2 2230.\n\n- Type: SDDPTQD-256G\n- PCIe Gen4 x4 NVMe\n- Formaat M.2 2230 (kort model)\n- Geschikt voor laptops, mini-pc's, Steam Deck en ROG Ally\n- Productiedatum juli 2023\n\nWordt leeg (gewist) verzonden.\n\nAlleen verzenden, niet ophalen. Wordt goed verpakt verzonden.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -28629,7 +28629,7 @@
    "description": "Te koop aangeboden: een perfect werkende Micron 2300 512 GB NVMe SSD in het standaard M.2 2280-formaat, oorspronkelijk uit een Dell-systeem en met een gezondheid van 95%. Een snelle SSD, ideaal voor een vlotte Windows-installatie of als upgrade voor een laptop of desktop.\n\nSpecificaties:\n- Merk/model: Micron 2300 MTFDHBA512TDV-1AZ1AABDA (Dell DP/N 0N7JKT)\n- Capaciteit: 512 GB\n- Interface: PCIe Gen3 x4, NVMe 1.3\n- Vormfactor: M.2 2280, M-key\n- Geheugen: Micron 96-laags 3D TLC NAND\n- Snelheid: tot 3.300 MB/s lezen en 2.700 MB/s schrijven\n- Levensduur: 300 TBW\n\nStaat:\nGetest met CrystalDiskInfo: gezondheid Goed (95%), 1.885 bedrijfsuren, ca. 9,9 TB geschreven en geen media- of integriteitsfouten (zie screenshot).",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -28707,7 +28707,7 @@
    "description": "Te koop aangeboden: een Samsung 990 PRO 2TB PCIe 4.0 NVMe M.2 SSD. Verkeert in uitstekende, zo goed als nieuwe staat en komt in de originele verpakking. Biedt razendsnelle prestaties met leessnelheden tot 7450 MB/s, ideaal voor zowel high-end gaming pc's als laptops en desktops. Gaat weg wegens een upgrade.\n\nOptioneel ik heb ook een losse 970 evo plus 1tb m.2 ssd. Stuur gerust een appje voor meer info.(helaas geen doos beschikbaar)",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -28904,7 +28904,7 @@
    "description": "Samsung PM9A1 SSD van 1 TB, typenummer MZ-VL21T00. Dit is de zakelijke tegenhanger van de Samsung 980 Pro: een snelle M.2 NVMe-schijf met PCIe 4.0 (formaat 2280).\n\nGeschikt voor desktops en laptops met een M.2 NVMe-sleuf. Gebruikt.\n\nDe schijf wordt vooraf gewist. Een screenshot met de gezondheid stuur ik graag op verzoek.\n\nVraagprijs 130 euro. Ophalen in Breda of verzenden op kosten van de koper.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -29105,7 +29105,7 @@
    "description": "Type opslag: Solid State Drive (SSD) Modelcode: P3 (CT1000P3SSD8) Formfactor: M.2 2280 (M-key, enkelzijdig) Interface: PCIe Gen 3.0 x4 Protocol: NVMe 1.3 Opslagcapaciteit: 1000 GB (1 TB) Controller: Phison PS5021-E21T (DRAM-less met Host Memory Buffer / HMB en Dynamic Write Acceleration SLC-cache) Type flashgeheugen: Micron 176-laags 3D QLC NAND Leessnelheid (maximaal): 3.500 MB/s Schrijfsnelheid (maximaal): 3.000 MB/s \n\n Beveiliging : Geen wachtwoord actief (ondersteunt hardwarematige encryptie / AES-256 & TCG Opal 2.0)\n Status : Getest, veilig gewist (secure-erase), niet-geformatteerd\n Resultaat : SSD is gereset naar fabrieksinstellingen en plug & play (direct klaar voor gebruik)\n\n\n Wil je controleren of deze specifieke Crucial M.2 NVMe SSD compatibel is met een bepaalde laptop, desktop of mini-pc, of wil je hem gebruiken als extra opslag naast een al aanwezige schijf? Geef gerust het merk en model van je apparaat door. \n\n3 maanden garantie, factuur op verzoek.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -29187,7 +29187,7 @@
    "description": "Type opslag: Solid State Drive (SSD) Modelcode: PM9A1 (MZ-VL21T00 / OEM-variant van de Samsung 980 PRO) Formfactor: M.2 2280 (enkelzijdig) Interface: PCIe Gen 4.0 x4 Protocol: NVMe 1.3c Opslagcapaciteit: 1 TB (1024 GB) Controller: Samsung Elpis (S4LV003, 8-kanaals met 1 GB LPDDR4 DRAM-cache en Intelligent TurboWrite SLC-cache) Type flashgeheugen: Samsung 128-laags 3D V-NAND TLC Leessnelheid (maximaal): 7000 MB/s Schrijfsnelheid (maximaal): 5100 MB/s \n\n Beveiliging : Geen wachtwoord actief (ondersteunt hardwarematige AES 256-bit encryptie / TCG Opal 2.0)\n Status : Getest, veilig gewist (secure-erase), niet-geformatteerd\n Resultaat : SSD is gereset naar fabrieksinstellingen en plug & play (direct klaar voor gebruik)\n\n\n Wil je controleren of deze specifieke Samsung NVMe SSD compatibel is met een bepaalde laptop, desktop, mini-pc of PlayStation 5, of wil je hem gebruiken als extra opslag naast een al aanwezige schijf? Geef gerust het merk en model van je apparaat door. \n\n3 maanden garantie, factuur op verzoek.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [
@@ -29506,7 +29506,7 @@
    "description": "Tekoop:\n\nSamsung SSD`s\n\nModellen:\n\nMZ-V7S500BW Samsung 970 Evo Plus 500GB\nMZ-V5P512BW Samsung 950 Pro 512GB\nMZ-V6P512BW Samsung 960 Pro 512GB\n\n€ 70,- per stuk (vaste prijs)",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-23T18:59:10Z",
    "price_history": [],
@@ -29585,7 +29585,7 @@
    "description": "Set van 2 Kingston NVMe M.2 SSD's, samen verkocht voor één prijs: een Kingston NV2 500GB (licht gebruikt) en een Kingston OM8SEP4 512GB (zo goed als nieuw).\n\nKingston NV2 500GB (SNV2S/500G), licht gebruikt:\n- Interface: PCIe 4.0 x4 NVMe, M.2 2280 (werkt ook in een PCIe 3.0-slot)\n- Snelheid: tot 3500 MB/s lezen / 2100 MB/s schrijven\n- 120 gebruiksuren, 694 GB geschreven\n- SMART: PASSED, 0% slijtage, 100% reserveblokken, 0 mediafouten, nooit oververhit\n- Foutlog-teller: 4, zonder opgeslagen fout (zie SMART-rapport)\n- Serienummer: 50026B76866B3AE9\n\nKingston OM8SEP4 512GB (OM8SEP4512Q-A0), zo goed als nieuw:\n- Interface: PCIe 4.0 x4 NVMe, M.2 2280 (werkt ook in een PCIe 3.0-slot)\n- TLC-flashgeheugen (Kioxia BiCS5): duurzamer en stabieler dan QLC\n- OEM-model van Kingston, geleverd zonder doos\n- 162 gebruiksuren, 350 MB geschreven\n- SMART: PASSED, 0% slijtage, 100% reserveblokken, 0 mediafouten, nooit oververhit\n- Serienummer: 50026B7282C92BA6\n\nSMART-rapporten van beide SSD's bij de foto's. Verzenden (PostNL) of ophalen.\n\nInteresse in meer SSD's? Ik heb meerdere SSD's te koop en kan ze samen in één zending versturen, zodat u maar één keer verzendkosten betaalt. Stuur me een bericht om dit te regelen.\n\n### Vanwege de vele berichten en biedingen van oplichters accepteer ik helaas geen biedingen. De vermelde prijs is definitief. Wilt u dit artikel kopen? Klik dan op \"Direct kopen\". Bedankt voor uw begrip! ###\n\nSet of 2 Kingston NVMe M.2 SSDs, sold together for one price: a Kingston NV2 500GB (lightly used) and a Kingston OM8SEP4 512GB (like new).\n\nKingston NV2 500GB (SNV2S/500G), lightly used:\n- Interface: PCIe 4.0 x4 NVMe, M.2 2280 (also works in a PCIe 3.0 slot)\n- Speed: up to 3500 MB/s read / 2100 MB/s write\n- 120 power-on hours, 694 GB written\n- SMART: PASSED, 0% wear, 100% spare blocks, 0 media errors, never overheated\n- Error log counter: 4, with no error stored (see SMART report)\n- Serial: 50026B76866B3AE9\n\nKingston OM8SEP4 512GB (OM8SEP4512Q-A0), like new:\n- Interface: PCIe 4.0 x4 NVMe, M.2 2280 (also works in a PCIe 3.0 slot)\n- TLC flash memory (Kioxia BiCS5): more durable and consistent than QLC\n- Kingston OEM model, supplied without a box\n- 162 power-on hours, 350 MB written\n- SMART: PASSED, 0% wear, 100% spare blocks, 0 media errors, never overheated\n- Serial: 50026B7282C92BA6\n\nSMART reports of both SSDs in the photos. Shipping (PostNL) or pickup.\n\nInterested in more SSDs? I have several other SSDs listed and can combine them into one shipment, so you only pay for shipping once. Just send me a message to arrange it.\n\n### Because I receive many messages and offers from scammers, I'm sorry, but I don't accept bids. The listed price is final. If you'd like to buy this item, please click \"Direct kopen\". Thank you for your understanding! ###",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-24T01:28:34Z",
    "price_history": [
@@ -29871,7 +29871,7 @@
    "description": "Te koop aangeboden: een snelle Lexar NM710 1TB M.2 2280 PCIe Gen4x4 NVMe SSD. Deze interne solid state drive is ideaal voor het upgraden van je desktop of laptop voor snellere laadtijden en optimale prestaties. Verkeert in uitstekende conditie en werkt perfect.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-24T10:22:41Z",
    "price_history": [
@@ -29992,7 +29992,7 @@
    "description": "Te koop: Kingston A2000 1TB NVMe M.2 SSD.\n\nDe SSD is in zeer goede staat en werkt perfect, zonder problemen.\n\n- Capaciteit: 1TB\n- Gezondheid: 95%\n- PCIe 3.0 x4 NVMe\n- M.2 2280\n\nOphalen of verzenden mogelijk.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-24T10:22:41Z",
    "price_history": [
@@ -30163,7 +30163,7 @@
    "detail": 2,
    "highest_bid": 370.0,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-24T10:22:41Z",
    "price_history": [
     [
@@ -30241,7 +30241,7 @@
    "description": "Te koop aangeboden: een gloednieuwe Samsung 980 PRO 1TB NVMe M.2 SSD. Deze krachtige interne SSD biedt extreem hoge lees- en schrijfsnelheden tot wel 7000 MB/s dankzij de PCIe 4.0 technologie. Ideaal voor zowel high-end gaming pc's als laptops en desktops die snelle prestaties vereisen. Het product zit nog netjes in de ongeopende originele verpakking.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-24T18:44:25Z",
    "price_history": [
@@ -30318,7 +30318,7 @@
    "description": "Hierbij bied ik mijn Samsung 980 PRO 250GB NVMe SSD aan. De SSD verkeert in uitstekende staat en wordt verkocht wegens een upgrade naar een 1TB SSD.\n\nAltijd zorgvuldig gebruikt in mijn eigen gaming-pc, voornamelijk voor Windows, gaming en dagelijks gebruik. De SSD heeft altijd naar behoren gefunctioneerd en is netjes gedemonteerd. Wordt geleverd met de originele Samsung-doos, beschermende verpakking en bijbehorende handleiding.\n\nDe Samsung 980 PRO is een high-end SSD met snelle lees- en schrijfprestaties, eigen DRAM-cache en hoogwaardige TLC V-NAND-geheugenchips.\n\nSpecificaties\n\n Merk: Samsung Model: 980 PRO Modelnummer: MZ-V8P250BW Opslagcapaciteit: 250 GB Leessnelheid: tot 6.400 MB/s Schrijfsnelheid: tot 2.700 MB/s DRAM-cache: 512 MB LPDDR4 Geheugentype: TLC V-NAND Interface: PCIe 4.0 x4 NVMe Achterwaarts compatibel met PCIe 3.0 Formaat: M.2 2280 \nMeegeleverd\n\n Samsung 980 PRO 250GB SSD Originele doos Originele beschermende verpakking Originele handleiding \nGeschikt voor gaming-pc’s, desktops en laptops met een passende M.2 NVMe-aansluiting.\n\nAlleen ophalen. Geen verzending.\n\nGraag uitsluitend serieuze en realistische biedingen. Bij interesse of vragen mag je gerust een bericht sturen!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-24T18:44:25Z",
    "price_history": [
@@ -31112,7 +31112,7 @@
    "description": "Kioxia bg4 256 gb m.2 2230 Nvme ( kbg40zns256g) prijs is excl. Evt. Verzendkosten ik verzend niet met budbee verzendkosten via marktplaats",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-24T18:44:25Z",
    "price_history": [],
@@ -31149,7 +31149,7 @@
    "description": "Te koop aangeboden: een betrouwbare Kioxia 256GB NVMe M.2 SSD (model KBG40ZNW256G). Deze snelle solid state drive is ideaal voor het upgraden van je laptop of desktop voor snellere opstarttijden en bestandenoverdracht. Verkeren in goede en werkende staat.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
@@ -31192,7 +31192,7 @@
    "description": "Te koop: Lexar NM620 2TB M.2 NVMe SSD (PCIe Gen3 x4) – Getest\n\nUpgrade je laptop, desktop of mini-PC snel en eenvoudig naar 2 TB opslagruimte! Deze snelle Lexar NM620 M.2 NVMe SSD is ideaal voor gaming, video-editing en dagelijks gebruik.\n\n✅ Originele Lexar-kwaliteit\n✅ Grote opslagcapaciteit van 2 TB (2000 GB)\n✅ Hoge snelheid: tot 3500 MB/s lezen & 3000 MB/s schrijven\n✅ Formaat: M.2 2280 – PCIe Gen3 x4 NVMe 1.4\n✅ Energiezuinig en schokbestendig (geen bewegende delen)\n\nBeschrijving:\n• Gebruikte staat (zie foto's)\n• Getest & geformatteerd – werkt 100% foutloos\n• Alleen de SSD (zonder originele verpakking of schroefje)\n\n⚠️ Let op: Verkocht zoals het is (as-is). Controleer vooraf of jouw apparaat M.2 2280 NVMe ondersteunt (geen SATA). Verzenden of ophalen mogelijk.\n\nFor Sale: Lexar NM620 2TB M.2 NVMe SSD (PCIe Gen3 x4) – Tested\n\nUpgrade your laptop, desktop, or mini-PC quickly and easily to 2 TB of storage! This fast Lexar NM620 M.2 NVMe SSD is ideal for gaming, video editing, and everyday use.\n\n✅ Original Lexar quality\n✅ Large 2 TB (2000 GB) storage capacity\n✅ High speed: up to 3500 MB/s read & 3000 MB/s write\n✅ Form factor: M.2 2280 – PCIe Gen3 x4 NVMe 1.4\n✅ Power-efficient and shock-resistant (no moving parts)\n\nDescription:\n• Used condition (see photos)\n• Tested & formatted – works 100% flawlessly\n• SSD only (no original box or mounting screw)\n\n⚠️ Please note: Sold as-is. Please verify beforehand that your device supports M.2 2280 NVMe (not SATA). Shipping or pickup possible.\n\nKEY: 0052_Lexar_SSD_NM620_2TB",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
@@ -31235,7 +31235,7 @@
    "description": "Hoogwaardige SSD uit de Samsung PRO-serie, voorzien van duurzaam MLC-geheugen. Ideaal voor gaming, workstations, videobewerking en professioneel gebruik.\n\nSpecificaties:\n\n Merk: Samsung Model: 970 PRO Capaciteit: 512 GB Interface: PCIe 3.0 x4 NVMe Formaat: M.2 2280 Leessnelheid: tot 3.500 MB/s Schrijfsnelheid: tot 2.300 MB/s Samsung V-NAND 2-bit MLC Schrijfduurzaamheid volgens fabrieksspecificatie: 600 TBW \nConditie: gebruikt.\n\nVraagprijs: €100\n\nSerieuze biedingen zijn welkom.\n\n📍 Ophalen in Arnhem\n📦 Verzenden mogelijk",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
@@ -31276,7 +31276,7 @@
    "description": "Te koop aangeboden: een zo goed als nieuwe WD Black SN770 NVMe SSD met een opslagcapaciteit van 2TB. Deze snelle interne M.2 SSD is ideaal voor zowel high-end gaming pc's als laptops om laadtijden drastisch te verkorten en prestaties te optimaliseren. Werkt perfect en is klaar voor gebruik.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
@@ -31318,7 +31318,7 @@
    "description": "Kingston KC3000 512gb Nvme M.2 Pci PCIe 4.0 x4 (new in seal)\nDus ongeopend. Telefoon: 0687955974 \n\n ZIE OOK MIJN OVERIGE ADVERTENTIES MET MEER PC'S & pc ONDERDELEN. \n\n €100,00 is een vaste ophaalprijs. \n\nElders goedkoper? Koopt u de SSD daar dan a.u.b. \n GEEN VERZENDING!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
@@ -31359,7 +31359,7 @@
    "description": "Heb zojuist een 2tb nvme gehaald, 3tb aan opslag is te veel.\n\nHeb het zelf op marktplaats gehaald. In bezit sinds 20 november 2026.\n\nWerd gebruikt met een koelplaat, voornamelijk voor spelletjes.\n\nHet is niet snel geformatteerd.\n\nMet een gemiddelde levensduur van 600 terabytes written, en maar 18 terabytes opgeschreven, maakt dat het nog heel lang meegaat.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
@@ -31398,7 +31398,7 @@
    "description": "Laptop met:\nIntel 11th Generation Core i7\n15.6\" FHD (1920x1080) touchscreen Anti-Glare, IPS, HD Camera, 250 nits, WLAN\n512GB PCIe NVMe Class 40 Solid State Drive\n16GB, 1x16GB, DDR4 Non-ECC\n130W E5 Type C Power Adapter\n16x2500 ghz\nWindows 11 Pro,\nOffice 2024\n2 x ucb-c\n2 x usb\n1 x HDMI\n1 micro SD-slot",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
@@ -31518,7 +31518,7 @@
    "description": "Te koop aangeboden: een gebruikte western digital pc sn810 nvme ssd met een opslagcapaciteit van 2tb. Gezondheidsstatus van 99%",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T01:19:47Z",
    "price_history": [
@@ -31538,7 +31538,7 @@
    "price_total": 200.0,
    "price_per_tb": 100.0,
    "metric": 100.0,
-   "deal": false
+   "deal": true
   },
   "mp-m2480507437": {
    "title": "Samsung SM951 512GB M.2 NVMe SSD",
@@ -31679,7 +31679,7 @@
    "description": "Lenovo ThinkPad T490 Intel® 4Core™\n512 snel NVMe SSD 24gb ddr4\nUHD Graphics 620 Hogeresolutie .\nlichtgewicht en makkelijker teverplaatsen Ideaal voor veeleisende taken en multitasking Betrouwbare en krachtige.\n1- Windows11pro activated.\n2- Linux Mint Systeem geïnstalleerd\n3- Office 2024 activated.\n4- Nieuwe Oplader en Nieuwe Muis\nDe battery is uitstekend,\nhij is pas 178 keer opgeladen.\nOphalen heeft de voorkeur,zodat u het zelf kunt inspecteren.\nVerzending is ook mogelijk.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T10:31:23Z",
    "price_history": [
@@ -31719,7 +31719,7 @@
    "description": "Te koop aangeboden: een betrouwbare Samsung M.2 SSD. Ideaal voor het upgraden van uw laptop of desktop PC voor snellere laadtijden en optimale prestaties. Verkeert in goede en werkende staat.\n\noriginele doos krijg je er ook bij! heb ik nog ergens op zolder liggen.",
    "detail": 2,
    "highest_bid": 100.0,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [
@@ -31760,7 +31760,7 @@
    "description": "Te koop aangeboden: een zo goed als nieuwe MSI SPATIUM M390 NVMe M.2 1TB SSD. Altijd zeer voorzichtig mee omgegaan en recent nog grondig schoongemaakt. Biedt uitstekende prestaties en betrouwbaarheid voor je desktop of laptop. Werkt perfect en is klaar voor een volgende eigenaar.",
    "detail": 2,
    "highest_bid": 85.0,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [
@@ -31801,7 +31801,7 @@
    "description": "Te koop aangeboden: een gloednieuwe Samsung SSD 980 met een capaciteit van 1TB. Deze krachtige NVMe M.2 SSD lezersnelheden tot wel 3500 MB/s en is de slimme keuze voor betere prestaties in je desktop of laptop. Het product zit nog netjes in de ongeopende originele verpakking en wordt geleverd met 5 jaar beperkte garantie.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [
@@ -32003,7 +32003,7 @@
    "description": "Wegens upgrade van mediaserver te koop: Crucial T700 2TB PCIe Gen5 NVMe M.2 SSD. Een uiterst snelle high-end SSD, ideaal voor gaming, professionele workstations, videobewerking, mediaservers en veeleisende professionele toepassingen.\n\n Specificaties: \n\n\n Opslagcapaciteit: 2 TB (2000 GB) Interface: PCIe Gen5 x4 NVMe 2.0 Formaat: M.2 2280 Leessnelheid: tot 12.400 MB/s Schrijfsnelheid: tot 11.800 MB/s Micron 232-layer 3D TLC NAND 2 GB LPDDR4 DRAM-cache Phison E26-controller Random leessnelheid: tot 1.500.000 IOPS Random schrijfsnelheid: tot 1.500.000 IOPS Schrijfduurzaamheid: 1.200 TBW Ondersteuning voor Microsoft DirectStorage Compatibel met PCIe Gen3, Gen4 en Gen5 \nDankzij de uitzonderlijk hoge lees- en schrijfsnelheden, het TLC-geheugen en de dedicated DRAM-cache is deze SSD uitstekend geschikt voor onder andere 4K- en 8K-videobewerking, grote mediabestanden, 3D-rendering, gaming en professionele toepassingen. De SSD biedt sequentiële snelheden die aanzienlijk hoger liggen dan die van high-end PCIe Gen4 SSD's.\n\nDe SSD is in perfect werkende staat. Aangekocht november 2024, nog 3 jaar garantie via Crucial.\n\nKan op factuur verkocht worden.\n\nEnkel serieuze en realistische biedingen.\n\nVerzenden kan op kosten en risico van de koper.\n\nBij interesse of vragen mag je gerust een bericht sturen.\n\n Trefwoorden: Crucial, Micron, T700, Crucial Pro, 2TB, 2000GB, SSD, NVMe, NVMe 2.0, M.2, M2, 2280, PCIe, PCI Express, Gen5, PCIe 5.0, Gen4, PCIe 4.0, TLC, DRAM, Phison E26, DirectStorage, solid state drive, flash storage, interne SSD, high-end SSD, opslag, gaming, gaming PC, workstation, mediaserver, videobewerking, 3D-rendering, 4K, 8K, desktop, AMD Ryzen, AMD Threadripper, Intel Core, computeronderdelen, PC hardware.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [
@@ -32042,7 +32042,7 @@
    "description": "Dell XPS 13 9380 uit 2019, in goede staat en met een recente accu. Compact en licht, met Linux of eventueel met windows (te bekijken).\nIntel Core i7-8565U16 GB RAM512 GB NVMe SSD13,3\" Full HD-schermIntel UHD Graphics 620Qwerty-toetsenbord2× Thunderbolt 3, 1× USB-C, microSD, audio-aansluitingOngeveer 1,23 kg, zilverAccu werd vernieuwd en is nog in heel goede staat.\nNieuwprijs ca. €1.500.\n Vraagprijs: een eerlijk bod (vraag het desnoods aan AI 😊)\nAf te halen in Dendermonde (belgie; ik kan een deel tegenrijden indien gewenst). Meer info en fotos op aanvraag. Uiteraard kan je ter plaatse testen. Geen zichtbare schade",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [],
@@ -32150,7 +32150,7 @@
    "description": "Te koop aangeboden: een nette en goed werkende Dell XPS 15 7590. Deze premium laptop is ideaal voor thuiswerken, studie, internet, Office en dagelijks gebruik. Er zit een nieuwe batterij in en is gekalibreerd.\n\nSpecificaties:\nIntel Core i5-9300H 2.4 GHz16 GB DDR4 werkgeheugen512 GB NVMe SSD15,6 inch Full HD beeldschermWindows 11 Pro (legaal geïnstalleerd)\n\nConditie:\nTechnisch volledig in orde.Batterijstatus: Uitstekend (nieuwe batterij, zie foto voor rapport).Wordt geleverd met de originele Dell 130 Watt adapter.\n\nDe laptop is voorzien van een schone installatie van Windows 11 Pro en staat in de OOBE-fase (Out of Box Experience). Dat betekent dat de nieuwe eigenaar zelf de eerste installatie kan doorlopen en een eigen gebruikersaccount kan aanmaken, alsof de laptop nieuw uit de doos komt.\nDe Dell XPS-serie staat bekend om zijn uitstekende bouwkwaliteit, krachtige prestaties en fraaie afwerking.\n\nOphalen of verzenden is mogelijk. Bij vragen of interesse kunt u gerust een bericht sturen.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [
@@ -32306,7 +32306,7 @@
    "description": "Prijs is vast!!\n\nBetaling via tikkie of van te voren met iDeal......\n\nCrucial E100 NVMe 4.0 1TB SSD Nieuw! 3 Jaar garantie en bon!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-25T18:43:00Z",
    "price_history": [],
@@ -32384,7 +32384,7 @@
    "description": "Te koop aangeboden: een gloednieuwe Silicon Power A60 M.2 PCIe Gen 3 SSD met een capaciteit van 1TB. Perfect voor het upgraden van uw laptop of desktop PC voor snellere laadtijden en extra opslagruimte. Betreft model A60.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T01:10:38Z",
    "price_history": [
@@ -32426,7 +32426,7 @@
    "description": "Gloednieuwe Samsung 990 EVO Plus 2TB NVMe M.2 SSD. Dit is een krachtige interne SSD met supersnelle prestaties tot 7.250 MB/s, geschikt voor zowel desktops als laptops. Het product zit nog netjes in de ongeopende originele verpakking en is verzegeld",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T01:10:38Z",
    "price_history": [
@@ -32544,7 +32544,7 @@
    "description": "Vaste prijs.\n\nTe koop aangeboden:\n\nMet bon! 5 jaar garantie.\n\nWinkelprijs: 299\n\nVaste prijs: €200\n\neen gloednieuwe Silicon Power US75 2TB M.2 2280 PCIe Gen 4x4 SSD. Deze snelle interne SSD levert indrukwekkende lees- en schrijfsnelheden tot respectievelijk 7.000 MB/s en 6.500 MB/s, ideaal voor zowel high-end gaming pc's als laptops. Inclusief originele verpakking en 5 jaar fabrieksgarantie.\n\nVerkopen niets via betaalplatform vanwege de vele klachten.\n\nOphalen, tikkie, bankoverschrijving mogelijk.\n\nOphalen en verzenden mogelijk, risico koper.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
@@ -32584,7 +32584,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
     [
@@ -32623,7 +32623,7 @@
    "description": "Asus X515EA 15\" laptop\n\nIntel Core i5-1135G7\n8GB (4GB DDR4 on board + 4GB DDR4 SO-DIMM)\n512GB M.2 NVMe PCIe 3.0 SSD\nWindows 11 Home\n\nInclusief originele lader\nIn goede staat!",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
@@ -32702,7 +32702,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
     [
@@ -32721,7 +32721,7 @@
    "price_total": 50.0,
    "price_per_tb": 97.66,
    "metric": 97.66,
-   "deal": true
+   "deal": false
   },
   "mp-m2480787972": {
    "title": "Samsung 980 PRO 1 TB M.2 NVMe PCIe 4.0 SSD",
@@ -32742,7 +32742,7 @@
    "description": "Te koop: Samsung 980 PRO 1 TB M.2 NVMe SSD.\n\nGebruikt, getest en volledig functioneel. De SSD is geformatteerd.\n\nSpecificaties:\n• Capaciteit: 1 TB\n• Model: MZ-V8P1T0BW\n• Formaat: M.2 2280\n• Aansluiting: PCIe 4.0 x4, NVMe\n\nGeschikt voor een pc of laptop met een compatibel M.2 NVMe-slot. Voor de volledige snelheid is PCIe 4.0-ondersteuning nodig.\n\nOphalen of verzenden is mogelijk. Heb je vragen? Stuur me gerust een bericht via Marktplaats.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
@@ -32787,7 +32787,7 @@
    "description": "Te koop: Samsung 970 EVO Plus 1 TB M.2 NVMe SSD.\n\nGebruikt, getest en volledig functioneel. De SSD is geformatteerd.\n\nSpecificaties:\n• Capaciteit: 1 TB\n• Model: MZ-V7S1T0BW\n• Formaat: M.2 2280\n• Aansluiting: PCIe 3.0 x4, NVMe\n\nGeschikt voor een pc of laptop met een compatibel M.2-slot met NVMe-ondersteuning.\n\nOphalen of verzenden is mogelijk. Heb je vragen? Stuur me gerust een bericht via Marktplaats.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
@@ -32832,7 +32832,7 @@
    "description": "Te koop: Samsung 980 PRO 2 TB M.2 NVMe SSD.\n\nGebruikt, getest en volledig functioneel. De SSD is geformatteerd.\n\nSpecificaties:\n• Capaciteit: 2 TB\n• Model: MZ-V8P2T0BW\n• Formaat: M.2 2280\n• Aansluiting: PCIe 4.0 x4, NVMe\n\nGeschikt voor een pc of laptop met een compatibel M.2 NVMe-slot. Voor de volledige snelheid is PCIe 4.0-ondersteuning nodig.\n\nOphalen of verzenden is mogelijk. Heb je vragen? Stuur me gerust een bericht via Marktplaats.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
@@ -32878,7 +32878,7 @@
    "description": "Te koop: Samsung 960 PRO 512 GB M.2 NVMe SSD.\n\nGebruikt, getest en volledig functioneel. De SSD is geformatteerd.\n\nSpecificaties:\n• Capaciteit: 512 GB\n• Model: MZ-V6P512BW\n• Formaat: M.2 2280\n• Aansluiting: PCIe 3.0 x4, NVMe\n\nGeschikt voor een pc of laptop met een compatibel M.2-slot met NVMe-ondersteuning.\n\nOphalen of verzenden is mogelijk. Heb je vragen? Stuur me gerust een bericht via Marktplaats.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
@@ -32918,7 +32918,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T09:58:10Z",
    "price_history": [
     [
@@ -32958,7 +32958,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
     [
@@ -32999,7 +32999,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
     [
@@ -33040,7 +33040,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
     [
@@ -33059,7 +33059,7 @@
    "price_total": 25.0,
    "price_per_tb": 97.66,
    "metric": 97.66,
-   "deal": true
+   "deal": false
   },
   "mp-m2481041147": {
    "title": "1TB M.2 SSD Western Digital SN730 Series",
@@ -33082,7 +33082,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
     [
@@ -33123,7 +33123,7 @@
    "description": "Nieuw kingston snv3s/500g 512gb nv3 pcie4.0 Nvme m.2 Ssd",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
@@ -33165,7 +33165,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
     [
@@ -33205,7 +33205,7 @@
    "description": "Let op!! Alleen ophalen is mogelijk!!\n\nTe koop aangeboden: een betrouwbare Western Digital PC SN530 NVMe SSD met een opslagcapaciteit van 512GB. Deze snelle interne M.2 SSD verkeert in uitstekende staat. Hij is getest en werkt naar behoren.",
    "detail": 2,
    "highest_bid": 30.0,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
@@ -33245,7 +33245,7 @@
    "description": "Te koop aangeboden, een krachtige HP OMEN 16 gaming laptop in nieuwstaat.\n\nSpecificaties:\n- AMD Ryzen 7 5800H - 3.2/4.4Ghz\n- 32 GB DDR4 ram\n- 2 TB M.2 Nvme SSD (nog 1 vrij slot)\n- GeForce RTX 3050 Ti (4Gb)\n- 16,1\" 144 Hz Full HD display\n\nAansluitingen:\n- 3 x USB 3.2 (5 Gbps)\n- 1 x USB Type-C 3.2 Gen 2 (10 Gbps)\n- 1 x HDMI 2.1\n- 1 x Mini Display Port\n- 1 x Audio jack 3.5mm\n- 1 x LAN Gigabit\n\nConnectiviteit:\nWifi 802.11ax\nBlueTooth 5.2\n\nWebcam: HD (720p)\nSD Cardreader\n4-zones RGB Backlit keybord\nBang & Olufsen stereo speakers\n\nOS: Windows 11 Pro\nHp 230w oplader*\n oplaadsnoer is beschadigd maar oplader werkt gewoon 100%. \nExtra: laptop cooling standaard",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [],
@@ -33282,7 +33282,7 @@
    "description": "Te koop (Nieuw)\n\nLexar 620 1Tb SSD M.2\n\nVerkeerd in nieuwstaat\n\nPrijs: 85,00.- Euro\n\nWeg is Weg",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
@@ -33444,7 +33444,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
     [
@@ -33480,7 +33480,7 @@
    "description": "512 gb ssd nvme",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
@@ -33521,7 +33521,7 @@
    "description": "Samsung pm991 512gb nvme ssd",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
@@ -33563,7 +33563,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
     [
@@ -33605,7 +33605,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
     [
@@ -33646,7 +33646,7 @@
    "description": "Intel 660p 512gb nvme ssd",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
@@ -33687,7 +33687,7 @@
    "description": "WD Red SA500 M.2 SATA 1TB SSD\n\nEAN 0718037872360\nSKU WDS100T1R0B, WDS100T1R0B-68A4Z0\n\nM.2 80mm • SATA-600\n\nDe SSD is nieuw, met 0TBW, 0 draaiuren.\n\nPrijs inclusief 21% BTW.\n\nHWPN 327-349\n\nDit is een advertentie van HardwareParadijs V.O.F.\nDe unieke computerspeciaalzaak op Goeree-Overflakkee!\n\n Bedrijfsadres \nWatertoren 41A\n3247CL Dirksland\n\nZeven dagen per week open, alleen op afspraak , ook op zon- en feestdagen!\n\n KvK nummer 92478190\n BTW nummer NL866065593B01",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
@@ -33728,7 +33728,7 @@
    "description": "Crucial P3 Plus 4TB PCIe 4.0 NVMe M.2 SSD. Deze snelle interne SSD biedt maar liefst 4 terabyte aan opslagruimte en haalt leessnelheden tot 4800 MB/s. Perfect voor het upgraden van je desktop of laptop voor snellere laadtijden en extra opslagcapaciteit. De verpakking is nog in originele staat.",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [
@@ -33748,7 +33748,7 @@
    "price_total": 400.0,
    "price_per_tb": 100.0,
    "metric": 100.0,
-   "deal": false
+   "deal": true
   },
   "mp-m2480915188": {
    "title": "SK Hynix 256GB M.2 SSD",
@@ -33769,7 +33769,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T17:40:32Z",
    "price_history": [],
    "price_drop": false,
@@ -33804,7 +33804,7 @@
    "description": "Samsung ssd nvme m2 980 pro PCIe 4.0 - 1tb\n\nBieden",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-26T21:49:38Z",
    "price_history": [],
@@ -33842,7 +33842,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T21:49:38Z",
    "price_history": [
     [
@@ -33881,7 +33881,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T21:49:38Z",
    "price_history": [
     [
@@ -33922,7 +33922,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T21:49:38Z",
    "price_history": [
     [
@@ -33961,7 +33961,7 @@
    "detail": 2,
    "highest_bid": 450.0,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-26T21:49:38Z",
    "price_history": [],
    "price_drop": false,
@@ -33995,7 +33995,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-27T05:44:35Z",
    "price_history": [
     [
@@ -34014,7 +34014,7 @@
    "price_total": 50.0,
    "price_per_tb": 50.0,
    "metric": 50.0,
-   "deal": true
+   "deal": false
   },
   "mp-m2481095240": {
    "title": "Samsung 990 PRO 1TB NVMe M.2 SSD",
@@ -34035,7 +34035,7 @@
    "description": "Nieuwe samsung 990 pro 1tb ssd 5x €950 1x €200",
    "detail": 2,
    "highest_bid": null,
-   "last_seen": "2026-12-27T05:44:35Z",
+   "last_seen": "2026-12-27T13:15:44Z",
    "active": true,
    "first_seen": "2026-12-27T05:44:35Z",
    "price_history": [
@@ -34075,7 +34075,7 @@
    "detail": 2,
    "highest_bid": null,
    "last_seen": "2026-12-27T05:44:35Z",
-   "active": true,
+   "active": false,
    "first_seen": "2026-12-27T05:44:35Z",
    "price_history": [],
    "price_drop": false,
@@ -34089,6 +34089,759 @@
    "price_total": null,
    "price_per_tb": null,
    "metric": null,
+   "deal": false
+  },
+  "mp-m2481260401": {
+   "title": "Samsung 980 PRO 1TB – NVMe M.2 PCIe 4.0 SSD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481260401-samsung-980-pro-1tb-nvme-m-2-pcie-4-0-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/048babae-9814-45fa-9a09-813f20e2bd6f?rule=ecg_mp_eps$_82.jpg",
+   "city": "Dinxperlo",
+   "seller": "Crossline Systems",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 165.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Da",
+    "kind": "Intern",
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Supersnelle NVMe SSD van Samsung uit de hoogwaardige 980 PRO-serie. Dankzij de PCIe 4.0-interface biedt deze SSD uitstekende lees- en schrijfsnelheden. Ideaal voor gaming-pc’s, werkstations en snelle opslaguitbreidingen.\n\n⚙️ Specificaties\n\n Merk: Samsung Model: 980 PRO Capaciteit: 1TB Type: M.2 NVMe SSD Interface: PCIe 4.0 x4 Formaat: M.2 2280 Leessnelheid: Tot 7.000 MB/s Schrijfsnelheid: Tot 5.000 MB/s Heatsink: Geen \n✨ Extra\n\n Zeer snelle opslag voor gaming en productiviteit. Geschikt voor compatibele desktops en laptops. Compact M.2-formaat. \n💰 Prijs: 165€\n\n📩 Interesse? Stuur gerust een bericht!",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     165.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Samsung",
+   "type": "980 PRO",
+   "size_tb": 1.0,
+   "interface": "PCIe 4.0",
+   "form_factor": "2280",
+   "dram": true,
+   "price_each": 165.0,
+   "price_total": 165.0,
+   "price_per_tb": 165.0,
+   "metric": 165.0,
+   "deal": false
+  },
+  "mp-m2481242559": {
+   "title": "Crucial P2 500GB M.2 NVMe SSD – Nieuw in doos",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481242559-crucial-p2-500gb-m-2-nvme-ssd-nieuw-in-doos",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/15601027-f2b7-4bbc-8b40-3f2a176a517d?rule=ecg_mp_eps$_82.jpg",
+   "city": "Enschede",
+   "seller": "Rik",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 60.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "type": "SSD",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Nieuwe, ongeopende Crucial P2 500GB M.2 NVMe SSD in originele verpakking.\n\nInhoud & specificaties:\n• 1x Crucial P2 500GB SSD (CT500P2SSD8)\n• Formaat: M.2 2280\n• Interface: PCIe Gen3 x4 NVMe\n• Snelheid: tot 2.400 MB/s lezen\n• Staat: nieuw, ongeopend in originele verpakking\n\nOphalen of verzenden (past als brievenbuspakje, verzendkosten voor koper).\nTip: zie mijn andere advertenties — alle 4 de nieuwe SSD's (Kingston NV2 1TB, Kingston A2000 500GB, Crucial BX500 480GB en Crucial P2 500GB) mogen ook samen weg in één koop voor €240.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     60.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Crucial",
+   "type": "NV2",
+   "size_tb": 0.5,
+   "interface": "PCIe 3.0",
+   "form_factor": "2280",
+   "dram": false,
+   "price_each": 60.0,
+   "price_total": 60.0,
+   "price_per_tb": 120.0,
+   "metric": 120.0,
+   "deal": false
+  },
+  "mp-m2481242116": {
+   "title": "Kingston A2000 500GB M.2 NVMe SSD – Nieuw & geseald",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481242116-kingston-a2000-500gb-m-2-nvme-ssd-nieuw-geseald",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ee129e8d-02b4-4d3b-b85f-c4a3ff233e47?rule=ecg_mp_eps$_82.jpg",
+   "city": "Enschede",
+   "seller": "Rik",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 65.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "type": "SSD",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Nieuwe, ongeopende Kingston A2000 500GB M.2 NVMe SSD in originele gesealde blisterverpakking.\n\nInhoud & specificaties:\n• 1x Kingston A2000 500GB SSD (SA2000M8/500G)\n• Formaat: M.2 2280\n• Interface: PCIe 3.0 x4 NVMe\n• Snelheid: tot 2.200 MB/s lezen / 2.000 MB/s schrijven\n• Staat: nieuw, ongeopend in originele verpakking\n\nOphalen of verzenden (past als brievenbuspakje, verzendkosten voor koper).\nTip: zie mijn andere advertenties — alle 4 de nieuwe SSD's (Kingston NV2 1TB, Kingston A2000 500GB, Crucial BX500 480GB en Crucial P2 500GB) mogen ook samen weg in één koop voor €240.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     65.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Kingston",
+   "type": "NV2",
+   "size_tb": 0.5,
+   "interface": "PCIe 3.0",
+   "form_factor": "2280",
+   "dram": false,
+   "price_each": 65.0,
+   "price_total": 65.0,
+   "price_per_tb": 130.0,
+   "metric": 130.0,
+   "deal": false
+  },
+  "mp-m2481238893": {
+   "title": "Kingston NV3 1TB PCIe 4.0 NVMe M.2 SSD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481238893-kingston-nv3-1tb-pcie-4-0-nvme-m-2-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4df7444b-3b7b-455c-9aea-216d12826fd2?rule=ecg_mp_eps$_82.jpg",
+   "city": "Eindhoven",
+   "seller": "whiter-sky",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "type": "SSD",
+    "kind": "Intern",
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Te koop aangeboden: een zo goed als nieuwe Kingston NV3 1TB PCIe 4.0 NVMe M.2 SSD. Deze snelle interne SSD zorgt voor korte laadtijden en optimale prestaties in zowel desktop pc's als laptops. Ideaal voor het upgraden van uw systeem met 1TB aan betrouwbare opslagruimte.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": "Kingston",
+   "type": "NV3",
+   "size_tb": 1.0,
+   "interface": "PCIe 4.0",
+   "form_factor": null,
+   "dram": false,
+   "price_each": null,
+   "price_total": null,
+   "price_per_tb": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2481236303": {
+   "title": "Samsung 980 Pro 2TB M.2 NVMe PCIe 4.0 SSD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481236303-samsung-980-pro-2tb-m-2-nvme-pcie-4-0-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a51ba3d1-97d5-47e4-92e8-9d11db6d1b20?rule=ecg_mp_eps$_82.jpg",
+   "city": "Eindhoven",
+   "seller": "whiter-sky",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "kind": "Intern",
+    "condition": "Gebruikt"
+   },
+   "description": "Te koop aangeboden: een snelle Samsung 980 Pro 2TB V-NAND SSD. Deze interne M.2 NVMe SSD maakt gebruik van PCIe 4.0 en biedt ontzettend hoge lees- en schrijfsnelheden, ideaal voor zware gaming pc's, workstations en consoles. De SSD is in gebruikte staat maar werkt nog uitstekend.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": "Samsung",
+   "type": "980 PRO",
+   "size_tb": 2.0,
+   "interface": "PCIe 4.0",
+   "form_factor": null,
+   "dram": true,
+   "price_each": null,
+   "price_total": null,
+   "price_per_tb": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2481183905": {
+   "title": "2x Kingston NV3 1TB NVMe PCIe 4.0 M.2 SSD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481183905-2x-kingston-nv3-1tb-nvme-pcie-4-0-m-2-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4bb551ae-1812-46ee-9668-91928aa8505a?rule=ecg_mp_eps$_82.jpg",
+   "city": "Putte",
+   "seller": "stoffie",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 250.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Te koop aangeboden: twee gloednieuwe Kingston NV3 1TB M.2 NVMe PCIe 4.0 SSD's. Perfect voor het upgraden van je desktop of laptop met snelle opslag. Beide SSD's hebben een capaciteit van 1TB en verkeren in uitstekende staat. Ideaal voor gaming en zware applicaties.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     250.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Kingston",
+   "type": "NV3",
+   "size_tb": 1.0,
+   "interface": "PCIe 4.0",
+   "form_factor": null,
+   "dram": false,
+   "price_each": 250.0,
+   "price_total": 250.0,
+   "price_per_tb": 250.0,
+   "metric": 250.0,
+   "deal": false
+  },
+  "mp-m2481183458": {
+   "title": "Kingston NV2 1TB M.2 NVMe PCIe 4.0 SSD – Nieuw & geseald",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481183458-kingston-nv2-1tb-m-2-nvme-pcie-4-0-ssd-nieuw-geseald",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/05b6ed30-888e-419f-baa4-8450938d5764?rule=ecg_mp_eps$_82.jpg",
+   "city": "Enschede",
+   "seller": "daniel",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 125.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "type": "SSD",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Nieuwe, ongeopende Kingston NV2 1TB M.2 NVMe SSD in originele gesealde blisterverpakking.\n\nInhoud & specificaties:\n• 1x Kingston NV2 1TB SSD (SNV2S/1000G)\n• Formaat: M.2 2280\n• Interface: PCIe 4.0 x4 NVMe\n• Leessnelheid: tot 3.500 MB/s\n• Staat: nieuw, ongeopend in originele verpakking\n\nOphalen of verzenden (past als brievenbuspakje, verzendkosten voor koper).\nTip: zie mijn andere advertenties — alle 4 de nieuwe SSD's (Kingston NV2 1TB, Kingston A2000 500GB, Crucial BX500 480GB en Crucial P2 500GB) mogen ook samen weg in één koop voor €240.",
+   "detail": 2,
+   "highest_bid": 95.0,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     125.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Kingston",
+   "type": "NV2",
+   "size_tb": 1.0,
+   "interface": "PCIe 4.0",
+   "form_factor": "2280",
+   "dram": false,
+   "price_each": 125.0,
+   "price_total": 125.0,
+   "price_per_tb": 125.0,
+   "metric": 125.0,
+   "deal": false
+  },
+  "mp-m2481253258": {
+   "title": "ASUS Z170I Pro Gaming + i7-7700K + 32GB RAM + 256GB SSD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/moederborden/m2481253258-asus-z170i-pro-gaming-i7-7700k-32gb-ram-256gb-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b106d721-c86d-4c42-83e1-12f78d8d0247?rule=ecg_mp_eps$_82.jpg",
+   "city": "Valkenswaard",
+   "seller": "RH",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 225.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Complete mini-ITX set aangeboden. Bestaat uit een ASUS Z170I Pro Gaming moederbord, een Intel Core i7-7700K processor (4.20GHz), 32GB Crucial DDR4 RAM (2x 16GB) en een Kingston 256GB M.2 SSD. Alles verkeert in uitstekende, werkende staat zoals te zien in de BIOS. Inclusief I/O shield, helaas geen matching antennes (1x klein, 1x groot of allebei natuurlijk). Windows 11 Home staat met een clean install op de SSD, geactiveerd met digitale licentie.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     225.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Kingston",
+   "type": null,
+   "size_tb": 0.256,
+   "interface": null,
+   "form_factor": null,
+   "dram": null,
+   "price_each": 225.0,
+   "price_total": 225.0,
+   "price_per_tb": 878.91,
+   "metric": 878.91,
+   "deal": false
+  },
+  "mp-m2481251536": {
+   "title": "AMD Ryzen 7 5700G 8-Core RGB Game Computer Compleet",
+   "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/games-pc/m2481251536-amd-ryzen-7-5700g-8-core-rgb-game-computer-compleet",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e999c971-c2f0-44e0-b9a1-25ab8cbfda40?rule=ecg_mp_eps$_82.jpg",
+   "city": "Wijchen",
+   "seller": "Henk",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": null,
+   "price_type": "FAST_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "AMD Ryzen 7 5700G 8-Core RGB Game Computer Compleet / Gaming PC - 32GB RAM - 1TB M.2 SSD - Windows 11 PRO - Gamdias Aura GC2\n\nDe videokaart is in 2025 vervangen, zie hieronder.\n\nProcessor amd ryzen 7 5700G\nMoederbord A520M Max 64GB ram\nWindows 11 pro NL\nKoeler: 75 w TDP\nVideo kaart: rtx 3060 nvidia\nWifi zit erbij 2.4GHz 1800 Mbps, IEEE 802.11ac\nEr zit een Bluetooth kabel bij.\nStroom verbruik: 550 watt",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [],
+   "price_drop": false,
+   "brand": null,
+   "type": null,
+   "size_tb": 1.0,
+   "interface": null,
+   "form_factor": null,
+   "dram": null,
+   "price_each": null,
+   "price_total": null,
+   "price_per_tb": null,
+   "metric": null,
+   "deal": false
+  },
+  "mp-m2481181548": {
+   "title": "Samsung 980 PRO 1TB NVMe M.2 SSD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481181548-samsung-980-pro-1tb-nvme-m-2-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/56637d10-291b-447b-b4c1-79861c23ae28?rule=ecg_mp_eps$_82.jpg",
+   "city": "Noordhorn",
+   "seller": "simon",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 180.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "type": "SSD",
+    "kind": "Intern",
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Te koop aangeboden: een zo goed als nieuwe Samsung 980 PRO 1TB M.2 NVMe SSD. Dit is een extreem snelle PCIe 4.0 SSD die perfect geschikt is voor zowel high-end desktop pc's als de PlayStation 5. Biedt leessnelheden tot 7000 MB/s. Verkeert in uitstekende staat en werkt volledig naar behoren.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     180.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Samsung",
+   "type": "980 PRO",
+   "size_tb": 1.0,
+   "interface": "PCIe 4.0",
+   "form_factor": null,
+   "dram": true,
+   "price_each": 180.0,
+   "price_total": 180.0,
+   "price_per_tb": 180.0,
+   "metric": 180.0,
+   "deal": false
+  },
+  "mp-m2481273770": {
+   "title": "SanDisk Optimus GX C50 2TB Opslagkaart Xbox Series X|S",
+   "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/m2481273770-sandisk-optimus-gx-c50-2tb-opslagkaart-xbox-series-x-s",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0ad62db5-395e-46ad-8ef8-c3607f92cd31?rule=ecg_mp_eps$_82.jpg",
+   "city": "Kerkrade",
+   "seller": "Franco",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 300.0,
+   "price_type": "MIN_BID",
+   "reserved": false,
+   "attrs": {
+    "condition": "Nieuw"
+   },
+   "description": "Te koop aangeboden: een gloednieuwe SanDisk Optimus GX C50 Storage Expansion Card van 2TB, speciaal ontworpen voor de Xbox Series X en Xbox Series S. Met deze snelle NVMe SSD breid je de opslagcapaciteit van je Xbox eenvoudig uit zonder verlies van snelheid of prestaties. Het product zit nog volledig in de originele, ongeopende verpakking inclusief 1 maand Xbox Game Pass Ultimate. Ideaal voor het opslaan van al je favoriete games!",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     300.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "SanDisk",
+   "type": null,
+   "size_tb": 2.0,
+   "interface": "NVMe",
+   "form_factor": null,
+   "dram": null,
+   "price_each": 300.0,
+   "price_total": 300.0,
+   "price_per_tb": 150.0,
+   "metric": 150.0,
+   "deal": false
+  },
+  "mp-m2481155919": {
+   "title": "Samsung 990 PRO 2TB NVMe M.2 SSD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481155919-samsung-990-pro-2tb-nvme-m-2-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f2a141c8-1f64-4b6e-99e8-1d7f53b1cbbc?rule=ecg_mp_eps$_82.jpg",
+   "city": "Putte",
+   "seller": "stoffie",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 300.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "type": "SSD",
+    "kind": "Intern",
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Te koop aangeboden: een zo goed als nieuwe Samsung 990 PRO 2TB M.2 NVMe SSD. Dit is een van de snelste PCIe 4.0 SSD's op de markt, ideaal voor zowel high-end gaming pc's als laptops. Biedt enorm veel opslagruimte van 2TB en extreme lees- en schrijfsnelheden. Verkeert in perfecte staat.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     300.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Samsung",
+   "type": "990 PRO",
+   "size_tb": 2.0,
+   "interface": "PCIe 4.0",
+   "form_factor": null,
+   "dram": null,
+   "price_each": 300.0,
+   "price_total": 300.0,
+   "price_per_tb": 150.0,
+   "metric": 150.0,
+   "deal": false
+  },
+  "mp-m2481137060": {
+   "title": "HP ProDesk 400 G5 Mini PC i5 9500T - 8GB - 250GB SSD- Win11",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/desktop-pc-s/m2481137060-hp-prodesk-400-g5-mini-pc-i5-9500t-8gb-250gb-ssd-win11",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/977798bc-0687-4a96-8adb-9b59f232c87b?rule=ecg_mp_eps$_82.jpg",
+   "city": "Grou",
+   "seller": "Dealstunter Vof",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 199.95,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Gebruikt"
+   },
+   "description": "HP EliteDesk 800 G5 Mini PC \nIntel Core i5-9500t - 8GB - 512GB Nvme SSD - Windows 11\n\n Specificaties - Details: \nHP Mini PC voorzien van een nieuwe geactiveerde Windows 11 Professional installatie\n\n Model: HP Prodesk 400 G5 mini pc CPU: Intel Core i5-9500T (9M Cache, up to 3.70 GHz), Geheugen: 8GB DDR4 Grafische kaart: UHD Graphics 630 (1920 x 1080) Opslag: 250GB SSD (2,5 Inch), Grafische uitgang(en): 2x Displaypoort, OS: Windows 11 Professional 64-bit Conditie: A-grade – licht gebruikte staat, 100% technisch in orde \n Wat wordt er meegeleverd: \n- HP Prodesk 400 G5 Mini PC\n- Originele Lader + stroomkabel\n\n BTW Factuur mogelijk? \nGeen probleem, de prijs is inclusief 21% BTW\n\n Garantie: \n- 6 maanden\n\n Verzendkosten \nNederland: gratis\nBelgie: €7,95\n\n Vragen? \nStuur gerust een DM\n\n Opmerkingen: \nWe hebben meerdere exemplaren van dit model beschikbaar. Ook hebben we nog andere modellen beschikbaar.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     199.95
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Intel",
+   "type": null,
+   "size_tb": 0.512,
+   "interface": "NVMe",
+   "form_factor": null,
+   "dram": null,
+   "price_each": 199.95,
+   "price_total": 199.95,
+   "price_per_tb": 390.53,
+   "metric": 390.53,
+   "deal": false
+  },
+  "mp-m2481137045": {
+   "title": "Dell Optiplex 3000 Mini PC i5-12500t  8GB  256GB SSD Wifi6",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/desktop-pc-s/m2481137045-dell-optiplex-3000-mini-pc-i5-12500t-8gb-256gb-ssd-wifi6",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a69110b4-e779-46b7-87a7-a184341ff057?rule=ecg_mp_eps$_82.jpg",
+   "city": "Grou",
+   "seller": "Dealstunter Vof",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 399.95,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "Dell",
+    "condition": "Gebruikt"
+   },
+   "description": "Aangeboden: \nHP Pro Mini 400 G9 Mini PC i5-12500t , voorzien van een schone Windows 11 Professional installatie, Intel Core i5 12500t, 512GB Nvme en 8GB geheugen.\n Model: Dell OptiPlex 3000 Mini PC CPU: Intel Core i5 12500t (18M Cache, Up to 4.40 GHz), Geheugen: 8GB DDR4 Grafische kaart: Intel HD Graphics 770 (1920 x 1080) Opslag: 256GB Nvme SSD, Grafische uitgang(en): 1 x Displaypoort, 1x HDMI Wifi: ja, Wifi6 Bluetooth: ja OS: Windows 11 Professional Conditie: A-grade – licht gebruikte staat, 100% technisch in orde \n Wat wordt er meegeleverd: \n- Dell Optiplex 3000 Mini PC Intel Core i5-12500t\n- Originele Lader + stroomkabel\n\n BTW Factuur mogelijk? \nGeen probleem, de prijs is inclusief 21% BTW\n\n Garantie: \n- 6 maanden\n\n Verzendkosten \nNederland: gratis\nBelgie: gratis\n\n Vragen? \nStuur gerust een DM\n\n Opmerkingen: \nWe hebben meerdere exemplaren van dit model beschikbaar. Ook hebben we nog andere modellen beschikbaar.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     399.95
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Intel",
+   "type": null,
+   "size_tb": 0.256,
+   "interface": "NVMe",
+   "form_factor": null,
+   "dram": null,
+   "price_each": 399.95,
+   "price_total": 399.95,
+   "price_per_tb": 1562.3,
+   "metric": 1562.3,
+   "deal": false
+  },
+  "mp-m2481133495": {
+   "title": "Samsung 512GB SSD / Intel 660P 1TB SSD / Crucial 1TB SSD !!!",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481133495-samsung-512gb-ssd-intel-660p-1tb-ssd-crucial-1tb-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/14e04af9-d8f8-4e88-ae74-8a43738b13c5?rule=ecg_mp_eps$_82.jpg",
+   "city": "Hengelo",
+   "seller": "Erik",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 79.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "type": "SSD",
+    "size": "512GB / 1TB",
+    "kind": "Intern",
+    "condition": "Nieuw"
+   },
+   "description": "Prijs is vast!! Lager bieden heeft geen zin en wordt NIET op gereageerd!! \n\n . \n\nSamsung PM9A1 512GB NVMe SSD 512GB voor 79 euro...\nIntel 660P 1TB NVMe SSD voor 139 euro...\nCrucial E100 (boxed) 1TB SSD 3 Jaar Garantie 139 euro...\n.\n\n 4TB HDD nieuwstaat voor 149 euro... \n.\n\n Betaling alleen contant bij aankoop, of via ideal betaallink... \n\n . \n\n Vaste prijs!!! \n\n.\n\nOok onderstaand geheugen te koop:\n\n.\nSamsung 16GB DDR5 (SODIMM) 5600MT/s (2 x 8GB) 225 euro\nSamsung 16GB DDR5 (SODIMM) 5600MT/s (1 x 16GB) 225 euro\nSamsung 32GB DDR5 (SODIMM) 5600MT/s (2 x 16GB) 449 euro\n.\n\n Prijs is vast...... \n\n.\n\n Samsung 512GB SSD / Intel 660P 1TB SSD / Crucial 1TB SSD !!! \n\n.",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     79.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Samsung",
+   "type": null,
+   "size_tb": 1.0,
+   "interface": "NVMe",
+   "form_factor": null,
+   "dram": null,
+   "price_each": 79.0,
+   "price_total": 79.0,
+   "price_per_tb": 79.0,
+   "metric": 79.0,
+   "deal": true
+  },
+  "mp-m2481124806": {
+   "title": "Samsung 512GB SSD MZ-JPUS12T/0A6 M.2",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481124806-samsung-512gb-ssd-mz-jpus12t-0a6-m-2",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/11067b67-5b47-476a-ad4a-9d8cefe5fa92?rule=ecg_mp_eps$_82.jpg",
+   "city": "Breda",
+   "seller": "krimpers",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 50.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "size": "512GB",
+    "kind": "Intern",
+    "condition": "Gebruikt"
+   },
+   "description": "Te koop aangeboden: een nette Samsung 512GB SSD, model MZ-JPUS12T/0A6. Deze interne M.2 SSD is afkomstig uit een Apple laptop en verkeert in gebruikte maar goede staat. Ideaal als snelle upgrade of vervanging voor je MacBook of laptop.\n\nWord niet verstuurd\n\nvaste prijs op minder geen reactie",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     50.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Samsung",
+   "type": null,
+   "size_tb": 0.512,
+   "interface": null,
+   "form_factor": null,
+   "dram": null,
+   "price_each": 50.0,
+   "price_total": 50.0,
+   "price_per_tb": 97.66,
+   "metric": 97.66,
+   "deal": true
+  },
+  "mp-m2481124394": {
+   "title": "Samsung SM951 512GB M.2 NVMe SSD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2481124394-samsung-sm951-512gb-m-2-nvme-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/95112611-649a-43af-9e2d-dd1a3a015416?rule=ecg_mp_eps$_82.jpg",
+   "city": "Breda",
+   "seller": "krimpers",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 50.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "kind": "Intern",
+    "condition": "Gebruikt"
+   },
+   "description": "Te koop aangeboden: een gebruikte Samsung SM951 512GB M.2 SSD (Model: MZ-VPV5120). Deze snelle NVMe SSD is intern te gebruiken in laptops en desktops die compatibel zijn met dit type aansluiting. Verkeert in goede en werkende staat.\n\nWord niet verstuurd\n\nvaste prijs op minder geen reactie",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     50.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Samsung",
+   "type": null,
+   "size_tb": 0.512,
+   "interface": "NVMe",
+   "form_factor": null,
+   "dram": null,
+   "price_each": 50.0,
+   "price_total": 50.0,
+   "price_per_tb": 97.66,
+   "metric": 97.66,
+   "deal": true
+  },
+  "mp-m2480984488": {
+   "title": "2 TB WD BLUE M.2 Sata Heel kort gebruikt 100% OK !",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2480984488-2-tb-wd-blue-m-2-sata-heel-kort-gebruikt-100-ok",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3fcdfdf6-a841-484d-9301-447b07ef9073?rule=ecg_mp_eps$_82.jpg",
+   "city": "Helmond",
+   "seller": "Gijs L",
+   "source": "marktplaats",
+   "posted": "Gisteren",
+   "price": 179.0,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Ik heb deze ssd over mag weg voor een reële prijs ongeveer 380 uren mag getest worden voor aankoop",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     179.0
+    ]
+   ],
+   "price_drop": false,
+   "brand": "WD",
+   "type": null,
+   "size_tb": 2.0,
+   "interface": "M.2 SATA",
+   "form_factor": null,
+   "dram": null,
+   "price_each": 179.0,
+   "price_total": 179.0,
+   "price_per_tb": 89.5,
+   "metric": 89.5,
+   "deal": true
+  },
+  "mp-m2452435703": {
+   "title": "Kioxia BG5 30mm 256GB NVMe SSD",
+   "url": "https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2452435703-kioxia-bg5-30mm-256gb-nvme-ssd",
+   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/dd789f17-1995-40c7-ae67-8ebc500d6b97?rule=ecg_mp_eps$_82.jpg",
+   "city": "Dirksland",
+   "seller": "HardwareParadijs V.O.F.",
+   "source": "marktplaats",
+   "posted": "Vandaag",
+   "price": 52.95,
+   "price_type": "FIXED",
+   "reserved": false,
+   "attrs": {
+    "brand": "KIOXIA",
+    "type": "SSD",
+    "size": "256GB",
+    "kind": "Intern",
+    "condition": "Zo goed als nieuw"
+   },
+   "description": "Kioxia BG5 30mm 256GB NVMe SSD\n\nEAN 8592978401245\nSKU KBG50ZNS256G\nDP/N 0TRDFV\n\nM.2 30mm • 2230 • PCI-e 4.0 x4\n\nAfkomstig uit zakelijk gebruike Dell laptops.\nDe SSD’s zijn gebruikt en verkeren allen in goede, gezonde staat.\n\n GRATIS meegeleverd:\nEen adapterkaartje om deze 30mm SSD ook makkelijk in een 42mm, 60mm en 80mm formaat slot te laten passen. Zo kun je hem op bijna ieder moederbord in gebruik nemen.\n\nHWPN 464-262\n\nDit is een advertentie van HardwareParadijs V.O.F.\nDe unieke computerspeciaalzaak op Goeree-Overflakkee!\n\n Bedrijfsadres \nWatertoren 41A\n3247CL Dirksland\n\nZeven dagen per week open, alleen op afspraak , ook op zon- en feestdagen!\n\n KvK nummer 92478190\n BTW nummer NL866065593B01",
+   "detail": 2,
+   "highest_bid": null,
+   "last_seen": "2026-12-27T13:15:44Z",
+   "active": true,
+   "first_seen": "2026-12-27T13:15:44Z",
+   "price_history": [
+    [
+     "2026-12-27T13:15:44Z",
+     52.95
+    ]
+   ],
+   "price_drop": false,
+   "brand": "Kioxia",
+   "type": null,
+   "size_tb": 0.256,
+   "interface": "NVMe",
+   "form_factor": "2230",
+   "dram": null,
+   "price_each": 52.95,
+   "price_total": 52.95,
+   "price_per_tb": 206.84,
+   "metric": 206.84,
    "deal": false
   }
  }
