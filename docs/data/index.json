@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:06:33Z",
+ "updated": "2026-12-29T17:15:49Z",
  "new_window_hours": 48,
  "categories": [
   {
@@ -8,8 +8,8 @@
    "metric": "price_per_tb",
    "kind": "hdd",
    "active": 111,
-   "deals": 5,
-   "new": 22
+   "deals": 3,
+   "new": 34
   },
   {
    "id": "mini-pc",
@@ -27,17 +27,17 @@
    "metric": "price_per_tb",
    "kind": "nvme",
    "active": 91,
-   "deals": 17,
-   "new": 52
+   "deals": 15,
+   "new": 45
   },
   {
    "id": "ram-ddr4",
    "name": "RAM DDR4",
    "metric": "price",
    "kind": "algemeen",
-   "active": 69,
-   "deals": 10,
-   "new": 37
+   "active": 57,
+   "deals": 9,
+   "new": 35
   }
  ]
 }
