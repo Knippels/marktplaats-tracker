@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:38:09Z",
+ "updated": "2026-12-30T06:26:01Z",
  "new_window_hours": 48,
  "categories": [
   {
@@ -26,9 +26,9 @@
    "name": "NVMe M.2",
    "metric": "price_per_tb",
    "kind": "nvme",
-   "active": 91,
-   "deals": 18,
-   "new": 36
+   "active": 89,
+   "deals": 15,
+   "new": 35
   },
   {
    "id": "ram-ddr4",
@@ -37,7 +37,7 @@
    "kind": "algemeen",
    "active": 58,
    "deals": 8,
-   "new": 35
+   "new": 36
   }
  ]
 }
